@@ -7,29 +7,29 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Tuesday, November 24, 2026",
- "status": "One automation is on: the worksheet alert (S1.3). Everything else is built and switched off, or proposed and not built yet.",
+ "updated": "Monday, December 7, 2026",
+ "status": "Most automations for stages 1 to 11 of USPTO and PRTO are built and being tested. One is on: the worksheet alert (S1.3).",
  "pulse": [
   {
    "k": "last",
-   "label": "Last meeting · Nov 24",
-   "b": "USPTO, classes on the cards, and what happens on payment",
-   "s": "Trey is building the class fields and the new card on payment, then sends you an update"
+   "label": "Last meeting · Dec 3",
+   "b": "Your USPTO and PRTO alerts, approvals, and moving clients from Clio",
+   "s": "Trey is building the first 11 stages of both pipelines"
   },
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "3 things to send",
+   "b": "3 things",
    "list": [
-    "The application-type wording for the cards",
-    "Your list of USPTO alerts, and who gets each one",
-    "Your Stripe products, checked with Alice and imported"
+    "Which calendar clients use for the Attorney Assessment Call",
+    "If a client files the same trademark in both offices: one worksheet or two",
+    "Your Clio clients, sorted by pipeline and stage"
    ],
    "s": "Reply to Trey's email anytime, or bring it to your next meeting.",
    "short": [
-    "Application type",
-    "USPTO alerts",
-    "Stripe products"
+    "Attorney call calendar",
+    "One worksheet or two",
+    "Clio client list"
    ],
    "act": [
     null,
@@ -82,6 +82,27 @@
   }
  ],
  "sessions": [
+  {
+   "d": "Thu Dec 3, 2026",
+   "t": "USPTO and PRTO working session",
+   "who": "Fiarah and Trey",
+   "cov": [
+    "Your USPTO pipeline, stage by stage, and who gets each alert",
+    "How Attorney Cabrera and the client approve the search report and the application",
+    "Moving clients from Clio: sort them in a shared sheet by pipeline and stage, then import",
+    "Sending system emails from your own address",
+    "The new Trademark Class and Filing Basis fields on each card"
+   ],
+   "dec": [
+    "The worksheet goes out 30 minutes to an hour after payment, then the card moves to Trademark Registration Worksheet",
+    "Approvals need no signature; the person gets a confirmation email as proof",
+    "A call still on the calendar counts as done for now"
+   ],
+   "next": [
+    "Trey builds the pipelines from your lists",
+    "Fiarah sends the revised USPTO list and the PRTO list, and starts sorting the Clio clients"
+   ]
+  },
   {
    "d": "Tue Nov 24, 2026",
    "t": "USPTO working session",
@@ -204,12 +225,32 @@
  ],
  "decisions": [
   [
+   "Camila moves the card after the worksheet review",
+   "She may need more from the client first, so this stays by hand during the beta (Dec 7, by email)"
+  ],
+  [
+   "The email after publication waits for your team",
+   "Your team checks for an opposition or extension before the client hears from you (Dec 7, by email)"
+  ],
+  [
+   "Reminders support your deadlines",
+   "They help your team keep up. Your team still tracks the legal deadlines the way it does now (Dec 3)"
+  ],
+  [
+   "The worksheet goes out soon after payment",
+   "30 minutes to an hour, then the card moves to Trademark Registration Worksheet (Dec 3)"
+  ],
+  [
+   "Approvals by email, no signature",
+   "The person gets a confirmation email as proof (Dec 3)"
+  ],
+  [
    "A new card on payment",
    "Paying opens a new card in USPTO or PRTO for the service, with a note linking back; the Potential Client card stays closed as won (Nov 24)"
   ],
   [
    "Classes on every card",
-   "Each USPTO and PRTO card shows the trademark name, its classes and the application type (Nov 24)"
+   "Each USPTO and PRTO card can show the trademark name, its classes and the filing basis (Nov 24)"
   ],
   [
    "Worksheet alerts",
@@ -332,7 +373,9 @@
     "Closed Won / Hired"
    ],
    "autos": [
-    "PC8"
+    "PC8",
+    "S1.1",
+    "S1.1b"
    ]
   },
   {
@@ -382,7 +425,7 @@
    "how": "The person books on the orientation calendar.",
    "auto": [],
    "st": "",
-   "note": "Waits on the orientation calendar Fiarah is creating"
+   "note": ""
   },
   {
    "p": "a",
@@ -414,7 +457,7 @@
    "how": "Booked on the legal consultation calendar.",
    "auto": [],
    "st": "",
-   "note": "Waits on the legal consultation calendar Fiarah is creating"
+   "note": ""
   },
   {
    "p": "c",
@@ -446,7 +489,7 @@
    "how": "Marked with the reason your team picks.",
    "auto": [],
    "st": "",
-   "note": "Reason list coming from Fiarah"
+   "note": ""
   }
  ],
  "folders": [
@@ -460,7 +503,13 @@
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet",
-   "sub": "Built for the earlier single pipeline, Original Draft. S1.3, the worksheet alert, is switched on. S1.1 and S1.2 were switched off on Nov 24 and will be rebuilt for USPTO New Trademark and PRTO Draft."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.3 is switched on. S1.1, S1.1b and S1.2 are built and switched off until we turn them on together."
+  },
+  {
+   "id": "f3",
+   "code": "S3",
+   "name": "USPTO and PRTO · Stages 3 to 11",
+   "sub": "Team reminders and approval alerts for both pipelines. Built and switched off until we turn them on together. In your account they sit in the main Automations list."
   },
   {
    "id": "zz",
@@ -552,8 +601,7 @@
    "trigs": [
     {
      "t": "Appointment booked",
-     "d": "Orientation calendar",
-     "c": "Waits on the orientation calendar Fiarah is creating."
+     "d": "Orientation calendar"
     }
    ],
    "steps": [
@@ -637,8 +685,7 @@
    "trigs": [
     {
      "t": "Appointment booked",
-     "d": "Legal consultation calendar",
-     "c": "Waits on the legal consultation calendar Fiarah is creating."
+     "d": "Legal consultation calendar"
     }
    ],
    "steps": [
@@ -691,16 +738,15 @@
   {
    "id": "PC8",
    "f": "pc",
-   "name": "PC8 · Invoice paid → Hired + trademark card",
-   "why": "Paying the invoice marks them hired and opens the trademark work, one card for each mark.",
+   "name": "PC8 · Invoice paid → Hired",
+   "why": "Paying marks them hired in Potential Client (PC). Opening the trademark card is handled by S1.1 and S1.1b.",
    "stages": [
     "Closed Won / Hired"
    ],
    "trigs": [
     {
      "t": "Payment received",
-     "d": "Invoice, by service product",
-     "c": "We are testing this in your account before building it."
+     "d": "Invoice, by service product"
     }
    ],
    "steps": [
@@ -708,11 +754,6 @@
      "k": "opp",
      "t": "Update opportunity",
      "d": "Stage: Closed Won / Hired"
-    },
-    {
-     "k": "opp",
-     "t": "Create opportunity",
-     "d": "Opens a card in the USPTO or PRTO pipeline for the work"
     }
    ],
    "live": "proposed"
@@ -721,20 +762,14 @@
    "id": "S1.1",
    "f": "f1",
    "name": "S1.1 · Paid sign-up → Make them a client",
-   "merged": "Combines START NOW paid and bill or retainer paid: same steps, two ways in.",
-   "why": "Whoever pays through START NOW gets tagged as a paid client and a card in Original Draft. Switched off on Nov 24; it will be rebuilt so a payment opens the card in USPTO New Trademark or PRTO Draft.",
+   "why": "When a USPTO registration package is paid, a card opens in USPTO New Trademark and the paralegal gets an email. Filing fees never open a card.",
    "stages": [
-    "New Service"
+    "USPTO New Trademark"
    ],
    "trigs": [
     {
-     "t": "Survey submitted",
-     "d": "Filter: Survey is START NOW"
-    },
-    {
-     "t": "Payment received",
-     "d": "Filter: the bill or retainer payment",
-     "c": "Only if billing moves into SmartFunnels Pro (Alice to confirm)."
+     "t": "A USPTO / Federal Trademark Registration Package is paid (standard, Trade Dress or Certification Mark)",
+     "d": ""
     }
    ],
    "steps": [
@@ -745,17 +780,17 @@
     },
     {
      "k": "opp",
-     "t": "Create/update opportunity",
-     "d": "Pipeline: Original Draft · Stage: New Service · Status: Open · Name: {{contact.name}} · Value: payment total"
+     "t": "Create opportunity",
+     "d": "A new card opens in USPTO New Trademark"
     },
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Email to your team",
+     "d": "Email to paralegal@solidreptm.com",
      "m": {
-      "to": "Specific user: Fiarah Carrau",
-      "subj": "New client paid: {{contact.name}}",
-      "body": "{{contact.name}} just paid and is now in New Service.\n\nEmail: {{contact.email}}\nPhone: {{contact.phone}}\nTrademark: {{contact.mark_to_register}}\n\nThe Trademark Registration Worksheet goes to them automatically."
+      "to": "paralegal@solidreptm.com",
+      "subj": "New USPTO trademark: {{contact.name}}",
+      "body": "A new USPTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in USPTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card."
      }
     },
     {
@@ -771,25 +806,62 @@
    "live": "off"
   },
   {
-   "id": "S1.2",
+   "id": "S1.1b",
    "f": "f1",
-   "name": "S1.2 · New Service → Send worksheet + reminders",
-   "why": "Moves a new client to the worksheet stage and emails them the worksheet link. Switched off on Nov 24. The reminders are planned, not built yet.",
+   "name": "S1.1b Paid PRTO package → Open PRTO card",
+   "why": "When a Puerto Rico registration package is paid, a card opens in PRTO Draft and the paralegal gets an email. Filing fees never open a card.",
    "stages": [
-    "New Service",
-    "Trademark Registration Worksheet"
+    "PRTO New Trademark"
    ],
    "trigs": [
     {
-     "t": "Pipeline stage changed",
-     "d": "Original Draft · New Service"
+     "t": "A Puerto Rico Trademark Registration Package is paid (standard, Design/Logo, Trade Dress or Certification Mark)",
+     "d": ""
     }
    ],
    "steps": [
     {
+     "k": "tag",
+     "t": "Add contact tag",
+     "d": "client-paid"
+    },
+    {
      "k": "opp",
-     "t": "Update opportunity",
-     "d": "Stage: Trademark Registration Worksheet"
+     "t": "Create opportunity",
+     "d": "A new card opens in PRTO New Trademark"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com",
+      "subj": "New PRTO trademark: {{contact.name}}",
+      "body": "A new PRTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in PRTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card."
+     }
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S1.2",
+   "f": "f1",
+   "name": "S1.2 · New Service → Send worksheet + reminders",
+   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets the worksheet and the card moves to Trademark Registration Worksheet. Cards added by hand or imported are skipped.",
+   "stages": [
+    "Trademark Registration Worksheet"
+   ],
+   "trigs": [
+    {
+     "t": "A paid card opens in USPTO New Trademark or PRTO Draft",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30 minutes"
     },
     {
      "k": "email",
@@ -800,6 +872,11 @@
       "body": "Hi {{contact.first_name}},\n\nHere is your Trademark Registration Worksheet:\nhttps://link.smartfunnelspro.com/widget/survey/fykhllIQwTfaaCwUwNsP\n\nIt takes about 15 minutes. Have handy your business details, how and where you use your trademark, and any image showing it in use (a label, packaging, a website screenshot).\n\nOnce it's back, our team reviews it and starts the next steps.\n\nWarmly,\nThe Solid Rep Team"
      },
      "c": "Is 15 minutes about right?"
+    },
+    {
+     "k": "opp",
+     "t": "Update opportunity",
+     "d": "Stage: Trademark Registration Worksheet"
     }
    ],
    "live": "off"
@@ -808,7 +885,7 @@
    "id": "S1.3",
    "f": "f1",
    "name": "S1.3 · Worksheet returned → Review task",
-   "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a card in Original Draft, it moves to Worksheet Review and the client gets a confirmation email. If there is no card, the team email still goes out. Switched on.",
+   "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a USPTO card, it moves to Worksheet Review and the client gets a confirmation email. PRTO cards come next. Switched on.",
    "stages": [
     "Worksheet Review"
    ],
@@ -822,7 +899,7 @@
     {
      "k": "if",
      "t": "Find opportunity",
-     "d": "Find their card in Original Draft",
+     "d": "Find their USPTO New Trademark card",
      "branches": [
       {
        "l": "Has a card",
@@ -830,7 +907,7 @@
         {
          "k": "opp",
          "t": "Update opportunity",
-         "d": "Pipeline: Original Draft · Stage: Worksheet Review"
+         "d": "Stage: Worksheet Review"
         },
         {
          "k": "task",
@@ -884,6 +961,350 @@
     }
    ],
    "live": "on"
+  },
+  {
+   "id": "S3.1",
+   "f": "f3",
+   "name": "S3.1 Worksheet Review waiting → Alert paralegal",
+   "why": "If a worksheet is still waiting for review, the paralegal hears after 24 hours, and the paralegal and admin after 72.",
+   "stages": [
+    "Worksheet Review"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Worksheet Review",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours, then checks the card is still there"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com",
+      "subj": "Worksheet review waiting: {{contact.name}}",
+      "body": "The Trademark Registration Worksheet for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for review for 24 hours. When the review is done, please move the card to Attorney Assessment Call."
+     }
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until 72 hours, then checks again"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com and admin@solidreptm.com",
+      "subj": "Still waiting, 72 hours: worksheet review for {{contact.name}}",
+      "body": "The worksheet review for {{contact.name}}, trademark {{opportunity.trademark_name}}, has now been waiting 72 hours. Please review it and move the card."
+     }
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S3.3",
+   "f": "f3",
+   "name": "S3.3 Attorney call booked → Alert attorney",
+   "why": "Attorney Cabrera gets an email when a client books the Attorney Assessment Call, and again an hour before. We finish it once we know which calendar clients use.",
+   "stages": [
+    "Attorney Assessment Call"
+   ],
+   "trigs": [
+    {
+     "t": "A client books the Attorney Assessment Call",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to Attorney Cabrera"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until one hour before the call"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Reminder to Attorney Cabrera"
+    }
+   ],
+   "live": "proposed"
+  },
+  {
+   "id": "S3.5",
+   "f": "f3",
+   "name": "S3.5 Draft waiting → Remind paralegal",
+   "why": "Reminds the paralegal if a search report is still a draft after 24 hours, or an application after 48.",
+   "stages": [
+    "Conflict Search Report Draft",
+    "Application Draft"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Conflict Search Report Draft or Application Draft",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours for a search report or 48 for an application, then checks the card is still there"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Which stage?",
+     "branches": [
+      {
+       "l": "Search report",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Search report waiting: {{contact.name}}",
+          "body": "The Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}, is still being drafted. Please set the Filing Basis on the card. When the report is ready, add its link to the card and move the card to Conflict Search Report Approval by Attorney."
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Application draft waiting: {{contact.name}}",
+          "body": "The application for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting to be drafted for 48 hours. When it is ready, add its link to the card and move the card to Application Draft Approval by Attorney."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S3.6",
+   "f": "f3",
+   "name": "S3.6 Additional class offered → Remind paralegal",
+   "why": "Two reminders to check on an additional class, at 24 and 48 hours. It never moves the card or decides for the client.",
+   "stages": [
+    "Additional Class Offered"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Additional Class Offered",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours, then checks the card is still there"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com",
+      "subj": "Check the additional class: {{contact.name}}",
+      "body": "Please check the additional class for {{contact.name}}, trademark {{opportunity.trademark_name}}. Has the estimate been sent to the client? Has the class been added to the card, if it applies?"
+     }
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until 48 hours, then checks again"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com",
+      "subj": "Additional class still open: {{contact.name}}",
+      "body": "It has been 48 hours since the additional class was offered to {{contact.name}}, trademark {{opportunity.trademark_name}}. Please check where it stands. If the client has decided and the matter is ready, move the card to Application Draft. This reminder does not approve a class or make the decision for the client."
+     }
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S3.7",
+   "f": "f3",
+   "name": "S3.7 Attorney approval needed → Email attorney + remind",
+   "why": "Attorney Cabrera gets an email with the link when a search report or application needs her approval. If it is still waiting after 72 hours, the paralegal gets a reminder.",
+   "stages": [
+    "Conflict Search Report Approval by Attorney",
+    "Application Draft Approval by Attorney"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to one of the two attorney approval stages",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What needs approval?",
+     "branches": [
+      {
+       "l": "Search report",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to acabrera@solidreptm.com",
+         "m": {
+          "to": "acabrera@solidreptm.com",
+          "subj": "For your approval: search report for {{contact.name}}",
+          "body": "A Conflict Search Report is ready for your review. Client: {{contact.name}}. Trademark: {{opportunity.trademark_name}}. Report: {{opportunity.conflict_search_report_link}}"
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to acabrera@solidreptm.com",
+         "m": {
+          "to": "acabrera@solidreptm.com",
+          "subj": "For your approval: application for {{contact.name}}",
+          "body": "A trademark application draft is ready for your review. Client: {{contact.name}}. Trademark: {{opportunity.trademark_name}}. Application: {{opportunity.application_draft_link}}"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "72 hours, then checks the card is still there"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What is still waiting?",
+     "branches": [
+      {
+       "l": "Search report",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Attorney approval pending: search report for {{contact.name}}",
+          "body": "The Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for Attorney Cabrera for 72 hours. Please follow up with her."
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Attorney approval pending: application for {{contact.name}}",
+          "body": "The application draft for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for Attorney Cabrera for 72 hours. Please follow up with her."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S3.8",
+   "f": "f3",
+   "name": "S3.8 Attorney approved → Tell paralegal to send to client",
+   "why": "When a card moves to a client approval stage, the paralegal gets an email to send it to the client.",
+   "stages": [
+    "Conflict Search Report Approval by Client",
+    "Application Draft Approval by Client"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to one of the two client approval stages",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What was approved?",
+     "branches": [
+      {
+       "l": "Search report, after 1 hour",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Send the search report to {{contact.name}}",
+          "body": "Attorney Cabrera approved the Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}. Please send it to the client for approval. Report: {{opportunity.conflict_search_report_link}}. Please also set Search Report Approved by Attorney on the card."
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application, right away",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Send the application to {{contact.name}}",
+          "body": "Attorney Cabrera approved the application for {{contact.name}}, trademark {{opportunity.trademark_name}}. Please send it to the client for approval. Application: {{opportunity.application_draft_link}}. Please also set Application Approved by Attorney on the card."
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "off"
   },
   {
    "id": "Z1",
@@ -1026,16 +1447,19 @@
    "cap": "Trademark Registration Worksheet, step 1 of 4",
    "href": "https://link.smartfunnelspro.com/widget/survey/fykhllIQwTfaaCwUwNsP",
    "cta": "Open the worksheet"
-  },
-  "S1.1": {
-   "src": "shots/s1-1-workflow.jpg",
-   "cap": "Paid sign-up, as built in your account"
   }
  },
  "automationLinks": {
   "S1.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c041a608-cceb-4bd9-bf21-f9183de9870b",
-  "S1.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?folder=bc602d75-cb9c-4ad7-918c-6ed060f02552",
-  "S1.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?folder=bc602d75-cb9c-4ad7-918c-6ed060f02552"
+  "S1.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/61ef88fa-819e-4b3c-b1e7-10322f3192e1",
+  "S1.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/fc1c46f0-61a5-440f-b360-5e2baee5018d",
+  "S1.1b": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3493c727-5a0d-4d4c-9f0e-cb801832c66d",
+  "S3.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/dd81bb85-6892-423c-88f5-e87cf47dbf17",
+  "S3.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a95d8731-3486-4d4b-a9e8-a4741afe391b",
+  "S3.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/eca71932-a17d-443c-9170-890eefc11cc4",
+  "S3.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a1a2afc9-26c3-4e2f-8517-dcae7b754c0f",
+  "S3.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/125ede47-346d-436b-85e3-1ab5c3e6441c",
+  "S3.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/df8b1481-e844-4833-be06-8f25d7073f9a"
  },
  "together": [
   {
@@ -1085,7 +1509,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Your account has 7 pipelines: Potential Client (PC), USPTO New Trademark, PRTO Draft, Renewal USPTO, Renewal PRTO, Other Legal Services, and Original Draft (the earlier single pipeline). One automation is on: the worksheet alert."
+  "line": "We are building the first 11 stages of USPTO New Trademark and PRTO Draft, from a paid package to the client approving the application. Most of the automations are built and switched off while we test them. One is on: the worksheet alert."
  },
  "meetingLinks": [
   {
@@ -1179,10 +1603,8 @@
     {
      "n": "Closed Won / Hired",
      "how": "Payment received.",
-     "props": [
-      "Paying the invoice opens a card in the USPTO or PRTO pipeline, one for each mark (we are testing this before building it)"
-     ],
-     "note": null,
+     "props": [],
+     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO Draft. Built, switched off while we test it.",
      "g": "Outcome"
     },
     {
@@ -1201,274 +1623,344 @@
   {
    "id": "uspto",
    "name": "USPTO New Trademark",
-   "status": "Being mapped",
-   "intro": "The federal filing work, as your team set it up in your account (last updated by Fiarah on Nov 24). Automations for these stages come next, once your team sends its list of alerts.",
+   "status": "Stages 1 to 11 being built",
+   "intro": "The federal filing work, in the order your team set. Most automations for stages 1 to 11 are built and switched off while we test them.",
    "stages": [
     {
      "n": "USPTO New Trademark",
-     "how": "",
+     "how": "A paid USPTO registration package opens the card here. About 30 minutes later the client gets the worksheet.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
     },
     {
      "n": "Trademark Registration Worksheet",
-     "how": "",
+     "how": "The worksheet is with the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
     },
     {
      "n": "Worksheet Review",
-     "how": "",
+     "how": "The worksheet is back and your team gets an email. Reminders at 24 and 72 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
     },
     {
      "n": "Attorney Assessment Call",
-     "how": "",
+     "how": "Camila moves the card here after her review.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Draft",
-     "how": "",
+     "how": "The paralegal drafts the report and sets the filing basis. Reminder after 24 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Approval by Attorney",
-     "how": "",
+     "how": "Attorney Cabrera gets an email with the report. Reminder to the paralegal after 72 hours.",
      "props": [],
-     "note": null
-    },
-    {
-     "n": "Additional Class Offered",
-     "how": "",
-     "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Approval by Client",
-     "how": "",
+     "how": "The paralegal gets an email to send the report to the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
+    },
+    {
+     "n": "Additional Class Offered",
+     "how": "Reminders to the paralegal at 24 and 48 hours.",
+     "props": [],
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Application Draft",
-     "how": "",
+     "how": "The paralegal drafts the application. Reminder after 48 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
      "n": "Application Draft Approval by Attorney",
-     "how": "",
+     "how": "Attorney Cabrera gets an email with the application. Reminder to the paralegal after 72 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
-     "n": "Application Draft by Client",
-     "how": "",
+     "n": "Application Draft Approval by Client",
+     "how": "The paralegal gets an email to send the application to the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
      "n": "Application Filed",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Office Action Notice Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Office Action Answered",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Published for Opposition Notice",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Opposition Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Notice of Allowance Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
-     "n": "Statement of Use",
+     "n": "Statement of Use Filed",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Extension of Time Needed",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Extension of Time Filed",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Registration Notice Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Registration Certificate Sent",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
-     "n": "Abandoned",
+     "n": "Abandoned Application",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
+    },
+    {
+     "n": "Abandoned Registration",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Through registration"
     }
    ],
    "col": 2,
-   "lvl": "draft"
+   "lvl": "agreed"
   },
   {
    "id": "prto",
    "name": "PRTO Draft",
-   "status": "Being mapped",
-   "intro": "The Puerto Rico filing work, as your team set it up in your account (last updated on Nov 24). Automations come after USPTO.",
+   "status": "Stages 1 to 11 being built",
+   "intro": "The Puerto Rico filing work, in the order your team set. Most automations for stages 1 to 11 are built and switched off while we test them.",
    "stages": [
     {
      "n": "PRTO New Trademark",
-     "how": "",
+     "how": "A paid Puerto Rico registration package opens the card here. About 30 minutes later the client gets the worksheet.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
     },
     {
      "n": "Trademark Registration Worksheet",
-     "how": "",
+     "how": "The worksheet is with the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
     },
     {
      "n": "Worksheet Review",
-     "how": "",
+     "how": "The worksheet is back. Reminders at 24 and 72 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Sign-up and worksheet"
+    },
+    {
+     "n": "Attorney Assessment Call",
+     "how": "Camila moves the card here after her review.",
+     "props": [],
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Draft",
-     "how": "",
+     "how": "The paralegal drafts the report and sets the filing basis. Reminder after 24 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Approval by Attorney",
-     "how": "",
+     "how": "Attorney Cabrera gets an email with the report. Reminder to the paralegal after 72 hours.",
      "props": [],
-     "note": null
-    },
-    {
-     "n": "Conflict Search Report Discussion Call",
-     "how": "",
-     "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Conflict Search Report Approval by Client",
-     "how": "",
+     "how": "The paralegal gets an email to send the report to the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Additional Class Offered",
-     "how": "",
+     "how": "Reminders to the paralegal at 24 and 48 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Call and search report"
     },
     {
      "n": "Application Draft",
-     "how": "",
+     "how": "The paralegal drafts the application. Reminder after 48 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
      "n": "Application Draft Approval by Attorney",
-     "how": "",
+     "how": "Attorney Cabrera gets an email with the application. Reminder to the paralegal after 72 hours.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
-     "n": "Application Draft by Client",
-     "how": "",
+     "n": "Application Draft Approval by Client",
+     "how": "The paralegal gets an email to send the application to the client.",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Application"
     },
     {
      "n": "Application Filed",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Office Action Notice Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Office Action Answered",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
+    },
+    {
+     "n": "PRTO Publish for Opposition",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "PRTO Published for Opposition",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "After filing"
     },
     {
      "n": "Notice of Allowance Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
-     "n": "Statement of Use",
+     "n": "Opposition Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Registration Notice Received",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
     },
     {
      "n": "Registration Certificate Sent",
      "how": "",
      "props": [],
-     "note": null
+     "note": null,
+     "g": "Through registration"
+    },
+    {
+     "n": "Abandoned Registration",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Through registration"
+    },
+    {
+     "n": "Abandoned Application",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Through registration"
     }
    ],
    "col": 2,
-   "lvl": "draft"
+   "lvl": "agreed"
   },
   {
    "id": "rus",
