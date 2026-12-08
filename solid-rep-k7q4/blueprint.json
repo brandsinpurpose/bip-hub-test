@@ -12,23 +12,21 @@
  "pulse": [
   {
    "k": "last",
-   "label": "Last meeting · Dec 3",
-   "b": "Your USPTO and PRTO alerts, approvals, and moving clients from Clio",
-   "s": "Trey is building the first 11 stages of both pipelines"
+   "label": "Last meeting · Dec 8",
+   "b": "Testing plan and how Potential Client should work",
+   "s": "Trey is finishing Potential Client so your team can test it"
   },
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "3 things",
+   "b": "2 things",
    "list": [
-    "Which calendar clients use for the Attorney Assessment Call",
-    "If a client files the same trademark in both offices: one worksheet or two",
+    "Test Potential Client with your team once Trey emails you, and send any changes",
     "Your Clio clients, sorted by pipeline and stage"
    ],
    "s": "Reply to Trey's email anytime, or bring it to your next meeting.",
    "short": [
-    "Attorney call calendar",
-    "One worksheet or two",
+    "Test with your team",
     "Clio client list"
    ],
    "act": [
@@ -82,6 +80,29 @@
   }
  ],
  "sessions": [
+  {
+   "d": "Tue Dec 8, 2026",
+   "t": "Testing plan and Potential Client",
+   "who": "Fiarah and Trey",
+   "cov": [
+    "How the automations are organized, with one set running both USPTO and PRTO",
+    "A test sign-up opening a card on the USPTO board",
+    "How Potential Client should work, step by step",
+    "Your calendars, now linked to SmartFunnels Pro",
+    "SiteGround access for sending emails from your own address"
+   ],
+   "dec": [
+    "Your team moves most Potential Client cards by hand",
+    "Someone given the orientation on the phone goes straight to Orientation Scheduled; anyone booking later gets the link by email",
+    "Once a client pays, the card moves to Hired and the right pipeline card opens on its own",
+    "Test alerts go to your team's real inboxes, Attorney Cabrera's included"
+   ],
+   "next": [
+    "Trey finishes Potential Client, then gets USPTO and PRTO ready to test",
+    "Your team tests and sends any changes",
+    "Fiarah sorts the Clio clients by pipeline and stage"
+   ]
+  },
   {
    "d": "Thu Dec 3, 2026",
    "t": "USPTO and PRTO working session",
@@ -224,6 +245,14 @@
   }
  ],
  "decisions": [
+  [
+   "The Attorney Assessment Call uses the Initial Legal Assessment calendar",
+   "Confirmed by email (Dec 8)"
+  ],
+  [
+   "One worksheet when a client files in both offices",
+   "Confirmed by email (Dec 8)"
+  ],
   [
    "Camila moves the card after the worksheet review",
    "She may need more from the client first, so this stays by hand during the beta (Dec 7, by email)"
