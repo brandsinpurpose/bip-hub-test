@@ -8,13 +8,13 @@
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
  "updated": "Tuesday, December 8, 2026",
- "status": "Most automations for stages 1 to 11 of USPTO and PRTO are built and being tested. One is on: the worksheet alert (S1.3).",
+ "status": "Potential Client is built and switched on for your team to test. USPTO and PRTO are next.",
  "pulse": [
   {
    "k": "last",
    "label": "Last meeting · Dec 8",
    "b": "Testing plan and how Potential Client should work",
-   "s": "Trey is finishing Potential Client so your team can test it"
+   "s": "Potential Client is built and on for your team to test"
   },
   {
    "k": "you",
@@ -346,12 +346,13 @@
   {
    "n": "First contact",
    "ic": "wave",
-   "d": "Someone fills in the contact form on your website. They get the orientation booking link right away, and your team gets everything they wrote.",
+   "d": "Someone fills in the contact form, or your team adds them by hand. They get the orientation booking link by email, and your team gets the details.",
    "stages": [
     "Potential Client (PC)"
    ],
    "autos": [
     "PC1",
+    "PC1b",
     "PC2"
    ]
   },
@@ -443,7 +444,7 @@
   {
    "p": "a",
    "n": "Potential Client (PC)",
-   "how": "Someone fills in the contact form on your website. A card is created here, admin and paralegal get an alert with everything they wrote, and they get an email with the orientation booking link.",
+   "how": "Someone fills in the contact form, or your team adds them by hand after a call. They get an email with the orientation booking link, and for the contact form, admin and paralegal get an alert.",
    "auto": [],
    "st": "",
    "note": ""
@@ -526,19 +527,19 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "PC2 and PC4 are built in this folder and switched off until we test them together. PC1, PC3, PC5, PC6, PC7 and PC8 are proposed and not built yet; they are shown so you can see the whole plan."
+   "sub": "All nine Potential Client automations are built, in this folder, and switched on for your team to test."
   },
   {
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.3 is switched on. S1.1, S1.1b and S1.2 are built and switched off until we turn them on together."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1 and S1.3 are on for testing. S1.1b and S1.2 are built and come on next."
   },
   {
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and approval alerts for both pipelines. Built and switched off until we turn them on together. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and approval alerts for both pipelines. S3.1, S3.5, S3.6 and S3.8 are on for testing. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "zz",
@@ -551,8 +552,8 @@
   {
    "id": "PC1",
    "f": "pc",
-   "name": "PC1 · Contact form → New potential client",
-   "why": "A website inquiry becomes a card in Potential Client (PC), your team gets the details, and the person gets the orientation link.",
+   "name": "PC1 Contact form → Open Potential Client card",
+   "why": "A website inquiry becomes a card in Potential Client (PC), and your team gets the details.",
    "stages": [
     "Potential Client (PC)"
    ],
@@ -571,12 +572,35 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert to admin and paralegal",
+     "d": "Emails to paralegal@ and admin@",
      "m": {
-      "to": "Admin and paralegal",
+      "to": "paralegal@solidreptm.com and admin@solidreptm.com",
       "subj": "New potential client: {{contact.name}}",
-      "body": "{{contact.name}} just reached out through the website.\n\nPreferred contact: {{contact.preferred_contact_method}}\n\nEverything they wrote is on their contact record."
+      "body": "{{contact.name}} just reached out through the website. A card is open in Potential Client. Phone: {{contact.phone}} Email: {{contact.email}}\nEverything they wrote is on their contact record."
      }
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "PC1b",
+   "f": "pc",
+   "name": "PC1b Potential Client card opens → Send orientation link",
+   "why": "Any new card in the first column, from the website or made by hand, sends the person the orientation link after five minutes. Cards put straight into Orientation Scheduled get nothing. While you test, it only emails Solid Rep and Brands In Purpose addresses.",
+   "stages": [
+    "Potential Client (PC)"
+   ],
+   "trigs": [
+    {
+     "t": "Card created",
+     "d": "Stage: Potential Client (PC)"
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "5 minutes, then check the card is still in this stage"
     },
     {
      "k": "email",
@@ -585,17 +609,17 @@
      "m": {
       "to": "",
       "subj": "Next step: book your orientation",
-      "body": "Hi {{contact.first_name}},\n\nThank you for reaching out to Solid Rep. The next step is a short orientation, where we learn about your brand and explain how registration works.\n\nPick a time here: [orientation booking link]\n\nThe Solid Rep Team"
+      "body": "Hi {{contact.first_name}},\n\nThank you for reaching out to Solid Rep. The next step is a short orientation, where we learn about your brand and explain how registration works.\n\nPick a time here (link to the Service Orientation Call calendar)\n\nThe Solid Rep Team"
      }
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "PC2",
    "f": "pc",
-   "name": "PC2 · No orientation booked in 48 hours → Alert paralegal",
-   "why": "If someone has not booked an orientation within two days, Camila gets an alert to reach out personally. Built in your account, switched off until we test it together.",
+   "name": "PC2 No orientation booked in 48 hours → Alert paralegal",
+   "why": "If someone has not booked an orientation within two days, Camila gets an alert to reach out personally.",
    "stages": [
     "Potential Client (PC)"
    ],
@@ -617,20 +641,20 @@
      }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "PC3",
    "f": "pc",
-   "name": "PC3 · Orientation booked → Card moves",
-   "why": "Booking the orientation moves the card on its own.",
+   "name": "PC3 Orientation booked → Move card",
+   "why": "Booking a Service Orientation Call moves the card. If there is no card yet, it opens one.",
    "stages": [
     "Orientation Scheduled"
    ],
    "trigs": [
     {
      "t": "Appointment booked",
-     "d": "Orientation calendar"
+     "d": "Service Orientation Call"
     }
    ],
    "steps": [
@@ -640,13 +664,13 @@
      "d": "Stage: Orientation Scheduled"
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "PC4",
    "f": "pc",
-   "name": "PC4 · 24 hours after orientation → Alert paralegal + admin",
-   "why": "A day after each orientation call, Camila and admin get a reminder to check the Preliminary Factual Sheet and send the estimate or engagement letter. Built in your account, switched off until we test it together.",
+   "name": "PC4 Orientation done 24 + 72 hours → Alert paralegal + admin",
+   "why": "While a card sits in Orientation Completed, Camila and admin get a reminder at 24 hours and again at 72. Moving the card stops them.",
    "stages": [
     "Orientation Completed"
    ],
@@ -671,14 +695,29 @@
       "subj": "Next step for {{contact.name}}: check the sheet, send the estimate",
       "body": "{{contact.name}} had their orientation call yesterday. Please check they finished the Preliminary Factual Sheet, then prepare and send any estimate or engagement letter from what came up on the call.\nPhone: {{contact.phone}} Email: {{contact.email}}"
      }
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "48 more hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Emails to paralegal@ and admin@",
+     "m": {
+      "to": "paralegal@solidreptm.com and admin@solidreptm.com",
+      "subj": "Still waiting on the next step: {{contact.name}}",
+      "body": "It has been 72 hours since {{contact.name}}'s orientation and the card is still in Orientation Completed. Please send the legal consultation link or the estimate. Phone: {{contact.phone}} Email: {{contact.email}}"
+     }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "PC5",
    "f": "pc",
-   "name": "PC5 · Consultation not booked in 24 hours → Alert",
+   "name": "PC5 Consultation not booked in 24 hours → Alert paralegal",
    "why": "If the paid consultation is not booked within a day, the paralegal gets an alert.",
    "stages": [
     "Legal Consultation Pending Booking"
@@ -693,28 +732,28 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert to the paralegal",
+     "d": "Email to paralegal@",
      "m": {
-      "to": "Paralegal",
+      "to": "paralegal@solidreptm.com",
       "subj": "Consultation not booked: {{contact.name}}",
-      "body": "{{contact.name}} has not booked the legal consultation yet."
+      "body": "{{contact.name}} has not booked the legal consultation yet. The card has been in Legal Consultation Pending Booking for 24 hours. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "PC6",
    "f": "pc",
-   "name": "PC6 · Consultation booked → Card moves + Alice notified",
-   "why": "Booking the legal consultation moves the card and lets Alice know.",
+   "name": "PC6 Consultation booked → Move card + email attorney",
+   "why": "Booking the legal consultation moves the card and emails Attorney Cabrera.",
    "stages": [
     "Legal Consultation Scheduled"
    ],
    "trigs": [
     {
      "t": "Appointment booked",
-     "d": "Legal consultation calendar"
+     "d": "Legal Consultation"
     }
    ],
    "steps": [
@@ -726,20 +765,20 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert to Alice, inside the account and by email",
+     "d": "Email to Attorney Cabrera",
      "m": {
-      "to": "Alice",
+      "to": "acabrera@solidreptm.com",
       "subj": "Legal consultation booked: {{contact.name}}",
-      "body": "{{contact.name}} booked a legal consultation."
+      "body": "{{contact.name}} booked a legal consultation for {{appointment.start_time}}. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "PC7",
    "f": "pc",
-   "name": "PC7 · Unpaid 72 hours → Alert paralegal and admin",
+   "name": "PC7 Estimate unpaid 72 hours → Alert paralegal + admin",
    "why": "If an estimate is still unpaid after three days, the paralegal and admin get an alert.",
    "stages": [
     "Pending Acceptance / Payment"
@@ -754,28 +793,28 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert to paralegal and admin",
+     "d": "Emails to paralegal@ and admin@",
      "m": {
-      "to": "Paralegal and admin",
+      "to": "paralegal@solidreptm.com and admin@solidreptm.com",
       "subj": "Unpaid estimate: {{contact.name}}",
-      "body": "{{contact.name}}'s estimate is still unpaid after 72 hours."
+      "body": "{{contact.name}}'s estimate is still unpaid after 72 hours. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "PC8",
    "f": "pc",
-   "name": "PC8 · Invoice paid → Hired",
-   "why": "Paying marks them hired in Potential Client (PC). Opening the trademark card is handled by S1.1 and S1.1b.",
+   "name": "PC8 Trademark card opens → Mark hired (USPTO + PRTO)",
+   "why": "When a trademark card opens in USPTO or PRTO, the Potential Client card for that person moves to Hired on its own.",
    "stages": [
     "Closed Won / Hired"
    ],
    "trigs": [
     {
-     "t": "Payment received",
-     "d": "Invoice, by service product"
+     "t": "Card created",
+     "d": "USPTO New Trademark or PRTO Draft"
     }
    ],
    "steps": [
@@ -785,7 +824,7 @@
      "d": "Stage: Closed Won / Hired"
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "S1.1",
@@ -833,7 +872,7 @@
      }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S1.1b",
@@ -1038,7 +1077,7 @@
      }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S3.3",
@@ -1132,7 +1171,7 @@
      ]
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S3.6",
@@ -1180,7 +1219,7 @@
      }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S3.7",
@@ -1334,7 +1373,7 @@
      ]
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "Z1",
@@ -1489,7 +1528,16 @@
   "S3.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/eca71932-a17d-443c-9170-890eefc11cc4",
   "S3.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a1a2afc9-26c3-4e2f-8517-dcae7b754c0f",
   "S3.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/125ede47-346d-436b-85e3-1ab5c3e6441c",
-  "S3.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/df8b1481-e844-4833-be06-8f25d7073f9a"
+  "S3.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/df8b1481-e844-4833-be06-8f25d7073f9a",
+  "PC1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/27e6473a-7741-4094-8414-eb42f30ae42b",
+  "PC1b": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/d38b8df3-0161-4c0f-895a-cb4f13a2c84c",
+  "PC2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/aa573c24-278e-4c3b-93a1-7117ae012775",
+  "PC3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1be4f4d-6c63-44aa-85ee-5fd8efd6256b",
+  "PC4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b39a008b-b39c-4927-a6ee-f8203396ad20",
+  "PC5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/ef38cf62-c016-4c03-875a-602007a49471",
+  "PC6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a1d166e9-dc51-4112-9baa-a8068cc4b02e",
+  "PC7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/bd339567-1190-4a7b-9fd5-b43be69de79a",
+  "PC8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/f844d2f0-c02f-4998-b5c8-9b9fa09b04a3"
  },
  "together": [
   {
@@ -1539,7 +1587,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "We are building the first 11 stages of USPTO New Trademark and PRTO Draft, from a paid package to the client approving the application. Most of the automations are built and switched off while we test them. One is on: the worksheet alert."
+  "line": "Potential Client is ready for your team to test. Next is getting the first 11 stages of USPTO New Trademark and PRTO Draft ready to test."
  },
  "meetingLinks": [
   {
@@ -1559,12 +1607,12 @@
   {
    "id": "pc",
    "name": "Potential Client (PC)",
-   "status": "Set up · 2 alerts built, switched off",
-   "intro": "Everyone who reaches out, from first contact until they hire you or decide not to. The stages are set up in your account. Two of the alerts under them are built and switched off until we test them together; the rest are proposed and not built yet.",
+   "status": "Built and on for testing",
+   "intro": "Everyone who reaches out, from first contact until they hire you or decide not to. The stages and their automations are built in your account and on for your team to test. Your team moves most cards by hand.",
    "stages": [
     {
      "n": "Potential Client (PC)",
-     "how": "Someone fills in the contact form on your website. A card is created here, admin and paralegal get an alert with everything they wrote, and they get an email with the orientation booking link.",
+     "how": "Someone fills in the contact form, or your team adds them by hand after a call. They get an email with the orientation booking link, and for the contact form, admin and paralegal get an alert.",
      "props": [
       "Alert to the paralegal if no orientation is booked within 48 hours of the invitation, to reach out the way the person prefers"
      ],
@@ -1582,7 +1630,7 @@
      "n": "Orientation Completed",
      "how": "The orientation call has happened.",
      "props": [
-      "24 hours after the orientation call, an alert to the paralegal and admin: check the Preliminary Factual Sheet is done, then prepare and send any estimate or engagement letter"
+      "24 hours after the card moves here, and again at 72 if it has not moved, an alert to the paralegal and admin: check the Preliminary Factual Sheet is done, then prepare and send any estimate or engagement letter"
      ],
      "note": null,
      "g": "Getting to know them"
@@ -1607,7 +1655,7 @@
      "n": "Legal Consultation Scheduled",
      "how": "Booked on the Legal Consultation calendar.",
      "props": [
-      "Alice is notified, inside the account and by email"
+      "Alice is notified by email"
      ],
      "note": null,
      "g": "Legal consultation"
@@ -1634,7 +1682,7 @@
      "n": "Closed Won / Hired",
      "how": "Payment received.",
      "props": [],
-     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO Draft. Built, switched off while we test it.",
+     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO Draft, and the card here moves to Hired on its own. On for USPTO while we test; Puerto Rico is next.",
      "g": "Outcome"
     },
     {
@@ -1654,7 +1702,7 @@
    "id": "uspto",
    "name": "USPTO New Trademark",
    "status": "Stages 1 to 11 being built",
-   "intro": "The federal filing work, in the order your team set. Most automations for stages 1 to 11 are built and switched off while we test them.",
+   "intro": "The federal filing work, in the order your team set. Most automations for stages 1 to 11 are built, and we are getting them ready for you to test.",
    "stages": [
     {
      "n": "USPTO New Trademark",
@@ -1832,7 +1880,7 @@
    "id": "prto",
    "name": "PRTO Draft",
    "status": "Stages 1 to 11 being built",
-   "intro": "The Puerto Rico filing work, in the order your team set. Most automations for stages 1 to 11 are built and switched off while we test them.",
+   "intro": "The Puerto Rico filing work, in the order your team set. Most automations for stages 1 to 11 are built, and we are getting them ready for you to test.",
    "stages": [
     {
      "n": "PRTO New Trademark",
