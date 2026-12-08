@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Nov 13",
-  "iso": "2026-11-13"
+  "date": "Dec 8",
+  "iso": "2026-12-08"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -68,12 +68,12 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your weekly study guide is up and running at strengthfortodaywithdrj.com/guide. The Roadmap preview is built and waiting on your yes, and its four emails are set up and turned off.",
+ "status": "Your prayer request page, weekly study guide and Roadmap preview are all up and running, along with the emails behind them.",
  "pulse": {
   "lastMeeting": {
-   "date": "2026-11-09",
-   "label": "Last meeting · Nov 9",
-   "line": "Your study guide lives at one link that never changes"
+   "date": "2026-11-23",
+   "label": "Last meeting · Nov 23",
+   "line": "Your video openings: lead-in, then what they'll get"
   }
  },
  "launcher": {
@@ -113,16 +113,12 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "Two things are waiting on you",
+  "title": "Three things are waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
    {
-    "ask": "Look over the Roadmap preview and its four emails, then reply to Trey's email with yes, or your changes line by line.",
-    "where": "Everything to look at is on the Roadmap preview tab. You answer by replying to Trey's email.",
-    "button": {
-     "label": "Open the Roadmap preview",
-     "go": "roadmap"
-    }
+    "ask": "Say yes to one short email a week, sharing the new study guide with your whole list.",
+    "where": "Tell Trey on your next call."
    },
    {
     "ask": "Milestone 2 goes by two names in the book. Pick the one you want: Formation or Formidable Faith.",
@@ -136,7 +132,11 @@
       "note": "On Milestone 2's own title page inside the full book"
      }
     ],
-    "where": "Reply to Trey's email with the name you want."
+    "where": "Tell Trey the name you want on your next call."
+   },
+   {
+    "ask": "Choose which Psalm 119 messages go in your next ebook, and in what order.",
+    "where": "Tell Trey on your next call, then send your notes."
    }
   ]
  },
@@ -144,20 +144,21 @@
   "title": "Where we are now",
   "steps": [
    {
+    "name": "Prayer request page",
+    "st": "live",
+    "note": "In your menu, under Contact."
+   },
+   {
     "name": "Weekly study guide",
     "st": "live"
    },
    {
     "name": "Roadmap preview",
-    "st": "ask"
-   },
-   {
-    "name": "Prayer request form",
-    "st": "notbuilt",
-    "note": "You said yes to it on Nov 9."
+    "st": "live",
+    "note": "The four emails are on."
    }
   ],
-  "line": "Your weekly study guide is up and running at strengthfortodaywithdrj.com/guide. The Roadmap preview is built and waiting on your yes, and its four emails are set up and turned off."
+  "line": "Your prayer request page, weekly study guide and Roadmap preview are all up and running, along with the emails behind them."
  },
  "system": {
   "kick": "Your system",
@@ -169,55 +170,55 @@
    "From your Lives"
   ],
   "week": {
-   "intro": "This is the week of Nov 8. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
+   "intro": "This is the week of Dec 6. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
    "steps": [
     {
      "n": 1,
      "name": "Your Sunday Live",
-     "title": "What To Do When You Want God To Punish Someone Who Hurt You",
+     "title": "Why You Can't Fully Surrender to God (And How to Change It)!",
      "who": "You",
      "st": "live",
      "detail": "You preach Sunday morning, then teach the same message Live on YouTube from home that afternoon.",
      "button": "Open your Lives",
      "href": "https://www.youtube.com/@StrengthForTodayWithDr.J/streams",
-     "img": "assets/thumb-vH5BLuQz978.jpg",
+     "img": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
      "ic": "video",
      "address": "youtube.com/@StrengthForTodayWithDr.J",
-     "date": "Nov 8"
+     "date": "Dec 6"
     },
     {
      "n": 2,
      "name": "Blog post",
-     "title": "Is It Wrong to Pray for God to Punish Someone? What the Imprecatory Prayers Teach",
+     "title": "How to Fully Surrender to God: 3 Pointers From Psalm 119",
      "who": "Trey",
      "st": "live",
      "detail": "Each Live becomes a full post on your website with the video in it, written so people can find it on Google.",
      "button": "Open the newest post",
-     "href": "https://strengthfortodaywithdrj.com/is-it-wrong-to-pray-for-god-to-punish-someone/",
-     "img": "assets/shot-post.jpg",
+     "href": "https://strengthfortodaywithdrj.com/how-to-fully-surrender-to-god/",
+     "img": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
      "ic": "doc",
      "address": "strengthfortodaywithdrj.com"
     },
     {
      "n": 3,
      "name": "Weekly study guide",
-     "title": "Week of Nov 8",
+     "title": "Week of Dec 6",
      "who": "Trey",
      "st": "live",
      "detail": "The same message becomes this week's study guide: Watch, Read, Think, Talk, Pray. People can print it and forward it to a friend. Trey swaps in the new one each week.",
      "button": "Open this week's guide",
      "href": "https://strengthfortodaywithdrj.com/study-guide/",
-     "img": "assets/shot-study-guide.jpg",
+     "img": "assets/shot-guide.jpg",
      "ic": "pen",
      "address": "strengthfortodaywithdrj.com/study-guide"
     },
     {
      "n": 4,
      "name": "Sign-up at /guide",
-     "title": "The link you say at the end of your Live",
+     "title": "The study guide link in your descriptions",
      "who": "The reader",
      "st": "live",
-     "detail": "People ask for the guide at /guide. It's the one link you put in your descriptions and mention at the end of your Live, and it always leads to the newest guide. It never changes.",
+     "detail": "People sign up at /guide and get this week's guide by email. The link never changes, and it always leads to the newest guide.",
      "button": "Open /guide",
      "href": "https://strengthfortodaywithdrj.com/guide/",
      "img": "assets/shot-guide.jpg",
@@ -230,7 +231,7 @@
      "title": "Anchored in Strength, by email",
      "who": "Runs on its own",
      "st": "live",
-     "detail": "Everyone who signs up, on any of your forms, starts getting your Anchored in Strength devotionals by email.",
+     "detail": "Seven devotional emails, one a day. They start when someone joins Anchored in Strength. Prayer requests start them a day later, and study guide readers get an invitation after two days.",
      "button": "Open your homepage",
      "href": "https://strengthfortodaywithdrj.com/",
      "img": "assets/shot-home-anchored.jpg",
@@ -250,9 +251,9 @@
      "address": "strengthfortodaywithdrj.com/downloads"
     }
    ],
-   "line": "Once you say yes to the Roadmap preview, your descriptions also carry the link to Milestone 1 of The Warrior's Roadmap, free.",
+   "line": "Your Roadmap preview is ready too: Milestone 1 of The Warrior's Roadmap, free.",
    "lineLink": "See the Roadmap preview",
-   "stepLabel": "From your Nov 8 Live"
+   "stepLabel": "From your Dec 6 Live"
   },
   "ways": {
    "intro": "Every way someone joins your list, and the emails each one starts.",
@@ -268,9 +269,8 @@
        "who": "Runs on its own"
       },
       {
-       "t": "The weekly \"This week's study guide\" email, to your whole list",
-       "st": "off",
-       "stOnceBuilt": "off"
+       "t": "The weekly study guide email, to your whole list",
+       "st": "ask"
       }
      ],
      "img": "assets/shot-home-anchored.jpg"
@@ -281,19 +281,18 @@
      "st": "live",
      "starts": [
       {
-       "t": "Goes straight to this week's guide",
+       "t": "This week's guide, on the page and by email",
        "st": "live",
        "who": "Runs on its own"
       },
       {
-       "t": "Your devotionals",
+       "t": "An invitation to your devotionals, two days later",
        "st": "live",
        "who": "Runs on its own"
       },
       {
-       "t": "Study guide emails, including the weekly one to your whole list",
-       "st": "off",
-       "stOnceBuilt": "off"
+       "t": "The weekly study guide email, to your whole list",
+       "st": "ask"
       }
      ],
      "img": "assets/shot-guide.jpg"
@@ -301,12 +300,12 @@
     {
      "form": "Roadmap preview form",
      "where": "/roadmap-preview",
-     "st": "quiet",
+     "st": "live",
      "starts": [
       {
        "t": "The four Roadmap preview emails",
-       "st": "off",
-       "who": "Sends on its own once you say yes"
+       "st": "live",
+       "who": "Runs on its own"
       },
       {
        "t": "Your devotionals",
@@ -320,10 +319,25 @@
     },
     {
      "form": "Prayer request form",
-     "where": "Your website",
-     "st": "notbuilt",
-     "starts": [],
-     "note": "You said yes on Nov 9. Requests will come straight to your inbox, and the person joins Anchored in Strength."
+     "where": "/prayer-request, in your menu under Contact",
+     "st": "live",
+     "starts": [
+      {
+       "t": "The request comes to your inbox",
+       "st": "live",
+       "who": "Runs on its own"
+      },
+      {
+       "t": "A reply to the person who asked",
+       "st": "live",
+       "who": "Runs on its own"
+      },
+      {
+       "t": "Your devotionals, a day later",
+       "st": "live",
+       "who": "Runs on its own"
+      }
+     ]
     }
    ],
    "tagLine": "They're marked as \"{tag in plain words}\" so the right emails reach them.",
@@ -333,9 +347,45 @@
    "intro": "Each Live and the post it became, newest first.",
    "rows": [
     {
+     "date": "Live · Dec 6",
+     "title": "Why You Can't Fully Surrender to God (And How to Change It)!",
+     "became": "Became the post and this week's study guide",
+     "post": "How to Fully Surrender to God: 3 Pointers From Psalm 119",
+     "thumb": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=VYAAt2e3NNY",
+     "postHref": "https://strengthfortodaywithdrj.com/how-to-fully-surrender-to-god/"
+    },
+    {
+     "date": "Live · Nov 29",
+     "title": "You've Been Taught Wrong About These Verses! Here's What Scripture Says!",
+     "became": "Became the post and a study guide",
+     "post": "Did Jesus Really Call a Woman a Dog? 5 Hard Bible Questions Answered",
+     "thumb": "https://i.ytimg.com/vi/uuc2JykcU-w/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=uuc2JykcU-w",
+     "postHref": "https://strengthfortodaywithdrj.com/did-jesus-call-a-woman-a-dog/"
+    },
+    {
+     "date": "Live · Nov 22",
+     "title": "Noah's Flood: The Missing Evidence They Don't Want You to Find",
+     "became": "Became the post and a study guide",
+     "post": "Was Noah's Flood Global? 3 Lines of Evidence for a Worldwide Flood",
+     "thumb": "https://i.ytimg.com/vi/tjj3glmBNpM/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=tjj3glmBNpM",
+     "postHref": "https://strengthfortodaywithdrj.com/was-noahs-flood-global/"
+    },
+    {
+     "date": "Live · Nov 17",
+     "title": "When You Can't Find the Right Words: Praying Through Your Anger!",
+     "became": "Became the post and a study guide",
+     "post": "How to Pray When You're Angry at Someone: 5 Guardrails From the Imprecatory Prayers",
+     "thumb": "https://i.ytimg.com/vi/NmK0KTu-c00/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=NmK0KTu-c00",
+     "postHref": "https://strengthfortodaywithdrj.com/how-to-pray-when-you-are-angry/"
+    },
+    {
      "date": "Live · Nov 8",
      "title": "What To Do When You Want God To Punish Someone Who Hurt You",
-     "became": "Became the post and this week's study guide",
+     "became": "Became the post and a study guide",
      "post": "Is It Wrong to Pray for God to Punish Someone? What the Imprecatory Prayers Teach",
      "thumb": "assets/thumb-vH5BLuQz978.jpg",
      "watch": "https://www.youtube.com/watch?v=vH5BLuQz978",
@@ -425,14 +475,10 @@
   "h1": "Follow one reader from your video to the book",
   "intro": "This is the sneak peek we talked about: Milestone 1 of The Warrior's Roadmap, free. Here are the pages, the download and the four emails that follow, exactly as a reader gets them.",
   "ask": {
-   "title": "What you're approving, and how to answer",
+   "title": "One question for you",
    "items": [
     {
-     "label": "1 · Look it over",
-     "text": "The preview page, the download page, Milestone 1's cover and its new last page, the four emails, and the new line above the $27 order form."
-    },
-    {
-     "label": "2 · Pick Milestone 2's name",
+     "label": "Pick Milestone 2's name",
      "text": "Milestone 2 goes by two names in the book. Which one do you want?",
      "options": [
       {
@@ -446,17 +492,17 @@
      ]
     }
    ],
-   "reply": "Reply to Trey's email with \"yes\", or the exact changes, line by line.",
-   "bottom": "When you've read it all, reply to Trey's email with \"yes\" or your changes, and the name you want for Milestone 2."
+   "reply": "Tell Trey the name you want.",
+   "bottom": "See anything you want changed? Tell Trey the exact words, and he will update it."
   },
   "states": [
    {
     "t": "The pages",
-    "st": "quiet"
+    "st": "live"
    },
    {
     "t": "The four emails",
-    "st": "off"
+    "st": "live"
    },
    {
     "t": "Buyers are marked in your account",
@@ -465,32 +511,32 @@
   ],
   "pages": {
    "title": "What a reader sees, in order",
-   "line": "The pages are up, but nobody is sent to them until you say yes.",
+   "line": "The pages and emails are up and running.",
    "cards": [
     {
      "t": "The preview page",
-     "st": "quiet",
+     "st": "live",
      "img": "assets/shot-optin.jpg",
      "stop": 1,
      "tall": false
     },
     {
      "t": "The download page",
-     "st": "quiet",
+     "st": "live",
      "img": "assets/shot-download.jpg",
      "stop": 2,
      "tall": false
     },
     {
      "t": "Milestone 1 cover",
-     "st": "quiet",
+     "st": "live",
      "img": "assets/free-cover.jpg",
      "stop": 3,
      "tall": true
     },
     {
      "t": "Its new last page",
-     "st": "quiet",
+     "st": "live",
      "img": "assets/page31.jpg",
      "stop": 3,
      "tall": true
@@ -520,8 +566,8 @@
     "img": "assets/thumb-vH5BLuQz978.jpg",
     "href": "https://www.youtube.com/@StrengthForTodayWithDr.J/streams",
     "ic": "video",
-    "st": "ask",
-    "caption": "Once you say yes, this link goes in your video descriptions. Until then, nobody is sent to the preview.",
+    "st": "quiet",
+    "caption": "Mention it in your videos now and then, and put this link in those descriptions.",
     "button": "Open your Lives",
     "who": "You"
    },
@@ -532,7 +578,7 @@
     "img": "assets/shot-optin.jpg",
     "href": "https://strengthfortodaywithdrj.com/roadmap-preview/",
     "ic": "doc",
-    "st": "quiet",
+    "st": "live",
     "caption": "Where a reader asks for Milestone 1: first name, email, and the \"Get my free copy\" button.",
     "button": "Open the page"
    },
@@ -543,7 +589,7 @@
     "img": "assets/shot-download.jpg",
     "href": "https://strengthfortodaywithdrj.com/roadmap-preview-download/",
     "ic": "down",
-    "st": "quiet",
+    "st": "live",
     "caption": "Where they land right after signing up: the download button and where to start.",
     "button": "Open the page"
    },
@@ -554,7 +600,7 @@
     "img": "assets/free-cover.jpg",
     "href": "https://strengthfortodaywithdrj.com/wp-content/uploads/2026/11/The-Warriors-Roadmap-Milestone-1-Free-Preview-v6.pdf",
     "ic": "books",
-    "st": "quiet",
+    "st": "live",
     "caption": "On the cover, the ribbon reads \"Milestone 1 of 3 · Foundation · Free edition\" and the long subline is gone. The last page is new.",
     "button": "Open the PDF",
     "img2": "assets/page31.jpg",
@@ -569,7 +615,7 @@
     "kind": "email",
     "email": 0,
     "ic": "mail",
-    "who": "Sends on its own once you say yes"
+    "who": "Runs on its own"
    },
    {
     "name": "Email 2",
@@ -577,7 +623,7 @@
     "kind": "email",
     "email": 1,
     "ic": "mail",
-    "who": "Sends on its own once you say yes"
+    "who": "Runs on its own"
    },
    {
     "name": "Email 3",
@@ -585,7 +631,7 @@
     "kind": "email",
     "email": 2,
     "ic": "mail",
-    "who": "Sends on its own once you say yes"
+    "who": "Runs on its own"
    },
    {
     "name": "Email 4",
@@ -593,7 +639,7 @@
     "kind": "email",
     "email": 3,
     "ic": "mail",
-    "who": "Sends on its own once you say yes"
+    "who": "Runs on its own"
    },
    {
     "name": "The full Roadmap, $27",
@@ -612,7 +658,7 @@
   "emailPane": {
    "empty": "Tap an email on the left to read it the way it lands.",
    "header": "Email {n} · {when}",
-   "status": "off",
+   "status": "live",
    "from": "From",
    "fromValue": "Pastor Jeff Kaplan",
    "subject": "Subject",
@@ -1043,6 +1089,39 @@
  },
  "sessions": [
   {
+   "label": "Monday, Nov 23",
+   "iso": "2026-11-23",
+   "headline": "Your video openings: lead-in, then what they'll get",
+   "who": "You and Trey",
+   "covered": [
+    "How your views are growing on YouTube",
+    "Where viewers leave in the first 30 seconds of a video",
+    "What to say when this week's study guide isn't up yet",
+    "The Roadmap preview, on screen",
+    "First designs for your prayer request form",
+    "Your sermon plan, and a Psalm 119 ebook"
+   ],
+   "decided": [
+    "Video openings: your lead-in, then what they'll get by the end, then a short intro, then the message",
+    "The Roadmap preview: mention it in your videos now and then, with no paid promotion for now",
+    "If the new study guide isn't up yet, tell people it will be in the description in a couple of days"
+   ],
+   "built": [
+    {
+     "t": "Prayer request page, with its emails",
+     "st": "live"
+    },
+    {
+     "t": "Study guide emails",
+     "st": "live"
+    },
+    {
+     "t": "The Roadmap preview, with its four emails",
+     "st": "live"
+    }
+   ]
+  },
+  {
    "label": "Monday, Nov 9",
    "iso": "2026-11-09",
    "headline": "Your study guide lives at one link that never changes",
@@ -1072,12 +1151,12 @@
      "st": "live"
     },
     {
-     "t": "The Roadmap preview is built - waiting on your yes",
-     "st": "ask"
+     "t": "The Roadmap preview",
+     "st": "live"
     },
     {
-     "t": "Prayer request form - not built yet",
-     "st": "notbuilt"
+     "t": "Prayer request page",
+     "st": "live"
     }
    ]
   },
@@ -1103,8 +1182,8 @@
      "st": "live"
     },
     {
-     "t": "Roadmap preview - built",
-     "st": "ask"
+     "t": "Roadmap preview - up and running",
+     "st": "live"
     }
    ]
   },
@@ -1141,6 +1220,8 @@
   }
  ],
  "decisions": [
+  "The Roadmap preview: mention it in your videos now and then, with no paid promotion for now (Nov 23)",
+  "Video openings: your lead-in, then what they'll get by the end, then a short intro, then the message (Nov 23)",
   "/guide is the one address for the study guide (Nov 9)",
   "The Roadmap preview is the whole first part, free (Nov 9)",
   "The study guide is the one you say out loud. The Roadmap preview link goes in your descriptions once you say yes. (Nov 9)",
@@ -1190,6 +1271,16 @@
      "The Roadmap preview is the whole first part, free",
      "The study guide is the one you say out loud. The Roadmap preview link goes in your descriptions once you say yes."
     ]
+   },
+   {
+    "date": "Nov 23",
+    "iso": "2026-11-23",
+    "headline": "Your video openings: lead-in, then what they'll get",
+    "decided": [
+     "Video openings: your lead-in, then what they'll get by the end, then a short intro, then the message",
+     "The Roadmap preview: mention it in your videos now and then, with no paid promotion for now",
+     "If the new study guide isn't up yet, tell people it will be in the description in a couple of days"
+    ]
    }
   ],
   "nowTitle": "Now",
@@ -1206,14 +1297,19 @@
     "st": "live"
    },
    {
-    "t": "Roadmap preview is built",
-    "s": "From Nov 9: the whole first Milestone, free - waiting on your yes",
-    "st": "ask"
+    "t": "Roadmap preview is up and running",
+    "s": "From Nov 9: the whole first Milestone, free. From Nov 23: mention it now and then, no paid promotion for now",
+    "st": "live"
    },
    {
-    "t": "Prayer request form",
-    "s": "Not built yet - you said yes on Nov 9",
-    "st": "notbuilt"
+    "t": "Prayer request page is up and running",
+    "s": "From Nov 9, when you said yes: in your menu under Contact",
+    "st": "live"
+   },
+   {
+    "t": "A benefit line in your video openings",
+    "s": "From Nov 23: lead-in, then what they'll get, then a short intro",
+    "st": "live"
    }
   ],
   "covered": "What we covered",
@@ -1343,7 +1439,7 @@
  "together": {
   "kick": "Working with us",
   "h1": "Who does what, and how to reach Trey",
-  "intro": "Your part is the Sunday message and your yes. Trey does the rest.",
+  "intro": "Your part is the Sunday message and your feedback. Trey does the rest.",
   "you": {
    "title": "Your part",
    "sub": "Four things",
@@ -1360,12 +1456,12 @@
     },
     {
      "t": "Your descriptions",
-     "s": "Put strengthfortodaywithdrj.com/guide in every video description. The Roadmap preview link goes in too, once you say yes.",
+     "s": "Put strengthfortodaywithdrj.com/guide in every video description. The Roadmap preview link goes in too, in the videos where you mention it.",
      "ic": "link"
     },
     {
-     "t": "Your yes",
-     "s": "Read what Trey sends and reply yes, or your exact changes, line by line.",
+     "t": "Your feedback",
+     "s": "Look over what Trey puts up, and send your exact changes, line by line.",
      "ic": "check"
     }
    ],
@@ -1389,7 +1485,7 @@
     },
     {
      "t": "Sign-up pages and emails",
-     "s": "Built in your account. New emails stay turned off until you say yes.",
+     "s": "Built in your account, and they run on their own.",
      "ic": "form"
     },
     {
@@ -1435,10 +1531,10 @@
     "s": "Send it by email or text. Trey makes the change and lets you know when it's done."
    },
    {
-    "t": "Approving your words",
-    "s": "Anything in your voice waits for your yes. Send back the exact changes, line by line.",
+    "t": "Changing your words",
+    "s": "See something that does not sound like you? Send the exact changes, line by line.",
     "btn": {
-     "label": "See what's waiting",
+     "label": "See the Roadmap preview",
      "go": "roadmap",
      "kind": "line"
     }

@@ -562,7 +562,7 @@ $('#roadmap').innerHTML=`${ph({kick:R.kick,h1:R.h1,intro:R.intro})}<div class="w
 <section class="journey" id="journey"><div class="jh"><div><h3>${esc(R.pages.title)}</h3><p>${esc(R.pages.line)}</p></div>
 <div class="sw-tog" role="group" aria-label="${esc(R.switch.label)}"><span class="lb">${esc(R.switch.label)}</span>${R.switch.options.map((o,i)=>`<button type="button" class="${i===0?'on':''}" data-b="${i}" aria-pressed="${i===0}">${esc(o)}</button>`).join('')}</div></div>
 <div class="jrow jrow1">${row1}</div>
-<div class="rlab"><b>${esc(R.states[1].t)}</b>${chip('off')}</div>
+<div class="rlab"><b>${esc(R.states[1].t)}</b>${chip(R.states[1].st)}</div>
 <div class="jrow jrow2">${inv?`<span class="brk" aria-hidden="true"><span>${esc(inv)}</span></span>`:''}<span class="exit" aria-hidden="true"><i></i></span>${row2}</div>
 <p class="bmsg">${esc(R.switch.boughtMsg)}</p><p class="line2">${esc(R.pathLine)}</p></section>
 <section class="jopen" id="jopen" aria-live="polite"></section>
