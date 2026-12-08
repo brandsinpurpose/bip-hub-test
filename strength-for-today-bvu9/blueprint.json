@@ -68,12 +68,12 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your prayer request page, weekly study guide and Roadmap preview are all up and running, along with the emails behind them.",
+ "status": "Your prayer request page is live, your views are growing, and your Psalm 119 ebook is next.",
  "pulse": {
   "lastMeeting": {
-   "date": "2026-11-23",
-   "label": "Last meeting · Nov 23",
-   "line": "Your video openings: lead-in, then what they'll get"
+   "date": "2026-12-08",
+   "label": "Last meeting · Dec 8",
+   "line": "Ideas first, then you record"
   }
  },
  "launcher": {
@@ -113,12 +113,16 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "Three things are waiting on you",
+  "title": "Four things are waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
    {
-    "ask": "Say yes to one short email a week, sharing the new study guide with your whole list.",
-    "where": "Tell Trey on your next call."
+    "ask": "Send your eight Psalm 119 manuscripts, so they can become your next ebook.",
+    "where": "Email them to Trey."
+   },
+   {
+    "ask": "Send each message to Trey before you record it. He sends back a few angles, and you pick one.",
+    "where": "Email it to Trey early in the week."
    },
    {
     "ask": "Milestone 2 goes by two names in the book. Pick the one you want: Formation or Formidable Faith.",
@@ -132,11 +136,11 @@
       "note": "On Milestone 2's own title page inside the full book"
      }
     ],
-    "where": "Tell Trey the name you want on your next call."
+    "where": "Tell Trey by email or on your next call."
    },
    {
-    "ask": "Choose which Psalm 119 messages go in your next ebook, and in what order.",
-    "where": "Tell Trey on your next call, then send your notes."
+    "ask": "Say yes to one short email a week, sharing the new study guide with your whole list.",
+    "where": "Tell Trey by email or on your next call."
    }
   ]
  },
@@ -158,7 +162,7 @@
     "note": "The four emails are on."
    }
   ],
-  "line": "Your prayer request page, weekly study guide and Roadmap preview are all up and running, along with the emails behind them."
+  "line": "Your prayer request page is live, your views are growing, and your Psalm 119 ebook is next."
  },
  "system": {
   "kick": "Your system",
@@ -1089,6 +1093,35 @@
  },
  "sessions": [
   {
+   "label": "Tuesday, Dec 8",
+   "iso": "2026-12-08",
+   "headline": "Ideas first, then you record",
+   "who": "You and Trey",
+   "covered": [
+    "Your new prayer request page",
+    "Your Psalm 119 series, finished in eight messages",
+    "Finding an angle people already care about",
+    "Your idea for videos about The Chosen",
+    "Your video views, month by month",
+    "Offering the study guide near the start of a video"
+   ],
+   "decided": [
+    "Try it: send your message before you record, and Trey sends back three to six angles to pick from",
+    "Add videos about The Chosen, on top of your Sunday Live",
+    "Keep your thumbnail and recording routine"
+   ],
+   "built": [
+    {
+     "t": "Prayer request page, with its emails",
+     "st": "live"
+    },
+    {
+     "t": "Psalm 119 ebook",
+     "st": "notbuilt"
+    }
+   ]
+  },
+  {
    "label": "Monday, Nov 23",
    "iso": "2026-11-23",
    "headline": "Your video openings: lead-in, then what they'll get",
@@ -1220,6 +1253,9 @@
   }
  ],
  "decisions": [
+  "Try it: send your message before you record, and Trey sends back three to six angles to pick from (Dec 8)",
+  "Add videos about The Chosen, on top of your Sunday Live (Dec 8)",
+  "Keep your thumbnail and recording routine (Dec 8)",
   "The Roadmap preview: mention it in your videos now and then, with no paid promotion for now (Nov 23)",
   "Video openings: your lead-in, then what they'll get by the end, then a short intro, then the message (Nov 23)",
   "/guide is the one address for the study guide (Nov 9)",
@@ -1281,6 +1317,16 @@
      "The Roadmap preview: mention it in your videos now and then, with no paid promotion for now",
      "If the new study guide isn't up yet, tell people it will be in the description in a couple of days"
     ]
+   },
+   {
+    "date": "Dec 8",
+    "iso": "2026-12-08",
+    "headline": "Ideas first, then you record",
+    "decided": [
+     "Try it: send your message before you record, and Trey sends back three to six angles to pick from",
+     "Add videos about The Chosen, on top of your Sunday Live",
+     "Keep your thumbnail and recording routine"
+    ]
    }
   ],
   "nowTitle": "Now",
@@ -1310,6 +1356,11 @@
     "t": "A benefit line in your video openings",
     "s": "From Nov 23: lead-in, then what they'll get, then a short intro",
     "st": "live"
+   },
+   {
+    "t": "Psalm 119 ebook",
+    "s": "From Dec 8: starts when your manuscripts are in",
+    "st": "notbuilt"
    }
   ],
   "covered": "What we covered",
@@ -1465,7 +1516,7 @@
      "ic": "check"
     }
    ],
-   "note": "You don't need to send your manuscript. The study guide is made from your Live.",
+   "note": "Send your message before you record, and Trey will send back a few angles. Your study guide is still made from your Live.",
    "photo": "assets/jeff.png",
    "photoAlt": "Pastor Jeff Kaplan"
   },
