@@ -761,7 +761,7 @@
   {
    "id": "S1.1",
    "f": "f1",
-   "name": "S1.1 · Paid sign-up → Make them a client",
+   "name": "S1.1 Paid USPTO package → Open USPTO card",
    "why": "When a USPTO registration package is paid, a card opens in USPTO New Trademark and the paralegal gets an email. Filing fees never open a card.",
    "stages": [
     "USPTO New Trademark"
@@ -847,7 +847,7 @@
   {
    "id": "S1.2",
    "f": "f1",
-   "name": "S1.2 · New Service → Send worksheet + reminders",
+   "name": "S1.2 Paid card opens → Send worksheet (USPTO + PRTO)",
    "why": "Thirty minutes after a paid card opens in either pipeline, the client gets the worksheet and the card moves to Trademark Registration Worksheet. Cards added by hand or imported are skipped.",
    "stages": [
     "Trademark Registration Worksheet"
@@ -885,7 +885,7 @@
   {
    "id": "S1.3",
    "f": "f1",
-   "name": "S1.3 · Worksheet returned → Review task",
+   "name": "S1.3 Worksheet returned → Alert team (USPTO only)",
    "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a USPTO card, it moves to Worksheet Review and the client gets a confirmation email. Switched on. A new version that also handles PRTO cards is built and switched off until we test it.",
    "stages": [
     "Worksheet Review"
