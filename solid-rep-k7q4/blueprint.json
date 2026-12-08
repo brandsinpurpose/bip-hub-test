@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Monday, December 7, 2026",
+ "updated": "Tuesday, December 8, 2026",
  "status": "Most automations for stages 1 to 11 of USPTO and PRTO are built and being tested. One is on: the worksheet alert (S1.3).",
  "pulse": [
   {
@@ -509,7 +509,7 @@
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and approval alerts for both pipelines. Built and switched off until we turn them on together. In your account they sit in the main Automations list."
+   "sub": "Team reminders and approval alerts for both pipelines. Built and switched off until we turn them on together. In your account they sit in the Services · 3 Team Work folder."
   },
   {
    "id": "zz",
@@ -797,6 +797,7 @@
      "k": "email",
      "t": "Send email",
      "d": "Welcome email to the client",
+     "c": "Paused for now, so the worksheet email is the first one a client gets.",
      "m": {
       "subj": "Welcome to Solid Rep, {{contact.first_name}}",
       "body": "Hi {{contact.first_name}},\n\nThank you for choosing Solid Rep to protect {{contact.mark_to_register}}. Your payment went through, and our team is getting started.\n\nIn a moment you'll receive one more email: your Trademark Registration Worksheet. It gives our attorneys the details we need to prepare your application. Please complete it as soon as you can, since we begin as soon as it's back.\n\nIf you have any questions, just reply to this email.\n\nWarmly,\nThe Solid Rep Team"
@@ -885,7 +886,7 @@
    "id": "S1.3",
    "f": "f1",
    "name": "S1.3 · Worksheet returned → Review task",
-   "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a USPTO card, it moves to Worksheet Review and the client gets a confirmation email. PRTO cards come next. Switched on.",
+   "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a USPTO card, it moves to Worksheet Review and the client gets a confirmation email. Switched on. A new version that also handles PRTO cards is built and switched off until we test it.",
    "stages": [
     "Worksheet Review"
    ],
