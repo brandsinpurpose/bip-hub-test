@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Tuesday, December 8, 2026",
+ "updated": "Wednesday, December 9, 2026",
  "status": "Potential Client is built and switched on for your team to test. USPTO and PRTO are next.",
  "pulse": [
   {
@@ -533,13 +533,13 @@
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1 and S1.3 are on for testing. S1.1b and S1.2 are built and come on next."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and S1.3 are on for testing. The new S1.3, which also handles Puerto Rico cards, is built and switched off until we test it."
   },
   {
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and approval alerts for both pipelines. S3.1, S3.5, S3.6 and S3.8 are on for testing. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and approval alerts for both pipelines. S3.1, S3.3, S3.5, S3.6 and S3.8 are on for testing, and S3.7 is built and switched off. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "zz",
@@ -646,7 +646,7 @@
   {
    "id": "PC3",
    "f": "pc",
-   "name": "PC3 Orientation booked → Move card",
+   "name": "PC3 Orientation Scheduled → Move card",
    "why": "Booking a Service Orientation Call moves the card. If there is no card yet, it opens one.",
    "stages": [
     "Orientation Scheduled"
@@ -669,7 +669,7 @@
   {
    "id": "PC4",
    "f": "pc",
-   "name": "PC4 Orientation done 24 + 72 hours → Alert paralegal + admin",
+   "name": "PC4 Orientation Completed 24 + 72 hours → Alert paralegal + admin",
    "why": "While a card sits in Orientation Completed, Camila and admin get a reminder at 24 hours and again at 72. Moving the card stops them.",
    "stages": [
     "Orientation Completed"
@@ -717,7 +717,7 @@
   {
    "id": "PC5",
    "f": "pc",
-   "name": "PC5 Consultation not booked in 24 hours → Alert paralegal",
+   "name": "PC5 Legal Consultation Pending Booking 24 hours → Alert paralegal",
    "why": "If the paid consultation is not booked within a day, the paralegal gets an alert.",
    "stages": [
     "Legal Consultation Pending Booking"
@@ -745,7 +745,7 @@
   {
    "id": "PC6",
    "f": "pc",
-   "name": "PC6 Consultation booked → Move card + email attorney",
+   "name": "PC6 Legal Consultation Scheduled → Move card + email attorney",
    "why": "Booking the legal consultation moves the card and emails Attorney Cabrera.",
    "stages": [
     "Legal Consultation Scheduled"
@@ -778,7 +778,7 @@
   {
    "id": "PC7",
    "f": "pc",
-   "name": "PC7 Estimate unpaid 72 hours → Alert paralegal + admin",
+   "name": "PC7 Pending Acceptance / Payment 72 hours → Alert paralegal + admin",
    "why": "If an estimate is still unpaid after three days, the paralegal and admin get an alert.",
    "stages": [
     "Pending Acceptance / Payment"
@@ -910,7 +910,7 @@
      }
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S1.2",
@@ -948,7 +948,7 @@
      "d": "Stage: Trademark Registration Worksheet"
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S1.3",
@@ -1032,6 +1032,23 @@
    "live": "on"
   },
   {
+   "id": "S1.3new",
+   "f": "f1",
+   "name": "S1.3 NEW Worksheet returned → Alert team (USPTO + PRTO)",
+   "why": "The new version of S1.3. It also finds a Puerto Rico card, since a client filing in both offices fills out one worksheet. Built and switched off until we test it; then it replaces S1.3.",
+   "stages": [
+    "Worksheet Review"
+   ],
+   "trigs": [
+    {
+     "t": "Survey submitted",
+     "d": "Filter: Survey is Solid Rep - Trademark Registration Worksheet"
+    }
+   ],
+   "steps": [],
+   "live": "off"
+  },
+  {
    "id": "S3.1",
    "f": "f3",
    "name": "S3.1 Worksheet Review waiting → Alert paralegal",
@@ -1083,7 +1100,7 @@
    "id": "S3.3",
    "f": "f3",
    "name": "S3.3 Attorney call booked → Alert attorney",
-   "why": "Attorney Cabrera gets an email when a client books the Attorney Assessment Call, and again an hour before. We finish it once we know which calendar clients use.",
+   "why": "Attorney Cabrera gets an email when a client books the Attorney Assessment Call, and again an hour before.",
    "stages": [
     "Attorney Assessment Call"
    ],
@@ -1110,7 +1127,7 @@
      "d": "Reminder to Attorney Cabrera"
     }
    ],
-   "live": "proposed"
+   "live": "on"
   },
   {
    "id": "S3.5",
