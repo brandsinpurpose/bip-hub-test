@@ -23,13 +23,13 @@
    "list": [
     "The Spanish wording for your client emails, or your OK for us to translate them for Attorney Cabrera to review",
     "How long to wait before an alert when a legal consultation is booked but not paid",
-    "Your Clio clients, filled into the shared sheet Trey sends you"
+    "Your Clio contacts and matters, exported from Clio as CSV files"
    ],
    "s": "Reply to Trey's email anytime, or bring it to your next meeting.",
    "short": [
     "Spanish email wording",
     "Unpaid consultation timing",
-    "Clio sheet"
+    "Clio export"
    ],
    "act": [
     null,
@@ -268,8 +268,8 @@
    "Right after the client approves the search report, in USPTO and in PRTO (Dec 14)"
   ],
   [
-   "Your Clio clients come over through a shared sheet",
-   "One row per trademark, with its pipeline and stage, so each client lands in the right place (Dec 14)"
+   "Your Clio clients come over from a Clio export",
+   "Your team exports contacts and matters from Clio, we line everyone up, and your team only confirms the stage of each open matter (Dec 14)"
   ],
   [
    "Reminders run on their real timing",
