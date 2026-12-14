@@ -7,8 +7,8 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Wednesday, December 9, 2026",
- "status": "Potential Client is built and switched on for your team to test. USPTO and PRTO are next.",
+ "updated": "Monday, December 14, 2026",
+ "status": "Your Potential Client feedback is built in, and USPTO and PRTO are ready for your team to test.",
  "pulse": [
   {
    "k": "last",
@@ -19,15 +19,17 @@
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "2 things",
+   "b": "3 things",
    "list": [
-    "Test Potential Client with your team once Trey emails you, and send any changes",
-    "Your Clio clients, sorted by pipeline and stage"
+    "The Spanish wording for your client emails, or your OK for us to translate them for Attorney Cabrera to review",
+    "How long to wait before an alert when a legal consultation is booked but not paid",
+    "Your Clio clients, filled into the shared sheet Trey sends you"
    ],
    "s": "Reply to Trey's email anytime, or bring it to your next meeting.",
    "short": [
-    "Test with your team",
-    "Clio client list"
+    "Spanish email wording",
+    "Unpaid consultation timing",
+    "Clio sheet"
    ],
    "act": [
     null,
@@ -245,6 +247,58 @@
   }
  ],
  "decisions": [
+  [
+   "Reminders show up inside SmartFunnels Pro too",
+   "Each Potential Client reminder also appears in Camila's notifications, next to the email (Dec 14, from your feedback)"
+  ],
+  [
+   "Legal consultations are paid at booking",
+   "Online bookings already charge the $350 fee before the call is confirmed. The new check covers bookings your team makes by hand, and it is switched on once you tell us how long to wait (Dec 14, from your feedback)"
+  ],
+  [
+   "Preferred Language is on the contact form",
+   "Visitors pick English or Español when they ask a question (Dec 14)"
+  ],
+  [
+   "One worksheet moves both cards",
+   "A client filing in both offices fills out one worksheet, and both cards move to Worksheet Review (Dec 14)"
+  ],
+  [
+   "Additional Class Offered is 8th on both boards",
+   "Right after the client approves the search report, in USPTO and in PRTO (Dec 14)"
+  ],
+  [
+   "Your Clio clients come over through a shared sheet",
+   "One row per trademark, with its pipeline and stage, so each client lands in the right place (Dec 14)"
+  ],
+  [
+   "Reminders run on their real timing",
+   "24 and 72 hours after orientation, 24 hours for an unbooked consultation, 72 hours for an unpaid estimate. The short test timing is gone (Dec 14)"
+  ],
+  [
+   "Source is a dropdown your team can edit",
+   "A new Lead Source field on every card, with a starter list you can change in Settings > Custom Fields. The original Source field stays as it is because the sign-up automations use it (Dec 14, from your feedback)"
+  ],
+  [
+   "Trademark Application Draft Link",
+   "Renamed from Application Draft Link. Same field, nothing else changed (Dec 14, from your feedback)"
+  ],
+  [
+   "The application PDF and the final search report attach to the card",
+   "Two new places on every card: Trademark Application PDF and Conflict Search Report PDF (final) (Dec 14, from your feedback)"
+  ],
+  [
+   "Preferred Language on every contact",
+   "English or Español, and your team can change it any time. The Spanish emails come once we have the wording (Dec 14, from your feedback)"
+  ],
+  [
+   "A notes page for the attorney's call",
+   "Added on its own when a card reaches Legal Consultation Scheduled, filled in with the client's answers (Dec 14, from your feedback)"
+  ],
+  [
+   "A 14-day check on potential clients",
+   "Expected Close Date stays as it is; the team gets an alert if a card is still open at 14 days (Dec 14, from your feedback)"
+  ],
   [
    "The Attorney Assessment Call uses the Initial Legal Assessment calendar",
    "Confirmed by email (Dec 8)"
@@ -527,19 +581,19 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "All nine Potential Client automations are built, in this folder, and switched on for your team to test."
+   "sub": "Thirteen Potential Client automations live here. Eleven are on. PC11 and PC11a, the check for a consultation booked but not paid, are built and switched off until you tell us how long to wait. Each reminder also shows up as an alert inside SmartFunnels Pro for Camila."
   },
   {
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and S1.3 are on for testing. The new S1.3, which also handles Puerto Rico cards, is built and switched off until we test it."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and the new S1.3 are on. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet, and the older USPTO-only version is switched off."
   },
   {
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and approval alerts for both pipelines. S3.1, S3.3, S3.5, S3.6 and S3.8 are on for testing, and S3.7 is built and switched off. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and approval alerts for both pipelines. All six are on for your team to test: S3.1, S3.3, S3.5, S3.6, S3.7 and S3.8. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "zz",
@@ -639,6 +693,11 @@
       "subj": "No orientation booked yet: {{contact.name}}",
       "body": "{{contact.name}} reached out 2 days ago and hasn't booked a Service Orientation Call yet.\nPlease reach out and help them book it. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
     }
    ],
    "live": "on"
@@ -710,6 +769,11 @@
       "subj": "Still waiting on the next step: {{contact.name}}",
       "body": "It has been 72 hours since {{contact.name}}'s orientation and the card is still in Orientation Completed. Please send the legal consultation link or the estimate. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
     }
    ],
    "live": "on"
@@ -738,6 +802,11 @@
       "subj": "Consultation not booked: {{contact.name}}",
       "body": "{{contact.name}} has not booked the legal consultation yet. The card has been in Legal Consultation Pending Booking for 24 hours. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
     }
    ],
    "live": "on"
@@ -799,6 +868,11 @@
       "subj": "Unpaid estimate: {{contact.name}}",
       "body": "{{contact.name}}'s estimate is still unpaid after 72 hours. Phone: {{contact.phone}} Email: {{contact.email}}"
      }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
     }
    ],
    "live": "on"
@@ -825,6 +899,159 @@
     }
    ],
    "live": "on"
+  },
+  {
+   "id": "PC9",
+   "f": "pc",
+   "name": "PC9 Potential Client card open 14 days → Alert paralegal + admin",
+   "why": "Your target is to close a potential client in 7 to 14 days. If a card is still open after 14 days, Camila and admin get a reminder to move it forward or close it. Expected Close Date is left as it is.",
+   "stages": [
+    "Potential Client (PC)"
+   ],
+   "trigs": [
+    {
+     "t": "Card is created",
+     "d": "In the Potential Client (PC) pipeline"
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "14 days"
+    },
+    {
+     "k": "if",
+     "t": "Check",
+     "d": "The card is still open and still in Potential Client (PC)"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Emails to paralegal@ and admin@",
+     "m": {
+      "to": "paralegal@solidreptm.com and admin@solidreptm.com",
+      "subj": "Open 14 days: {{contact.name}}",
+      "body": "This potential client card has been open for 14 days. Please check where it stands and move it forward or close it. Contact: {{contact.name}}, {{contact.email}}, {{contact.phone}}."
+     }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "PC10",
+   "f": "pc",
+   "name": "PC10 Legal Consultation Scheduled → Add attorney notes template",
+   "why": "When a consultation is booked, a note is added to the client's record with their Preliminary Factual Information answers, plus blank lines Attorney Cabrera fills in during or after the call. Nothing is sent to the client.",
+   "stages": [
+    "Legal Consultation Scheduled"
+   ],
+   "trigs": [
+    {
+     "t": "Card moves to a stage",
+     "d": "Legal Consultation Scheduled"
+    }
+   ],
+   "steps": [
+    {
+     "k": "note",
+     "t": "Add a note to the contact",
+     "d": "Title: Preliminary Factual Information",
+     "m": {
+      "to": "The client's record (Notes)",
+      "subj": "Preliminary Factual Information",
+      "body": "Trademark (exact words), goods or services, whether it includes a logo, first use date, who will own the trademark, phone and email - filled in from their answers.\nATTORNEY NOTES (fill in during or after the call)\nClasses:\nFiling basis (use in commerce or intent to use):\nConflicts or concerns:\nEstimate or next step:"
+     }
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "PC11",
+   "f": "pc",
+   "name": "PC11 Legal consultation booked, not paid → Alert paralegal",
+   "why": "Online bookings already charge the $350 fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off until you tell us how long to wait.",
+   "stages": [
+    "Legal Consultation Scheduled"
+   ],
+   "trigs": [
+    {
+     "t": "Appointment booked",
+     "d": "Legal Consultation calendar"
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "Your waiting time (1 hour for now)"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Was it paid?",
+     "branches": [
+      {
+       "l": "Not paid",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Consultation booked but not paid: {{contact.name}}",
+          "body": "{{contact.name}} booked a legal consultation but no payment was received. Please follow up for the $350 fee before the call."
+         }
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Alert inside SmartFunnels Pro for Camila"
+        }
+       ]
+      },
+      {
+       "l": "Paid",
+       "s": []
+      }
+     ]
+    },
+    {
+     "k": "tag",
+     "t": "Remove contact tag",
+     "d": "consultation-paid, so the next booking is checked fresh"
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "PC11a",
+   "f": "pc",
+   "name": "PC11a Legal consultation paid → Tag consultation-paid",
+   "why": "When a legal consultation is paid at booking, the contact gets the tag consultation-paid, so PC11 knows it was paid. Built and switched off.",
+   "stages": [
+    "Legal Consultation Scheduled"
+   ],
+   "trigs": [
+    {
+     "t": "Payment received",
+     "d": "From a calendar booking"
+    }
+   ],
+   "steps": [
+    {
+     "k": "tag",
+     "t": "Add contact tag",
+     "d": "consultation-paid"
+    }
+   ],
+   "live": "off"
   },
   {
    "id": "S1.1",
@@ -954,7 +1181,7 @@
    "id": "S1.3",
    "f": "f1",
    "name": "S1.3 Worksheet returned → Alert team (USPTO only)",
-   "why": "When the worksheet comes back, the paralegal and admin get an email. If the client has a USPTO card, it moves to Worksheet Review and the client gets a confirmation email. Switched on. A new version that also handles PRTO cards is built and switched off until we test it.",
+   "why": "The first version, for USPTO cards only. The new S1.3 replaced it and it is switched off.",
    "stages": [
     "Worksheet Review"
    ],
@@ -1029,13 +1256,13 @@
      ]
     }
    ],
-   "live": "on"
+   "live": "off"
   },
   {
    "id": "S1.3new",
    "f": "f1",
    "name": "S1.3 NEW Worksheet returned → Alert team (USPTO + PRTO)",
-   "why": "The new version of S1.3. It also finds a Puerto Rico card, since a client filing in both offices fills out one worksheet. Built and switched off until we test it; then it replaces S1.3.",
+   "why": "When the worksheet comes back, the client's card moves to Worksheet Review in USPTO, PRTO or both, the paralegal and admin get an email, and the client gets a confirmation. If no card is found, your team still gets the alert. Tested on Dec 14.",
    "stages": [
     "Worksheet Review"
    ],
@@ -1045,8 +1272,71 @@
      "d": "Filter: Survey is Solid Rep - Trademark Registration Worksheet"
     }
    ],
-   "steps": [],
-   "live": "off"
+   "steps": [
+    {
+     "k": "if",
+     "t": "Find opportunity",
+     "d": "Find their USPTO card, then their PRTO card",
+     "branches": [
+      {
+       "l": "USPTO card",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update opportunity",
+         "d": "Stage: Worksheet Review"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@, copy to admin@"
+        },
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Confirmation to the client"
+        },
+        {
+         "k": "opp",
+         "t": "Update opportunity",
+         "d": "Their PRTO card too, if they have one"
+        }
+       ]
+      },
+      {
+       "l": "PRTO card only",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update opportunity",
+         "d": "Stage: Worksheet Review"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Emails to paralegal@ and admin@"
+        },
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Confirmation to the client"
+        }
+       ]
+      },
+      {
+       "l": "No card yet",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@, copy to admin@"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "on"
   },
   {
    "id": "S3.1",
@@ -1334,7 +1624,7 @@
      ]
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S3.8",
@@ -1554,7 +1844,12 @@
   "PC5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/ef38cf62-c016-4c03-875a-602007a49471",
   "PC6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a1d166e9-dc51-4112-9baa-a8068cc4b02e",
   "PC7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/bd339567-1190-4a7b-9fd5-b43be69de79a",
-  "PC8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/f844d2f0-c02f-4998-b5c8-9b9fa09b04a3"
+  "PC8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/f844d2f0-c02f-4998-b5c8-9b9fa09b04a3",
+  "PC9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0cf10430-ccba-41ee-aece-675492ee938b",
+  "PC10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b688af5a-3909-43d4-8378-4d7c6451f3e9",
+  "PC11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22f60815-490e-45ff-b9d9-ed5cace713dc",
+  "PC11a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/5244616e-558a-4a78-8e56-ee15fa9ae885",
+  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c49cda98-38ad-490e-a369-366e1bae3d38"
  },
  "together": [
   {
@@ -1604,7 +1899,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Potential Client is ready for your team to test. Next is getting the first 11 stages of USPTO New Trademark and PRTO Draft ready to test."
+  "line": "USPTO and PRTO are ready for your team to test, with the steps in Trey's email. After that come the dates for the stages after filing, then bringing your Clio clients over."
  },
  "meetingLinks": [
   {
@@ -1631,7 +1926,8 @@
      "n": "Potential Client (PC)",
      "how": "Someone fills in the contact form, or your team adds them by hand after a call. They get an email with the orientation booking link, and for the contact form, admin and paralegal get an alert.",
      "props": [
-      "Alert to the paralegal if no orientation is booked within 48 hours of the invitation, to reach out the way the person prefers"
+      "Alert to the paralegal if no orientation is booked within 48 hours of the invitation, to reach out the way the person prefers",
+      "If the card is still open after 14 days, an alert to the paralegal and admin"
      ],
      "note": null,
      "g": "Getting to know them"
@@ -1672,7 +1968,8 @@
      "n": "Legal Consultation Scheduled",
      "how": "Booked on the Legal Consultation calendar.",
      "props": [
-      "Alice is notified by email"
+      "Alice is notified by email",
+      "A note with their Preliminary Factual Information answers and blank lines for the attorney is added to their record"
      ],
      "note": null,
      "g": "Legal consultation"
