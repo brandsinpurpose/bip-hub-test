@@ -8,30 +8,33 @@
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
  "updated": "Tuesday, December 15, 2026",
- "status": "Your Potential Client feedback is built in, and USPTO and PRTO are ready for your team to test.",
+ "status": "Your answers are in, and USPTO and PRTO are ready for your team to test this week.",
  "pulse": [
   {
    "k": "last",
-   "label": "Last meeting · Dec 8",
-   "b": "Testing plan and how Potential Client should work",
-   "s": "Potential Client is built and on for your team to test"
+   "label": "Last meeting · Dec 15",
+   "b": "Your answers and the plan to January",
+   "s": "Changes go in before your Thursday test"
   },
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "3 things",
+   "b": "4 things",
    "list": [
-    "The Spanish wording for your client emails, or your OK for us to translate them for Attorney Cabrera to review",
-    "How long to wait before an alert when a legal consultation is booked but not paid",
-    "Your Clio contacts and matters, exported from Clio as CSV files"
+    "The Spanish wording for your client emails, by the end of the week",
+    "Your USPTO and PRTO test feedback, by Friday",
+    "Your Clio contacts sheet, by Friday, then the matters by stage",
+    "Your business address in Settings, Business Profile, so invoices show it"
    ],
-   "s": "Reply to Trey's email anytime, or bring it to your next meeting.",
+   "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
     "Spanish email wording",
-    "Unpaid consultation timing",
-    "Clio export"
+    "Test feedback",
+    "Clio contacts sheet",
+    "Business address"
    ],
    "act": [
+    null,
     null,
     null,
     null
@@ -82,6 +85,31 @@
   }
  ],
  "sessions": [
+  {
+   "d": "Tue Dec 15, 2026",
+   "t": "Your answers and the plan to January",
+   "who": "Fiarah and Trey",
+   "cov": [
+    "How the approval emails carry the search report and application links",
+    "Your answers on Spanish, the consultation alert, START NOW and invoices",
+    "Bringing your Clio clients over",
+    "The next two weeks before your break"
+   ],
+   "dec": [
+    "Each client email goes out once, in English and Spanish together, for now",
+    "The alert for a consultation booked but not paid waits 24 hours",
+    "Clients pay right on the START NOW form, and Stripe sends the receipt",
+    "The orientation email goes out within minutes of the contact form",
+    "Invoices come from admin@ and are signed Solid Rep",
+    "A card needs its link or document before it moves to an approval stage"
+   ],
+   "next": [
+    "Trey makes these changes before your test on Thursday",
+    "Your team tests USPTO and PRTO and sends feedback by Friday",
+    "Fiarah sends the Spanish wording and a first Clio contacts sheet by Friday",
+    "Attorney Cabrera joins the next meeting for a walk-through of Potential Client and USPTO"
+   ]
+  },
   {
    "d": "Tue Dec 8, 2026",
    "t": "Testing plan and Potential Client",
@@ -248,12 +276,28 @@
  ],
  "decisions": [
   [
-   "Reminders show up inside SmartFunnels Pro too",
-   "Each Potential Client reminder also appears in Camila's notifications, next to the email (Dec 14, from your feedback)"
+   "One email in both languages, for now",
+   "Each client email goes out once with English and Spanish together. Your team writes the Spanish. Choosing the language per client can come later (Dec 15)"
+  ],
+  [
+   "Consultation alert waits 24 hours",
+   "If a consultation your team booked by hand has no payment after 24 hours, the paralegal gets an alert (Dec 15)"
+  ],
+  [
+   "START NOW takes payment",
+   "Clients pay on the START NOW form and Stripe sends the receipt (Dec 15)"
+  ],
+  [
+   "Invoices come from Solid Rep",
+   "Invoice emails come from admin@ and are signed Solid Rep (Dec 15)"
   ],
   [
    "Legal consultations are paid at booking",
-   "Online bookings already charge the $350 fee before the call is confirmed. The new check covers bookings your team makes by hand, and it is switched on once you tell us how long to wait (Dec 14, from your feedback)"
+   "Online bookings already charge the $350 fee before the call is confirmed. The new check covers bookings your team makes by hand (Dec 14, from your feedback)"
+  ],
+  [
+   "Reminders show up inside SmartFunnels Pro too",
+   "Each Potential Client reminder also appears in Camila's notifications, next to the email (Dec 14, from your feedback)"
   ],
   [
    "Preferred Language is on the contact form",
@@ -1899,7 +1943,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "USPTO and PRTO are ready for your team to test, with the steps in Trey's email. After that come the dates for the stages after filing, then bringing your Clio clients over."
+  "line": "Your team tests USPTO and PRTO this week. Next we walk Attorney Cabrera through it, then bring your Clio clients over."
  },
  "meetingLinks": [
   {
