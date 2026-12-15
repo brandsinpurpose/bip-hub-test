@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Monday, December 14, 2026",
+ "updated": "Tuesday, December 15, 2026",
  "status": "Your Potential Client feedback is built in, and USPTO and PRTO are ready for your team to test.",
  "pulse": [
   {
@@ -587,7 +587,7 @@
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and the new S1.3 are on. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet, and the older USPTO-only version is switched off."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and the new S1.3 are on. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet. The older USPTO-only version moved to the archive on Dec 15."
   },
   {
    "id": "f3",
@@ -598,8 +598,8 @@
   {
    "id": "zz",
    "code": "ZZ",
-   "name": "zz Archive · September demos (off)",
-   "sub": "The demo automations from our September walkthrough. All switched off and not part of your process. Kept for reference, never deleted."
+   "name": "zz Archive · old demos and tests (off)",
+   "sub": "The demo automations from our September walkthrough, the older USPTO-only S1.3, and test copies we use to try changes safely. All switched off. None of them run, and none are part of your process."
   }
  ],
  "automations": [
@@ -1179,9 +1179,9 @@
   },
   {
    "id": "S1.3",
-   "f": "f1",
+   "f": "zz",
    "name": "S1.3 Worksheet returned → Alert team (USPTO only)",
-   "why": "The first version, for USPTO cards only. The new S1.3 replaced it and it is switched off.",
+   "why": "Replaced on Dec 14 by the new S1.3, which handles USPTO and Puerto Rico cards from one worksheet. Switched off and moved to the archive on Dec 15.",
    "stages": [
     "Worksheet Review"
    ],
@@ -1256,7 +1256,7 @@
      ]
     }
    ],
-   "live": "off"
+   "live": "unused"
   },
   {
    "id": "S1.3new",
