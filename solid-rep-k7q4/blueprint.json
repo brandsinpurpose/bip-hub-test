@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Tuesday, December 15, 2026",
+ "updated": "Wednesday, December 16, 2026",
  "status": "Your answers are in, and USPTO and PRTO are ready for your team to test this week.",
  "pulse": [
   {
@@ -684,7 +684,7 @@
    "id": "PC1b",
    "f": "pc",
    "name": "PC1b Potential Client card opens → Send orientation link",
-   "why": "Any new card in the first column, from the website or made by hand, sends the person the orientation link after five minutes. Cards put straight into Orientation Scheduled get nothing. While you test, it only emails Solid Rep and Brands In Purpose addresses.",
+   "why": "Any new card in the first column, from the website or made by hand, sends the person the orientation link about two minutes later, so they can book while they still have their phone in hand. Cards put straight into Orientation Scheduled get nothing.",
    "stages": [
     "Potential Client (PC)"
    ],
@@ -698,7 +698,7 @@
     {
      "k": "wait",
      "t": "Wait",
-     "d": "5 minutes, then check the card is still in this stage"
+     "d": "2 minutes, then check the card is still in this stage"
     },
     {
      "k": "email",
