@@ -113,13 +113,9 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "Three things are waiting on you",
+  "title": "Two things are waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
-   {
-    "ask": "Pick a title for your Psalm 119 book.",
-    "where": "Tell Trey by email or on your next call."
-   },
    {
     "ask": "Send your sermon notes after your lean-in statement is done. Trey sends back a few angles before your Live.",
     "where": "Email them to Trey."
