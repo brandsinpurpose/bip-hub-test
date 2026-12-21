@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 8",
-  "iso": "2026-12-08"
+  "date": "Dec 21",
+  "iso": "2026-12-21"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -68,12 +68,12 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your prayer request page is live, your views are growing, and your Psalm 119 ebook is next.",
+ "status": "Your Psalm 119 ebook is underway, and your first Chosen video is next.",
  "pulse": {
   "lastMeeting": {
-   "date": "2026-12-08",
-   "label": "Last meeting · Dec 8",
-   "line": "Ideas first, then you record"
+   "date": "2026-12-21",
+   "label": "Last meeting · Dec 21",
+   "line": "Formidable Faith, and The Chosen starts with the three kings"
   }
  },
  "launcher": {
@@ -113,34 +113,20 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "Four things are waiting on you",
+  "title": "Three things are waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
    {
-    "ask": "Send your eight Psalm 119 manuscripts, so they can become your next ebook.",
+    "ask": "Pick a title for your Psalm 119 book.",
+    "where": "Tell Trey by email or on your next call."
+   },
+   {
+    "ask": "Send your sermon notes after your lean-in statement is done. Trey sends back a few angles before your Live.",
     "where": "Email them to Trey."
    },
    {
-    "ask": "Send each message to Trey before you record it. He sends back a few angles, and you pick one.",
-    "where": "Email it to Trey early in the week."
-   },
-   {
-    "ask": "Milestone 2 goes by two names in the book. Pick the one you want: Formation or Formidable Faith.",
-    "options": [
-     {
-      "name": "Formation",
-      "note": "On the contents page (page 2), the new last page of Milestone 1, and Email 3"
-     },
-     {
-      "name": "Formidable Faith",
-      "note": "On Milestone 2's own title page inside the full book"
-     }
-    ],
-    "where": "Tell Trey by email or on your next call."
-   },
-   {
-    "ask": "Say yes to one short email a week, sharing the new study guide with your whole list.",
-    "where": "Tell Trey by email or on your next call."
+    "ask": "Swap the thumbnails on your last three Lives for ones with a real frame of you and a little more context in the text.",
+    "where": "In YouTube Studio."
    }
   ]
  },
@@ -160,9 +146,14 @@
     "name": "Roadmap preview",
     "st": "live",
     "note": "The four emails are on."
+   },
+   {
+    "name": "Psalm 119 ebook",
+    "st": "notbuilt",
+    "note": "Free, as a gift for people who sign up."
    }
   ],
-  "line": "Your prayer request page is live, your views are growing, and your Psalm 119 ebook is next."
+  "line": "Your Psalm 119 ebook is underway, and your first Chosen video is next."
  },
  "system": {
   "kick": "Your system",
@@ -1093,6 +1084,45 @@
  },
  "sessions": [
   {
+   "label": "Monday, Dec 21",
+   "iso": "2026-12-21",
+   "headline": "Formidable Faith, and The Chosen starts with the three kings",
+   "who": "You and Trey",
+   "covered": [
+    "Mentioning the free study guide in your intro",
+    "Why your last three thumbnails may be getting fewer views",
+    "Your Psalm 119 ebook",
+    "Your first video about The Chosen",
+    "Sending your sermon notes early",
+    "Your doctorate, for Google",
+    "The name for Milestone 2"
+   ],
+   "decided": [
+    "Milestone 2 is Formidable Faith",
+    "Your first Chosen video covers the three kings, from a pastor's view of whether it matches Scripture",
+    "Your sermon notes come to Trey early in the week, and he sends back angles before your Live",
+    "Thumbnails use a real frame of you from the Live, with more context in the text"
+   ],
+   "built": [
+    {
+     "t": "Your About page and posts now tell Google they're written by you",
+     "st": "live"
+    },
+    {
+     "t": "A new picture on the study guide sign-up page",
+     "st": "live"
+    },
+    {
+     "t": "Prayer requests go to your Strength for Today email",
+     "st": "live"
+    },
+    {
+     "t": "Psalm 119 ebook",
+     "st": "notbuilt"
+    }
+   ]
+  },
+  {
    "label": "Tuesday, Dec 8",
    "iso": "2026-12-08",
    "headline": "Ideas first, then you record",
@@ -1267,7 +1297,11 @@
   "Never change the sermon to chase views (Oct 26)",
   "Text overlay: 3 to 7 words, never the same as the title (Oct 12)",
   "Video clips over still images for B-roll (Oct 12)",
-  "The Warrior's Roadmap is $27"
+  "The Warrior's Roadmap is $27",
+  "Milestone 2 is Formidable Faith (Dec 21)",
+  "Your first Chosen video covers the three kings (Dec 21)",
+  "Your sermon notes come to Trey early in the week (Dec 21)",
+  "Your Psalm 119 ebook is free, a gift for people who sign up (Dec 21)"
  ],
  "meetingsPage": {
   "kick": "Past meetings",
@@ -1278,6 +1312,17 @@
   "copied": "Copied",
   "whoLine": "Our meetings are just you and Trey.",
   "timeline": [
+   {
+    "date": "Dec 21",
+    "iso": "2026-12-21",
+    "headline": "Formidable Faith, and The Chosen starts with the three kings",
+    "decided": [
+     "Milestone 2 is Formidable Faith",
+     "Your first Chosen video covers the three kings, from a pastor's view of whether it matches Scripture",
+     "Your sermon notes come to Trey early in the week, and he sends back angles before your Live",
+     "Thumbnails use a real frame of you from the Live, with more context in the text"
+    ]
+   },
    {
     "date": "Oct 12",
     "iso": "2026-10-12",
