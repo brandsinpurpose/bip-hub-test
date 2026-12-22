@@ -7,8 +7,8 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Monday, December 21, 2026",
- "status": "USPTO and PRTO are on for your team to test, and your contact form and booking pages have your logo and colors.",
+ "updated": "Tuesday, December 22, 2026",
+ "status": "The automations for after filing are in your account, and the approvals now happen on the card.",
  "pulse": [
   {
    "k": "last",
@@ -19,24 +19,21 @@
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "5 things",
+   "b": "4 things",
    "list": [
-    "Answers to the questions in Trey's December 21 emails",
-    "Your USPTO and PRTO test feedback",
     "Your Clio contacts sheet, then the matters by stage",
-    "The Spanish wording for your client emails",
+    "The product groups for START NOW",
+    "The Spanish wording for the orientation email",
     "Your business address in Settings, Business Profile, so invoices show it"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
-    "Email questions",
-    "Test feedback",
     "Clio contacts sheet",
-    "Spanish email wording",
+    "Product groups",
+    "Orientation Spanish",
     "Business address"
    ],
    "act": [
-    null,
     null,
     null,
     null,
@@ -289,6 +286,26 @@
  ],
  "decisions": [
   [
+   "Approvals happen on the card",
+   "The PDF goes on the card. Attorney Cabrera chooses APPROVED or NO, and an approved card moves on by itself (Dec 22)"
+  ],
+  [
+   "Your team records the client's approval",
+   "When the client approves by email, your team marks it on the card and the date is saved (Dec 22)"
+  ],
+  [
+   "Attorney call invitations are sent by hand",
+   "Only Attorney Cabrera's own alerts stay automatic at that stage (Dec 22)"
+  ],
+  [
+   "Additional Class Offered comes right after the attorney call",
+   "On both boards, because your team knows after that call whether an extra class is needed (Dec 22, from your email)"
+  ],
+  [
+   "Invoices come from admin@ and Solid Rep",
+   "Set in your invoice settings (Dec 22)"
+  ],
+  [
    "One email in both languages, for now",
    "Each client email goes out once with English and Spanish together. Your team writes the Spanish. Choosing the language per client can come later (Dec 15)"
   ],
@@ -299,10 +316,6 @@
   [
    "START NOW takes payment",
    "Clients pay on the START NOW form and Stripe sends the receipt (Dec 15)"
-  ],
-  [
-   "Invoices come from Solid Rep",
-   "Invoice emails come from admin@ and are signed Solid Rep (Dec 15)"
   ],
   [
    "Legal consultations are paid at booking",
@@ -319,10 +332,6 @@
   [
    "One worksheet moves both cards",
    "A client filing in both offices fills out one worksheet, and both cards move to Worksheet Review (Dec 14)"
-  ],
-  [
-   "Additional Class Offered is 8th on both boards",
-   "Right after the client approves the search report, in USPTO and in PRTO (Dec 14)"
   ],
   [
    "Your Clio clients come over from a Clio export",
@@ -638,7 +647,7 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "Thirteen Potential Client automations live here. Eleven are on. PC11 and PC11a, the check for a consultation booked but not paid, are built and switched off. It will wait the 24 hours you chose, and we test it before it goes on. Each reminder also shows up as an alert inside SmartFunnels Pro for Camila."
+   "sub": "Thirteen Potential Client automations live here, and all are on. Each reminder also shows up as an alert inside SmartFunnels Pro."
   },
   {
    "id": "f1",
@@ -650,7 +659,19 @@
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and approval alerts for both pipelines. All six are on for your team to test: S3.1, S3.3, S3.5, S3.6, S3.7 and S3.8. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+  },
+  {
+   "id": "f4",
+   "code": "S4",
+   "name": "USPTO and PRTO · After filing, by stage",
+   "sub": "Reminders that start when a card enters a stage after filing."
+  },
+  {
+   "id": "f5",
+   "code": "S5",
+   "name": "USPTO and PRTO · After filing, by date",
+   "sub": "Reminders that count from a date your team saves on the card. If you change a date, the reminder already waiting keeps its old day and the ones after it use the new date."
   },
   {
    "id": "zz",
@@ -830,7 +851,7 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
+     "d": "Alert inside SmartFunnels Pro for Camila and Fiarah, with each email"
     }
    ],
    "live": "on"
@@ -929,7 +950,7 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
+     "d": "Alert inside SmartFunnels Pro for Camila and Fiarah, with each email"
     }
    ],
    "live": "on"
@@ -995,7 +1016,7 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Alert inside SmartFunnels Pro for Camila, with each email"
+     "d": "Alert inside SmartFunnels Pro for Camila and Fiarah, with each email"
     }
    ],
    "live": "on"
@@ -1003,15 +1024,16 @@
   {
    "id": "PC10",
    "f": "pc",
-   "name": "PC10 Legal Consultation Scheduled → Add attorney notes template",
-   "why": "When a consultation is booked, a note is added to the client's record with their Preliminary Factual Information answers, plus blank lines Attorney Cabrera fills in during or after the call. Nothing is sent to the client.",
+   "name": "PC10 Orientation or Legal Consultation Scheduled → Add preliminary sheet to Notes",
+   "why": "When an orientation or a consultation is scheduled, the Preliminary Factual Information sheet is added once to the client's Notes, with their answers filled in and blank lines for Attorney Cabrera. Nothing is sent to the client.",
    "stages": [
+    "Orientation Scheduled",
     "Legal Consultation Scheduled"
    ],
    "trigs": [
     {
      "t": "Card moves to a stage",
-     "d": "Legal Consultation Scheduled"
+     "d": "Orientation Scheduled or Legal Consultation Scheduled"
     }
    ],
    "steps": [
@@ -1032,7 +1054,7 @@
    "id": "PC11",
    "f": "pc",
    "name": "PC11 Legal consultation booked, not paid → Alert paralegal",
-   "why": "Online bookings already take the fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off. It will wait the 24 hours you chose, and we test it before it goes on.",
+   "why": "Online bookings already take the fee. If your team books a consultation by hand and no payment comes in within 24 hours, the paralegal gets an email and Camila gets an alert.",
    "stages": [
     "Legal Consultation Scheduled"
    ],
@@ -1046,7 +1068,7 @@
     {
      "k": "wait",
      "t": "Wait",
-     "d": "Your waiting time (1 hour for now)"
+     "d": "24 hours"
     },
     {
      "k": "if",
@@ -1063,7 +1085,7 @@
          "m": {
           "to": "paralegal@solidreptm.com",
           "subj": "Consultation booked but not paid: {{contact.name}}",
-          "body": "{{contact.name}} booked a legal consultation but no payment was received. Please follow up for the $350 fee before the call."
+          "body": "{{contact.name}} booked a legal consultation 24 hours ago and no payment was received. Please follow up on the consultation fee before the call."
          }
         },
         {
@@ -1085,7 +1107,7 @@
      "d": "consultation-paid, so the next booking is checked fresh"
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "PC11a",
@@ -1108,7 +1130,7 @@
      "d": "consultation-paid"
     }
    ],
-   "live": "off"
+   "live": "on"
   },
   {
    "id": "S1.1",
@@ -1477,6 +1499,49 @@
    "live": "on"
   },
   {
+   "id": "S3.4",
+   "f": "f3",
+   "name": "S3.4 Attorney call stage, 24 hours → Confirm the call happened",
+   "why": "A day after a card enters Attorney Assessment Call, the paralegal and admin are asked to confirm the call happened and whether more services were offered.",
+   "stages": [
+    "Attorney Assessment Call"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Attorney Assessment Call",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours, then checks the card is still there"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com",
+     "m": {
+      "to": "paralegal@solidreptm.com",
+      "subj": "Did the attorney call happen? {{contact.name}}",
+      "body": ""
+     }
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to admin@solidreptm.com",
+     "m": {
+      "to": "admin@solidreptm.com",
+      "subj": "Did the attorney call happen? {{contact.name}}",
+      "body": ""
+     }
+    }
+   ],
+   "live": "on"
+  },
+  {
    "id": "S3.5",
    "f": "f3",
    "name": "S3.5 Draft waiting → Remind paralegal",
@@ -1589,7 +1654,7 @@
    "id": "S3.7",
    "f": "f3",
    "name": "S3.7 Attorney approval needed → Email attorney + remind",
-   "why": "Attorney Cabrera gets an email with the link when a search report or application needs her approval. If it is still waiting after 72 hours, the paralegal gets a reminder.",
+   "why": "Attorney Cabrera gets one email with a link to the card. She opens the PDF on the card and chooses APPROVED or NO. If it is still waiting after 72 hours, the paralegal gets a reminder.",
    "stages": [
     "Conflict Search Report Approval by Attorney",
     "Application Draft Approval by Attorney"
@@ -1602,41 +1667,14 @@
    ],
    "steps": [
     {
-     "k": "if",
-     "t": "If",
-     "d": "What needs approval?",
-     "branches": [
-      {
-       "l": "Search report",
-       "s": [
-        {
-         "k": "notify",
-         "t": "Send internal notification",
-         "d": "Email to acabrera@solidreptm.com",
-         "m": {
-          "to": "acabrera@solidreptm.com",
-          "subj": "For your approval: search report for {{contact.name}}",
-          "body": "A Conflict Search Report is ready for your review. Client: {{contact.name}}. Trademark: {{opportunity.trademark_name}}. Report: {{opportunity.conflict_search_report_link}}"
-         }
-        }
-       ]
-      },
-      {
-       "l": "Application",
-       "s": [
-        {
-         "k": "notify",
-         "t": "Send internal notification",
-         "d": "Email to acabrera@solidreptm.com",
-         "m": {
-          "to": "acabrera@solidreptm.com",
-          "subj": "For your approval: application for {{contact.name}}",
-          "body": "A trademark application draft is ready for your review. Client: {{contact.name}}. Trademark: {{opportunity.trademark_name}}. Application: {{opportunity.application_draft_link}}"
-         }
-        }
-       ]
-      }
-     ]
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Attorney decision starts at WAITING"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to acabrera@solidreptm.com"
     },
     {
      "k": "wait",
@@ -1644,41 +1682,9 @@
      "d": "72 hours, then checks the card is still there"
     },
     {
-     "k": "if",
-     "t": "If",
-     "d": "What is still waiting?",
-     "branches": [
-      {
-       "l": "Search report",
-       "s": [
-        {
-         "k": "notify",
-         "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Attorney approval pending: search report for {{contact.name}}",
-          "body": "The Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for Attorney Cabrera for 72 hours. Please follow up with her."
-         }
-        }
-       ]
-      },
-      {
-       "l": "Application",
-       "s": [
-        {
-         "k": "notify",
-         "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Attorney approval pending: application for {{contact.name}}",
-          "body": "The application draft for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for Attorney Cabrera for 72 hours. Please follow up with her."
-         }
-        }
-       ]
-      }
-     ]
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
     }
    ],
    "live": "on"
@@ -1735,6 +1741,1217 @@
        ]
       }
      ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S3.10",
+   "f": "f3",
+   "name": "S3.10 Attorney decision on the search report",
+   "why": "When Attorney Cabrera chooses APPROVED, the date is saved and the card moves to client approval by itself. When she chooses NO, the paralegal gets an email with her notes, updates the report and moves the card back.",
+   "stages": [
+    "Conflict Search Report Approval by Attorney"
+   ],
+   "trigs": [
+    {
+     "t": "The attorney decision on the search report changes",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What did she choose?",
+     "branches": [
+      {
+       "l": "APPROVED",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Saves the approval date and moves the card to Conflict Search Report Approval by Client"
+        }
+       ]
+      },
+      {
+       "l": "NO",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Sets the decision back to WAITING"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Search report not approved: {{contact.name}}",
+          "body": ""
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S3.11",
+   "f": "f3",
+   "name": "S3.11 Attorney decision on the application",
+   "why": "The same approval for the application draft.",
+   "stages": [
+    "Application Draft Approval by Attorney"
+   ],
+   "trigs": [
+    {
+     "t": "The attorney decision on the application changes",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What did she choose?",
+     "branches": [
+      {
+       "l": "APPROVED",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Saves the approval date and moves the card to Application Draft Approval by Client"
+        }
+       ]
+      },
+      {
+       "l": "NO",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Sets the decision back to WAITING"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Application draft not approved: {{contact.name}}",
+          "body": ""
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S3.12",
+   "f": "f3",
+   "name": "S3.12 Client approval recorded → Tell the paralegal",
+   "why": "Your team records the client's approval on the card. The date is saved, the paralegal is told what comes next, and 72 hours after an application is approved the system checks that it was filed.",
+   "stages": [
+    "Conflict Search Report Approval by Client",
+    "Application Draft Approval by Client"
+   ],
+   "trigs": [
+    {
+     "t": "The client's decision is set to APPROVED on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What was approved?",
+     "branches": [
+      {
+       "l": "Search report",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Saves the approval date"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Client approved the search report: {{contact.name}}",
+          "body": ""
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application",
+       "s": [
+        {
+         "k": "opp",
+         "t": "Update the card",
+         "d": "Saves the approval date"
+        },
+        {
+         "k": "wait",
+         "t": "Wait",
+         "d": "1 hour"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Ready to file: {{contact.name}}",
+          "body": ""
+         }
+        },
+        {
+         "k": "wait",
+         "t": "Wait",
+         "d": "until 72 hours after approval, then checks the card has not moved"
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Not marked as filed: {{contact.name}}",
+          "body": ""
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.1",
+   "f": "f4",
+   "name": "S4.1 Application filed → Tell the paralegal",
+   "why": "When an application is filed, the paralegal is asked to email the client a confirmation.",
+   "stages": [
+    "Application Filed"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Application Filed",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.2",
+   "f": "f4",
+   "name": "S4.2 Office action → Reminders at 72 hours, 15, 30, 60 and 80 days",
+   "why": "Keeps an office action moving while the card stays in this stage. The paralegal gets every reminder; Attorney Cabrera joins from day 15.",
+   "stages": [
+    "Office Action Notice Received"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Office Action Notice Received",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "72 hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until day 15, 30, 60 and 80, checking the card each time"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and acabrera@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.3",
+   "f": "f4",
+   "name": "S4.3 Office action answered → Status checks at 30, 45 and 60 days",
+   "why": "After the answer is sent, the paralegal is reminded to check for a reply.",
+   "stages": [
+    "Office Action Answered"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Office Action Answered",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until day 30, 45 and 60, checking the card each time"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.4",
+   "f": "f4",
+   "name": "S4.4 PRTO ready to publish → Remind paralegal",
+   "why": "Reminds the paralegal to complete the publication after 24 hours, and again after 72 hours.",
+   "stages": [
+    "PRTO Publish for Opposition"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to PRTO Publish for Opposition",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours, then 72 hours, checking the card each time"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.5",
+   "f": "f4",
+   "name": "S4.5 Card needs a date → Ask the paralegal",
+   "why": "If a card reaches a stage without the date that stage needs, the paralegal is asked to add it, because the reminders count from that date.",
+   "stages": [
+    "Published for Opposition Notice",
+    "PRTO Publish for Opposition",
+    "PRTO Published for Opposition",
+    "Notice of Allowance Received",
+    "Statement of Use Filed",
+    "Extension of Time Filed"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to a stage that needs a date",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "15 minutes"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the date on the card?",
+     "branches": [
+      {
+       "l": "Missing",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com",
+         "m": {
+          "to": "paralegal@solidreptm.com",
+          "subj": "Date needed on the card: {{contact.name}}",
+          "body": ""
+         }
+        }
+       ]
+      },
+      {
+       "l": "There",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.6",
+   "f": "f4",
+   "name": "S4.6 Opposition received → Attorney at once, team follow-ups",
+   "why": "Attorney Cabrera is told right away. The paralegal is reminded to contact the client after 24 hours, then at 60 and 90 days; admin joins at 90.",
+   "stages": [
+    "Opposition Received"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Opposition Received",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to acabrera@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until day 60, then day 90, checking the card each time"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com, and admin@solidreptm.com at day 90"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.7",
+   "f": "f4",
+   "name": "S4.7 Extension needed → Send the invoice",
+   "why": "Reminds the paralegal after 24 hours to send the client the extension invoice.",
+   "stages": [
+    "Extension of Time Needed"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Extension of Time Needed",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.8",
+   "f": "f4",
+   "name": "S4.8 Registration notice → Certificate delivery",
+   "why": "The paralegal is reminded to share the certificate after 24 hours. At 10 and 15 days the paralegal and admin check it was delivered.",
+   "stages": [
+    "Registration Notice Received"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Registration Notice Received",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "until day 10, then day 15, checking the card each time"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.9",
+   "f": "f4",
+   "name": "S4.9 Certificate sent → Social media reminder",
+   "why": "72 hours after the certificate is sent, the paralegal is reminded about the social media post.",
+   "stages": [
+    "Registration Certificate Sent"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Registration Certificate Sent",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "72 hours"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.10",
+   "f": "f4",
+   "name": "S4.10 Abandoned application → Attorney at once, follow-up at 30 days",
+   "why": "Attorney Cabrera is told right away. After 30 days the paralegal is reminded to check whether it can be revived.",
+   "stages": [
+    "Abandoned Application"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Abandoned Application",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to acabrera@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30 days"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S4.11",
+   "f": "f4",
+   "name": "S4.11 Abandoned registration → Attorney at once, follow-up at 90 days",
+   "why": "Attorney Cabrera is told right away. After 90 days the paralegal is reminded to follow up.",
+   "stages": [
+    "Abandoned Registration"
+   ],
+   "trigs": [
+    {
+     "t": "A card is moved to Abandoned Registration",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to acabrera@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "90 days"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.1",
+   "f": "f5",
+   "name": "S5.1 Filing date → Checks at 30, 60 and 90 days",
+   "why": "Admin is reminded to check the trademark office for news while the card stays in Application Filed.",
+   "stages": [
+    "Application Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Application Filing Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30, 60 and 90 days after the filing date, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to admin@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.2",
+   "f": "f5",
+   "name": "S5.2 USPTO publication date → Checks at 30 and 40 days",
+   "why": "At 30 days, the paralegal and admin check for an opposition. At 40 days, the paralegal checks for the Notice of Allowance (1(b)) or the Registration Notice (1(a)).",
+   "stages": [
+    "Published for Opposition Notice"
+   ],
+   "trigs": [
+    {
+     "t": "Publication Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30 and 40 days after publication, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.3",
+   "f": "f5",
+   "name": "S5.3 PRTO publication date → Reminders at 1, 30, 45 and 60 days",
+   "why": "The paralegal tells the client the next day, then checks at 30, 45 and 60 days. Admin joins at 45 and 60.",
+   "stages": [
+    "PRTO Published for Opposition"
+   ],
+   "trigs": [
+    {
+     "t": "Publication Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "1, 30, 45 and 60 days after publication, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com, and admin@solidreptm.com at 45 and 60 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.4",
+   "f": "f5",
+   "name": "S5.4 PRTO publication notice → Check at 15 days",
+   "why": "Admin checks on the publication 15 days after the notice arrived.",
+   "stages": [
+    "PRTO Publish for Opposition"
+   ],
+   "trigs": [
+    {
+     "t": "Publication Notice Received Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "15 days after the notice, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to admin@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.5",
+   "f": "f5",
+   "name": "S5.5 Opposition date → Reminders at 15 and 30 days",
+   "why": "The paralegal checks on the opposition.",
+   "stages": [
+    "Opposition Received"
+   ],
+   "trigs": [
+    {
+     "t": "Opposition Received Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "15 and 30 days after the opposition date, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.6",
+   "f": "f5",
+   "name": "S5.6 Notice of Allowance → Reminders at 1, 30, 60, 90, 100 and 180 days",
+   "why": "For Intent to Use (1(b)) trademarks: ask the client for proof of use, then follow up until the Statement of Use is filed or an extension starts. Admin joins at 90 days.",
+   "stages": [
+    "Notice of Allowance Received"
+   ],
+   "trigs": [
+    {
+     "t": "Notice of Allowance Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "1, 30, 60, 90, 100 and 180 days after the notice, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com, and admin@solidreptm.com at 90 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.7",
+   "f": "f5",
+   "name": "S5.7 Statement of Use filed → Checks at 15, 30 and 60 days",
+   "why": "The paralegal checks for the registration notice.",
+   "stages": [
+    "Statement of Use Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Statement of Use Filing Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "15, 30 and 60 days after filing, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.8",
+   "f": "f5",
+   "name": "S5.8 Office action deadline → Reminders before the deadline",
+   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "stages": [
+    "Office Action Notice Received"
+   ],
+   "trigs": [
+    {
+     "t": "Office Action Response Deadline is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30, 14, 7 and 2 days before the deadline. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com, and acabrera@solidreptm.com at 7 and 2 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.9",
+   "f": "f5",
+   "name": "S5.9 Opposition deadline → Reminders before the deadline",
+   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "stages": [
+    "Opposition Received"
+   ],
+   "trigs": [
+    {
+     "t": "Opposition Response Deadline is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30, 14, 7 and 2 days before the deadline. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com, and acabrera@solidreptm.com at 7 and 2 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.10",
+   "f": "f5",
+   "name": "S5.10 Statement of Use deadline → Reminders before the deadline",
+   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "stages": [
+    "Notice of Allowance Received",
+    "Extension of Time Needed",
+    "Extension of Time Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Statement of Use Deadline is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30, 14, 7 and 2 days before the deadline. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com, and acabrera@solidreptm.com at 7 and 2 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.11",
+   "f": "f5",
+   "name": "S5.11 First use, 18 months after filing (PRTO)",
+   "why": "For Intent to Use trademarks in Puerto Rico: the paralegal and admin are told to offer the Declaration of First Use. It keeps running after registration and stays quiet once the declaration is marked as filed.",
+   "stages": [
+    "Application Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Application Filing Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "18 months after filing, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.12",
+   "f": "f5",
+   "name": "S5.12 First use deadline → Reminders before the deadline (PRTO)",
+   "why": "Counts back from the three-year deadline saved on the card. If the deadline is extended, change the date on the card.",
+   "stages": [
+    "Application Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Declaration of First Use Deadline is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "180, 90, 30 and 7 days before the deadline. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com, and acabrera@solidreptm.com at 7 days"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.13",
+   "f": "f5",
+   "name": "S5.13 Extension filed → Call the client at 60, 90 and 180 days",
+   "why": "The paralegal calls the client about proof of use, and at 180 days checks the next deadline.",
+   "stages": [
+    "Extension of Time Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Extension Filing Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "60, 90 and 180 days after the extension was filed, at 9 in the morning. A reminder whose day has already passed is not sent"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card still open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.14",
+   "f": "f5",
+   "name": "S5.14 Extension payment request, 72 hours unpaid → Tell the paralegal",
+   "why": "Counts from the day your team sent the payment request, not from the day the card moved.",
+   "stages": [
+    "Extension of Time Needed"
+   ],
+   "trigs": [
+    {
+     "t": "Extension Payment Request Sent Date is saved on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "72 hours"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is it still unpaid?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.15",
+   "f": "f5",
+   "name": "S5.15 Extension paid → Tell the paralegal to file",
+   "why": "As soon as your team marks the extension as Paid on the card, the paralegal is told to file it.",
+   "stages": [
+    "Extension of Time Needed"
+   ],
+   "trigs": [
+    {
+     "t": "Extension Payment Status changes to Paid",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com"
     }
    ],
    "live": "on"
@@ -1891,7 +3108,7 @@
   "S3.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a95d8731-3486-4d4b-a9e8-a4741afe391b",
   "S3.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/eca71932-a17d-443c-9170-890eefc11cc4",
   "S3.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a1a2afc9-26c3-4e2f-8517-dcae7b754c0f",
-  "S3.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/125ede47-346d-436b-85e3-1ab5c3e6441c",
+  "S3.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/38901ad0-98cf-4bd1-9115-eff3cf949f8f",
   "S3.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/df8b1481-e844-4833-be06-8f25d7073f9a",
   "PC1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/27e6473a-7741-4094-8414-eb42f30ae42b",
   "PC1b": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/d38b8df3-0161-4c0f-895a-cb4f13a2c84c",
@@ -1906,7 +3123,27 @@
   "PC10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b688af5a-3909-43d4-8378-4d7c6451f3e9",
   "PC11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22f60815-490e-45ff-b9d9-ed5cace713dc",
   "PC11a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/5244616e-558a-4a78-8e56-ee15fa9ae885",
-  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c49cda98-38ad-490e-a369-366e1bae3d38"
+  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c49cda98-38ad-490e-a369-366e1bae3d38",
+  "S3.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/09f51bd0-6fb5-4414-848c-2ea2c3cb0806",
+  "S3.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c8d1efb0-63f5-4ad5-a34e-346883c5907f",
+  "S3.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/1d0a0c97-4564-4c0d-9f12-ef64642b142c",
+  "S3.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/2e5abd2e-4af8-40da-8712-bf149ce18658",
+  "S4.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/83e713e9-9a0f-4486-ba94-973f1bb6be71",
+  "S5.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/2e78724c-318c-4474-b68d-24b06c6c947c",
+  "S5.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/abe374c8-d3ee-4611-afa3-17152c8dc666",
+  "S5.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b447b721-0ad8-4817-a8a7-890e61f52c1e",
+  "S5.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/d1c471a8-2492-48df-aa9a-26f6437478ef",
+  "S5.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/bdd495eb-5783-4e26-a9b4-6990a1ce9b4a",
+  "S5.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0dab0656-81c8-4ffe-b3cb-cf18da69d52d",
+  "S5.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/da868e3d-93c6-409b-969f-0fd6e1ccf96d",
+  "S5.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3541b331-e800-4a1b-85c7-a39037126128",
+  "S5.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/14eba586-26f5-4b97-92b8-20bee3999548",
+  "S5.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9bb70e71-dcc8-41e7-ad9a-8d6add5fe337",
+  "S5.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a4a3a146-9ace-463f-afb2-72b02e5ca611",
+  "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/6e1103cc-763e-451b-bd3c-b588f64b2682",
+  "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/2240bf40-237e-4f5f-9659-32631a2a6a17",
+  "S5.14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/7e646079-750f-4353-af6b-4c675d3c5d87",
+  "S5.15": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1336b4a-a54e-4913-8267-958c6404888e"
  },
  "together": [
   {
@@ -1946,7 +3183,7 @@
  "pipeline": {
   "name": "",
   "view": "",
-  "intro": "Your account has 7 pipelines: 6 for the new process, plus Original Draft, the earlier single pipeline. Pick one to see its stages with the same names and in the same order as your board. Notes marked Proposed are automations we proposed and have not built yet.",
+  "intro": "Your account has 7 pipelines: 6 for the new process, plus Original Draft, the earlier single pipeline. Pick one to see its stages with the same names and in the same order as your board.",
   "now": ""
  },
  "now": {
@@ -1956,7 +3193,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Your team is testing USPTO and PRTO. After that, we walk Attorney Cabrera through it and bring your Clio clients over."
+  "line": "Your team can test both boards from sign-up to registration. After that, we walk Attorney Cabrera through it and bring your Clio clients over."
  },
  "meetingLinks": [
   {
@@ -2072,8 +3309,8 @@
   {
    "id": "uspto",
    "name": "USPTO New Trademark",
-   "status": "Stages 1 to 11 are on for your team to test",
-   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself only when the worksheet goes out and when it comes back.",
+   "status": "On for your team to test",
+   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself when the worksheet goes out, when it comes back, and when Attorney Cabrera approves a report or an application. Some stages ask for a date or a document before the card can be saved there.",
    "stages": [
     {
      "n": "USPTO New Trademark",
@@ -2112,6 +3349,15 @@
      "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
     },
     {
+     "n": "Additional Class Offered",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Call and search report",
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
+     "sys": "Reminds the paralegal at 24 and 48 hours."
+    },
+    {
      "n": "Conflict Search Report Draft",
      "how": "",
      "props": [],
@@ -2137,15 +3383,6 @@
      "g": "Call and search report",
      "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
      "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
-    },
-    {
-     "n": "Additional Class Offered",
-     "how": "",
-     "props": [],
-     "note": null,
-     "g": "Call and search report",
-     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
-     "sys": "Reminds the paralegal at 24 and 48 hours."
     },
     {
      "n": "Application Draft",
@@ -2303,8 +3540,8 @@
   {
    "id": "prto",
    "name": "PRTO New Trademark",
-   "status": "Stages 1 to 11 are on for your team to test",
-   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself only when the worksheet goes out and when it comes back.",
+   "status": "On for your team to test",
+   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself when the worksheet goes out, when it comes back, and when Attorney Cabrera approves a report or an application. Some stages ask for a date or a document before the card can be saved there.",
    "stages": [
     {
      "n": "PRTO New Trademark",
@@ -2343,6 +3580,15 @@
      "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
     },
     {
+     "n": "Additional Class Offered",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Call and search report",
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
+     "sys": "Reminds the paralegal at 24 and 48 hours."
+    },
+    {
      "n": "Conflict Search Report Draft",
      "how": "",
      "props": [],
@@ -2368,15 +3614,6 @@
      "g": "Call and search report",
      "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
      "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
-    },
-    {
-     "n": "Additional Class Offered",
-     "how": "",
-     "props": [],
-     "note": null,
-     "g": "Call and search report",
-     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
-     "sys": "Reminds the paralegal at 24 and 48 hours."
     },
     {
      "n": "Application Draft",
