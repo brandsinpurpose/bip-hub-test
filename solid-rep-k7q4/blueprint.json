@@ -3513,7 +3513,7 @@
    "lvl": "agreed",
    "rules": [
     "Move the card when the work is done. Moving it sends the next email and stops the reminders for the column it left.",
-    "Add the link before you ask for approval. The email to Attorney Cabrera uses the link saved on the card.",
+    "Upload the PDF before you ask for approval. Attorney Cabrera opens it from the card.",
     "Keep tracking legal deadlines the way you do today. The reminders are a backup."
    ],
    "help": [
@@ -3752,7 +3752,7 @@
    "lvl": "agreed",
    "rules": [
     "Move the card when the work is done. Moving it sends the next email and stops the reminders for the column it left.",
-    "Add the link before you ask for approval. The email to Attorney Cabrera uses the link saved on the card.",
+    "Upload the PDF before you ask for approval. Attorney Cabrera opens it from the card.",
     "Keep tracking legal deadlines the way you do today. The reminders are a backup."
    ],
    "help": [
