@@ -21,7 +21,7 @@
    "label": "Waiting on your team",
    "b": "5 things",
    "list": [
-    "Answers to the questions in Trey's December 21 email",
+    "Answers to the questions in Trey's December 21 emails",
     "Your USPTO and PRTO test feedback",
     "Your Clio contacts sheet, then the matters by stage",
     "The Spanish wording for your client emails",
@@ -73,7 +73,7 @@
   },
   {
    "b": "START NOW form",
-   "s": "Sign-up and payment, on your site",
+   "s": "The sign-up form for new clients",
    "href": "https://link.solidreptm.com/widget/survey/K2y4RlSEieUp5uSP8IvJ"
   },
   {
@@ -306,7 +306,7 @@
   ],
   [
    "Legal consultations are paid at booking",
-   "Online bookings already charge the $350 fee before the call is confirmed. The new check covers bookings your team makes by hand (Dec 14, from your feedback)"
+   "Online bookings already take the fee before the call is confirmed. The new check covers bookings your team makes by hand (Dec 14, from your feedback)"
   ],
   [
    "Reminders show up inside SmartFunnels Pro too",
@@ -1032,7 +1032,7 @@
    "id": "PC11",
    "f": "pc",
    "name": "PC11 Legal consultation booked, not paid → Alert paralegal",
-   "why": "Online bookings already charge the $350 fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off. It will wait the 24 hours you chose, and we test it before it goes on.",
+   "why": "Online bookings already take the fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off. It will wait the 24 hours you chose, and we test it before it goes on.",
    "stages": [
     "Legal Consultation Scheduled"
    ],
@@ -2053,7 +2053,7 @@
      "n": "Closed Won / Hired",
      "how": "Payment received.",
      "props": [],
-     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO New Trademark, and the card here moves to Hired on its own. On for USPTO while we test; Puerto Rico is next.",
+     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO New Trademark, and the card here moves to Hired on its own. On for both USPTO and Puerto Rico while your team tests.",
      "g": "Outcome"
     },
     {
