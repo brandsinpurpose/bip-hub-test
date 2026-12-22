@@ -718,7 +718,7 @@
    "id": "PC1b",
    "f": "pc",
    "name": "PC1b Potential Client card opens → Send orientation link",
-   "why": "Any new card in the first column, from the website or made by hand, sends the person the orientation link about two minutes later, so they can book while they still have their phone in hand. Cards put straight into Orientation Scheduled get nothing.",
+   "why": "Any new card in the first column, from the website or made by hand, sends the person the orientation link about two minutes later, so they can book while they still have their phone in hand. Cards put straight into Orientation Scheduled get nothing. Clients who already paid for a service are skipped, so opening a card for an extra class does not send it to them.",
    "stages": [
     "Potential Client (PC)"
    ],
@@ -1113,7 +1113,7 @@
    "id": "PC11a",
    "f": "pc",
    "name": "PC11a Legal consultation paid → Tag consultation-paid",
-   "why": "When a legal consultation is paid at booking, the contact gets the tag consultation-paid, so PC11 knows it was paid. Built and switched off.",
+   "why": "When a legal consultation is paid at booking, the contact gets the tag consultation-paid, so PC11 knows it was paid.",
    "stages": [
     "Legal Consultation Scheduled"
    ],
@@ -1573,12 +1573,7 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Search report waiting: {{contact.name}}",
-          "body": "The Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}, is still being drafted. Please set the Filing Basis on the card. When the report is ready, add its link to the card and move the card to Conflict Search Report Approval by Attorney."
-         }
+         "d": "Email to paralegal@solidreptm.com"
         }
        ]
       },
@@ -1588,12 +1583,7 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Application draft waiting: {{contact.name}}",
-          "body": "The application for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting to be drafted for 48 hours. When it is ready, add its link to the card and move the card to Application Draft Approval by Attorney."
-         }
+         "d": "Email to paralegal@solidreptm.com"
         }
        ]
       }
@@ -1606,7 +1596,7 @@
    "id": "S3.6",
    "f": "f3",
    "name": "S3.6 Additional class offered → Remind paralegal",
-   "why": "Two reminders to check on an additional class, at 24 and 48 hours. It never moves the card or decides for the client.",
+   "why": "Two reminders to the paralegal to check on an additional class, at 24 and 72 hours. It never moves the card or decides for the client.",
    "stages": [
     "Additional Class Offered"
    ],
@@ -1625,27 +1615,17 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Email to paralegal@solidreptm.com",
-     "m": {
-      "to": "paralegal@solidreptm.com",
-      "subj": "Check the additional class: {{contact.name}}",
-      "body": "Please check the additional class for {{contact.name}}, trademark {{opportunity.trademark_name}}. Has the estimate been sent to the client? Has the class been added to the card, if it applies?"
-     }
+     "d": "Email to paralegal@solidreptm.com"
     },
     {
      "k": "wait",
      "t": "Wait",
-     "d": "until 48 hours, then checks again"
+     "d": "until 72 hours, then checks again"
     },
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Email to paralegal@solidreptm.com",
-     "m": {
-      "to": "paralegal@solidreptm.com",
-      "subj": "Additional class still open: {{contact.name}}",
-      "body": "It has been 48 hours since the additional class was offered to {{contact.name}}, trademark {{opportunity.trademark_name}}. Please check where it stands. If the client has decided and the matter is ready, move the card to Application Draft. This reminder does not approve a class or make the decision for the client."
-     }
+     "d": "Email to paralegal@solidreptm.com"
     }
    ],
    "live": "on"
@@ -1693,7 +1673,7 @@
    "id": "S3.8",
    "f": "f3",
    "name": "S3.8 Attorney approved → Tell paralegal to send to client",
-   "why": "When a card moves to a client approval stage, the paralegal gets an email to send it to the client.",
+   "why": "When a card moves to a client approval stage, the paralegal gets an email with a link to the card, to send the approved PDF to the client. The approval date is already saved.",
    "stages": [
     "Conflict Search Report Approval by Client",
     "Application Draft Approval by Client"
@@ -1716,12 +1696,7 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Send the search report to {{contact.name}}",
-          "body": "Attorney Cabrera approved the Conflict Search Report for {{contact.name}}, trademark {{opportunity.trademark_name}}. Please send it to the client for approval. Report: {{opportunity.conflict_search_report_link}}. Please also set Search Report Approved by Attorney on the card."
-         }
+         "d": "Email to paralegal@solidreptm.com"
         }
        ]
       },
@@ -1731,12 +1706,7 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@solidreptm.com",
-         "m": {
-          "to": "paralegal@solidreptm.com",
-          "subj": "Send the application to {{contact.name}}",
-          "body": "Attorney Cabrera approved the application for {{contact.name}}, trademark {{opportunity.trademark_name}}. Please send it to the client for approval. Application: {{opportunity.application_draft_link}}. Please also set Application Approved by Attorney on the card."
-         }
+         "d": "Email to paralegal@solidreptm.com"
         }
        ]
       }
@@ -2252,8 +2222,8 @@
   {
    "id": "S4.10",
    "f": "f4",
-   "name": "S4.10 Abandoned application → Attorney at once, follow-up at 30 days",
-   "why": "Attorney Cabrera is told right away. After 30 days the paralegal is reminded to check whether it can be revived.",
+   "name": "S4.10 Abandoned application → Attorney and team at once, follow-up at 30 days",
+   "why": "Attorney Cabrera, the paralegal and admin are told right away, and your team is asked to get the client's decision in writing and keep it on file. After 30 days the paralegal is reminded to check whether it can be revived.",
    "stages": [
     "Abandoned Application"
    ],
@@ -2270,9 +2240,14 @@
      "d": "Email to acabrera@solidreptm.com"
     },
     {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+    },
+    {
      "k": "wait",
      "t": "Wait",
-     "d": "30 days"
+     "d": "30 days, then checks the card is still there"
     },
     {
      "k": "notify",
@@ -2285,8 +2260,8 @@
   {
    "id": "S4.11",
    "f": "f4",
-   "name": "S4.11 Abandoned registration → Attorney at once, follow-up at 90 days",
-   "why": "Attorney Cabrera is told right away. After 90 days the paralegal is reminded to follow up.",
+   "name": "S4.11 Abandoned registration → Attorney and team at once, follow-up at 90 days",
+   "why": "Attorney Cabrera, the paralegal and admin are told right away, and your team is asked to get the client's decision in writing and keep it on file. After 90 days the paralegal is reminded to follow up.",
    "stages": [
     "Abandoned Registration"
    ],
@@ -2303,9 +2278,14 @@
      "d": "Email to acabrera@solidreptm.com"
     },
     {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+    },
+    {
      "k": "wait",
      "t": "Wait",
-     "d": "90 days"
+     "d": "90 days, then checks the card is still there"
     },
     {
      "k": "notify",
@@ -2780,7 +2760,7 @@
     {
      "k": "if",
      "t": "If",
-     "d": "Is the card still open in this stage?",
+     "d": "Is it Intent to Use, not lost or abandoned, and not marked as filed?",
      "branches": [
       {
        "l": "Yes",
@@ -2824,7 +2804,7 @@
     {
      "k": "if",
      "t": "If",
-     "d": "Is the card still open in this stage?",
+     "d": "Is it Intent to Use, not lost or abandoned, and not marked as filed?",
      "branches": [
       {
        "l": "Yes",
@@ -3345,8 +3325,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Get the call booked. After the call, move the card to Conflict Search Report Draft.",
-     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
+     "you": "Send the client the invitation. After the call, move the card to Conflict Search Report Draft, or to Additional Class Offered if another class came up.",
+     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before. 24 hours after the card arrives, asks the paralegal and admin whether the call happened."
     },
     {
      "n": "Additional Class Offered",
@@ -3354,8 +3334,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
-     "sys": "Reminds the paralegal at 24 and 48 hours."
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Conflict Search Report Draft.",
+     "sys": "Reminds the paralegal at 24 and 72 hours."
     },
     {
      "n": "Conflict Search Report Draft",
@@ -3363,7 +3343,7 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Draft the report and set the Filing Basis. Paste its link into Conflict Search Report Link, then move the card on for approval.",
+     "you": "Draft the report and set the Filing Basis and class. Upload the PDF on the card, then move the card on for approval.",
      "sys": "Reminds the paralegal at 24 hours."
     },
     {
@@ -3372,8 +3352,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Attorney Cabrera reviews the report. Once she approves it, move the card to approval by the client.",
-     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
+     "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Conflict Search Report Approval by Client",
@@ -3381,8 +3361,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
-     "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
+     "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
+     "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date and tells the paralegal the next step. It doesn't email the client."
     },
     {
      "n": "Application Draft",
@@ -3390,7 +3370,7 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Draft the application. Paste its link into Trademark Application Draft Link, then move the card on for approval.",
+     "you": "Draft the application. Upload the PDF on the card, then move the card on for approval.",
      "sys": "Reminds the paralegal at 48 hours."
     },
     {
@@ -3399,8 +3379,8 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Attorney Cabrera reviews the application. Once she approves it, move the card to approval by the client.",
-     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
+     "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Application Draft Approval by Client",
@@ -3408,99 +3388,125 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Send the application to the client. Fill in both approval dates as they happen.",
-     "sys": "Emails the paralegal right away to send it. It doesn't email the client."
+     "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
+     "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date, tells the paralegal to file, and checks 72 hours later that it was filed. It doesn't email the client."
     },
     {
      "n": "Application Filed",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the Application Filing Date on the card.",
+     "sys": "Reminders to your team: S4.1, S5.1. Open Automations to read each one."
     },
     {
      "n": "Office Action Notice Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the response deadline on the card.",
+     "sys": "Reminders to your team: S4.2, S5.8. Open Automations to read each one."
     },
     {
      "n": "Office Action Answered",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the date the answer was filed.",
+     "sys": "Reminders to your team: S4.3. Open Automations to read each one."
     },
     {
      "n": "Published for Opposition Notice",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the Publication Date on the card.",
+     "sys": "Reminders to your team: S4.5, S5.2. Open Automations to read each one."
     },
     {
      "n": "Opposition Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the response deadline on the card.",
+     "sys": "Reminders to your team: S4.6, S5.5, S5.9. Open Automations to read each one."
     },
     {
      "n": "Notice of Allowance Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Save the Notice of Allowance date and the Statement of Use deadline on the card.",
+     "sys": "Reminders to your team: S4.5, S5.6, S5.10. Open Automations to read each one."
     },
     {
      "n": "Statement of Use Filed",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Save the date it was filed on the card.",
+     "sys": "Reminders to your team: S4.5, S5.7. Open Automations to read each one."
     },
     {
      "n": "Extension of Time Needed",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Send the client the extension invoice. When it is paid, mark it Paid on the card.",
+     "sys": "Reminders to your team: S4.7, S5.10, S5.14, S5.15. Open Automations to read each one."
     },
     {
      "n": "Extension of Time Filed",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Save the extension filing date on the card.",
+     "sys": "Reminders to your team: S4.5, S5.10, S5.13. Open Automations to read each one."
     },
     {
      "n": "Registration Notice Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Share the certificate with the client.",
+     "sys": "Reminders to your team: S4.8. Open Automations to read each one."
     },
     {
      "n": "Registration Certificate Sent",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Post it on social media when it is time.",
+     "sys": "Reminders to your team: S4.9. Open Automations to read each one."
     },
     {
      "n": "Abandoned Application",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Get the client's decision in writing and keep it on file.",
+     "sys": "Reminders to your team: S4.10. Open Automations to read each one."
     },
     {
      "n": "Abandoned Registration",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Get the client's decision in writing and keep it on file.",
+     "sys": "Reminders to your team: S4.11. Open Automations to read each one."
     }
    ],
    "col": 2,
@@ -3521,19 +3527,19 @@
     },
     {
      "q": "A client has two trademarks.",
-     "a": "Each one gets its own card."
+     "a": "Each one gets its own card. For now a client can have one card on each board. That opens up when your Clio contacts come over."
     },
     {
      "q": "A client is filing with the USPTO and in Puerto Rico.",
      "a": "They fill out one worksheet, and it moves both cards to Worksheet Review."
     },
     {
-     "q": "Attorney Cabrera's email has no link.",
-     "a": "The link wasn't on the card when it moved. Add it to the card and send it to her yourself."
+     "q": "Attorney Cabrera opened the card and there's no PDF.",
+     "a": "It wasn't on the card when it moved. Upload it to the card and tell her it's there."
     },
     {
-     "q": "A card is in Application Filed or a later column.",
-     "a": "Nothing sends from them yet. Move those cards by hand and keep tracking the dates the way you do now."
+     "q": "A reminder after filing never came.",
+     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a date changes while a reminder is already waiting, that one keeps its old day."
     }
    ]
   },
@@ -3576,8 +3582,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Get the call booked. After the call, move the card to Conflict Search Report Draft.",
-     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
+     "you": "Send the client the invitation. After the call, move the card to Conflict Search Report Draft, or to Additional Class Offered if another class came up.",
+     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before. 24 hours after the card arrives, asks the paralegal and admin whether the call happened."
     },
     {
      "n": "Additional Class Offered",
@@ -3585,8 +3591,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
-     "sys": "Reminds the paralegal at 24 and 48 hours."
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Conflict Search Report Draft.",
+     "sys": "Reminds the paralegal at 24 and 72 hours."
     },
     {
      "n": "Conflict Search Report Draft",
@@ -3594,7 +3600,7 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Draft the report and set the Filing Basis. Paste its link into Conflict Search Report Link, then move the card on for approval.",
+     "you": "Draft the report and set the Filing Basis and class. Upload the PDF on the card, then move the card on for approval.",
      "sys": "Reminds the paralegal at 24 hours."
     },
     {
@@ -3603,8 +3609,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Attorney Cabrera reviews the report. Once she approves it, move the card to approval by the client.",
-     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
+     "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Conflict Search Report Approval by Client",
@@ -3612,8 +3618,8 @@
      "props": [],
      "note": null,
      "g": "Call and search report",
-     "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
-     "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
+     "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
+     "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date and tells the paralegal the next step. It doesn't email the client."
     },
     {
      "n": "Application Draft",
@@ -3621,7 +3627,7 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Draft the application. Paste its link into Trademark Application Draft Link, then move the card on for approval.",
+     "you": "Draft the application. Upload the PDF on the card, then move the card on for approval.",
      "sys": "Reminds the paralegal at 48 hours."
     },
     {
@@ -3630,8 +3636,8 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Attorney Cabrera reviews the application. Once she approves it, move the card to approval by the client.",
-     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
+     "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Application Draft Approval by Client",
@@ -3639,85 +3645,107 @@
      "props": [],
      "note": null,
      "g": "Application",
-     "you": "Send the application to the client. Fill in both approval dates as they happen.",
-     "sys": "Emails the paralegal right away to send it. It doesn't email the client."
+     "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
+     "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date, tells the paralegal to file, and checks 72 hours later that it was filed. It doesn't email the client."
     },
     {
      "n": "Application Filed",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the Application Filing Date on the card.",
+     "sys": "Reminders to your team: S4.1, S5.1, S5.11, S5.12. Open Automations to read each one."
     },
     {
      "n": "Office Action Notice Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the response deadline on the card.",
+     "sys": "Reminders to your team: S4.2, S5.8. Open Automations to read each one."
     },
     {
      "n": "Office Action Answered",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the date the answer was filed.",
+     "sys": "Reminders to your team: S4.3. Open Automations to read each one."
     },
     {
      "n": "PRTO Publish for Opposition",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Complete the publication and save its dates on the card.",
+     "sys": "Reminders to your team: S4.4, S4.5, S5.4. Open Automations to read each one."
     },
     {
      "n": "PRTO Published for Opposition",
      "how": "",
      "props": [],
      "note": null,
-     "g": "After filing"
+     "g": "After filing",
+     "you": "Save the Publication Date on the card.",
+     "sys": "Reminders to your team: S4.5, S5.3. Open Automations to read each one."
     },
     {
      "n": "Notice of Allowance Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Save the Notice of Allowance date and the Statement of Use deadline on the card.",
+     "sys": "Reminders to your team: S4.5. Open Automations to read each one."
     },
     {
      "n": "Opposition Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Save the response deadline on the card.",
+     "sys": "Reminders to your team: S4.6, S5.5, S5.9. Open Automations to read each one."
     },
     {
      "n": "Registration Notice Received",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Share the certificate with the client.",
+     "sys": "Reminders to your team: S4.8. Open Automations to read each one."
     },
     {
      "n": "Registration Certificate Sent",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Post it on social media when it is time.",
+     "sys": "Reminders to your team: S4.9. Open Automations to read each one."
     },
     {
      "n": "Abandoned Registration",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Get the client's decision in writing and keep it on file.",
+     "sys": "Reminders to your team: S4.11. Open Automations to read each one."
     },
     {
      "n": "Abandoned Application",
      "how": "",
      "props": [],
      "note": null,
-     "g": "Through registration"
+     "g": "Through registration",
+     "you": "Get the client's decision in writing and keep it on file.",
+     "sys": "Reminders to your team: S4.10. Open Automations to read each one."
     }
    ],
    "col": 2,
@@ -3738,19 +3766,19 @@
     },
     {
      "q": "A client has two trademarks.",
-     "a": "Each one gets its own card."
+     "a": "Each one gets its own card. For now a client can have one card on each board. That opens up when your Clio contacts come over."
     },
     {
      "q": "A client is filing with the USPTO and in Puerto Rico.",
      "a": "They fill out one worksheet, and it moves both cards to Worksheet Review."
     },
     {
-     "q": "Attorney Cabrera's email has no link.",
-     "a": "The link wasn't on the card when it moved. Add it to the card and send it to her yourself."
+     "q": "Attorney Cabrera opened the card and there's no PDF.",
+     "a": "It wasn't on the card when it moved. Upload it to the card and tell her it's there."
     },
     {
-     "q": "A card is in Application Filed or a later column.",
-     "a": "Nothing sends from them yet. Move those cards by hand and keep tracking the dates the way you do now."
+     "q": "A reminder after filing never came.",
+     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a date changes while a reminder is already waiting, that one keeps its old day."
     }
    ]
   },
