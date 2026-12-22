@@ -7,33 +7,36 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Wednesday, December 16, 2026",
- "status": "Your answers are in, and USPTO and PRTO are ready for your team to test this week.",
+ "updated": "Monday, December 21, 2026",
+ "status": "USPTO and PRTO are on for your team to test, and your contact form and booking pages have your logo and colors.",
  "pulse": [
   {
    "k": "last",
    "label": "Last meeting · Dec 15",
    "b": "Your answers and the plan to January",
-   "s": "Changes go in before your Thursday test"
+   "s": "USPTO and PRTO are on for your team to test"
   },
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "4 things",
+   "b": "5 things",
    "list": [
-    "The Spanish wording for your client emails, by the end of the week",
-    "Your USPTO and PRTO test feedback, by Friday",
-    "Your Clio contacts sheet, by Friday, then the matters by stage",
+    "Answers to the questions in Trey's December 21 email",
+    "Your USPTO and PRTO test feedback",
+    "Your Clio contacts sheet, then the matters by stage",
+    "The Spanish wording for your client emails",
     "Your business address in Settings, Business Profile, so invoices show it"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
-    "Spanish email wording",
+    "Email questions",
     "Test feedback",
     "Clio contacts sheet",
+    "Spanish email wording",
     "Business address"
    ],
    "act": [
+    null,
     null,
     null,
     null,
@@ -66,12 +69,22 @@
   {
    "b": "Your new website (preview)",
    "s": "The rebuilt site, before launch",
-   "href": "https://preview-1792698132123817298.vibepreview.app/"
+   "href": "https://solid-rep.vibepreview.app"
   },
   {
    "b": "START NOW form",
    "s": "Sign-up and payment, on your site",
-   "href": "https://link.smartfunnelspro.com/widget/survey/K2y4RlSEieUp5uSP8IvJ"
+   "href": "https://link.solidreptm.com/widget/survey/K2y4RlSEieUp5uSP8IvJ"
+  },
+  {
+   "b": "Contact form",
+   "s": "The one your new website will use",
+   "href": "https://link.solidreptm.com/widget/form/AigKsJ6qPrBXqDlmx9jy"
+  },
+  {
+   "b": "Orientation booking page",
+   "s": "Where new clients pick a time",
+   "href": "https://link.solidreptm.com/widget/bookings/service-orientation-call"
   },
   {
    "b": "Trademark Registration Worksheet",
@@ -625,7 +638,7 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "Thirteen Potential Client automations live here. Eleven are on. PC11 and PC11a, the check for a consultation booked but not paid, are built and switched off until you tell us how long to wait. Each reminder also shows up as an alert inside SmartFunnels Pro for Camila."
+   "sub": "Thirteen Potential Client automations live here. Eleven are on. PC11 and PC11a, the check for a consultation booked but not paid, are built and switched off. It will wait the 24 hours you chose, and we test it before it goes on. Each reminder also shows up as an alert inside SmartFunnels Pro for Camila."
   },
   {
    "id": "f1",
@@ -932,7 +945,7 @@
    "trigs": [
     {
      "t": "Card created",
-     "d": "USPTO New Trademark or PRTO Draft"
+     "d": "USPTO New Trademark or PRTO New Trademark"
     }
    ],
    "steps": [
@@ -1019,7 +1032,7 @@
    "id": "PC11",
    "f": "pc",
    "name": "PC11 Legal consultation booked, not paid → Alert paralegal",
-   "why": "Online bookings already charge the $350 fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off until you tell us how long to wait.",
+   "why": "Online bookings already charge the $350 fee. If your team books a consultation by hand and no payment comes in, the paralegal gets an email and Camila gets an alert. Built and switched off. It will wait the 24 hours you chose, and we test it before it goes on.",
    "stages": [
     "Legal Consultation Scheduled"
    ],
@@ -1149,7 +1162,7 @@
    "id": "S1.1b",
    "f": "f1",
    "name": "S1.1b Paid PRTO package → Open PRTO card",
-   "why": "When a Puerto Rico registration package is paid, a card opens in PRTO Draft and the paralegal gets an email. Filing fees never open a card.",
+   "why": "When a Puerto Rico registration package is paid, a card opens in PRTO New Trademark and the paralegal gets an email. Filing fees never open a card.",
    "stages": [
     "PRTO New Trademark"
    ],
@@ -1193,7 +1206,7 @@
    ],
    "trigs": [
     {
-     "t": "A paid card opens in USPTO New Trademark or PRTO Draft",
+     "t": "A paid card opens in USPTO New Trademark or PRTO New Trademark",
      "d": ""
     }
    ],
@@ -1859,7 +1872,7 @@
   "startnow": {
    "src": "shots/start-now.jpg",
    "cap": "START NOW, step 1 of 3",
-   "href": "https://link.smartfunnelspro.com/widget/survey/K2y4RlSEieUp5uSP8IvJ",
+   "href": "https://link.solidreptm.com/widget/survey/K2y4RlSEieUp5uSP8IvJ",
    "cta": "Open the form"
   },
   "worksheet": {
@@ -1943,7 +1956,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Your team tests USPTO and PRTO this week. Next we walk Attorney Cabrera through it, then bring your Clio clients over."
+  "line": "Your team is testing USPTO and PRTO. After that, we walk Attorney Cabrera through it and bring your Clio clients over."
  },
  "meetingLinks": [
   {
@@ -2040,7 +2053,7 @@
      "n": "Closed Won / Hired",
      "how": "Payment received.",
      "props": [],
-     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO Draft, and the card here moves to Hired on its own. On for USPTO while we test; Puerto Rico is next.",
+     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO New Trademark, and the card here moves to Hired on its own. On for USPTO while we test; Puerto Rico is next.",
      "g": "Outcome"
     },
     {
@@ -2059,85 +2072,107 @@
   {
    "id": "uspto",
    "name": "USPTO New Trademark",
-   "status": "Stages 1 to 11 being built",
-   "intro": "The federal filing work, in the order your team set. Most automations for stages 1 to 11 are built, and we are getting them ready for you to test.",
+   "status": "Stages 1 to 11 are on for your team to test",
+   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself only when the worksheet goes out and when it comes back.",
    "stages": [
     {
      "n": "USPTO New Trademark",
-     "how": "A paid USPTO registration package opens the card here. About 30 minutes later the client gets the worksheet.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Add the trademark name to the card.",
+     "sys": "Opens the card when a USPTO registration package is paid, and emails the paralegal. About 30 minutes later it emails the client the worksheet and moves the card to the next column."
     },
     {
      "n": "Trademark Registration Worksheet",
-     "how": "The worksheet is with the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Wait for the client to send the worksheet back.",
+     "sys": "When it comes back, moves the card to Worksheet Review, emails the paralegal and admin, and tells the client it was received."
     },
     {
      "n": "Worksheet Review",
-     "how": "The worksheet is back and your team gets an email. Reminders at 24 and 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Review the answers and get anything that's missing. Then move the card to Attorney Assessment Call.",
+     "sys": "Reminds the paralegal at 24 hours, and the paralegal and admin at 72."
     },
     {
      "n": "Attorney Assessment Call",
-     "how": "Camila moves the card here after her review.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Get the call booked. After the call, move the card to Conflict Search Report Draft.",
+     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
     },
     {
      "n": "Conflict Search Report Draft",
-     "how": "The paralegal drafts the report and sets the filing basis. Reminder after 24 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Draft the report and set the Filing Basis. Paste its link into Conflict Search Report Link, then move the card on for approval.",
+     "sys": "Reminds the paralegal at 24 hours."
     },
     {
      "n": "Conflict Search Report Approval by Attorney",
-     "how": "Attorney Cabrera gets an email with the report. Reminder to the paralegal after 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Attorney Cabrera reviews the report. Once she approves it, move the card to approval by the client.",
+     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
     },
     {
      "n": "Conflict Search Report Approval by Client",
-     "how": "The paralegal gets an email to send the report to the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
+     "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
     },
     {
      "n": "Additional Class Offered",
-     "how": "Reminders to the paralegal at 24 and 48 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
+     "sys": "Reminds the paralegal at 24 and 48 hours."
     },
     {
      "n": "Application Draft",
-     "how": "The paralegal drafts the application. Reminder after 48 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Draft the application. Paste its link into Trademark Application Draft Link, then move the card on for approval.",
+     "sys": "Reminds the paralegal at 48 hours."
     },
     {
      "n": "Application Draft Approval by Attorney",
-     "how": "Attorney Cabrera gets an email with the application. Reminder to the paralegal after 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Attorney Cabrera reviews the application. Once she approves it, move the card to approval by the client.",
+     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
     },
     {
      "n": "Application Draft Approval by Client",
-     "how": "The paralegal gets an email to send the application to the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Send the application to the client. Fill in both approval dates as they happen.",
+     "sys": "Emails the paralegal right away to send it. It doesn't email the client."
     },
     {
      "n": "Application Filed",
@@ -2232,90 +2267,143 @@
     }
    ],
    "col": 2,
-   "lvl": "agreed"
+   "lvl": "agreed",
+   "rules": [
+    "Move the card when the work is done. Moving it sends the next email and stops the reminders for the column it left.",
+    "Add the link before you ask for approval. The email to Attorney Cabrera uses the link saved on the card.",
+    "Keep tracking legal deadlines the way you do today. The reminders are a backup."
+   ],
+   "help": [
+    {
+     "q": "The client never got the worksheet.",
+     "a": "Check that the card opened from a paid package and that the contact has an email address. Cards you add by hand don't send it, so clients you bring over from Clio aren't asked to fill it out again."
+    },
+    {
+     "q": "A worksheet came back and there's no card.",
+     "a": "The paralegal and admin still get the email. Add the card by hand."
+    },
+    {
+     "q": "A client has two trademarks.",
+     "a": "Each one gets its own card."
+    },
+    {
+     "q": "A client is filing with the USPTO and in Puerto Rico.",
+     "a": "They fill out one worksheet, and it moves both cards to Worksheet Review."
+    },
+    {
+     "q": "Attorney Cabrera's email has no link.",
+     "a": "The link wasn't on the card when it moved. Add it to the card and send it to her yourself."
+    },
+    {
+     "q": "A card is in Application Filed or a later column.",
+     "a": "Nothing sends from them yet. Move those cards by hand and keep tracking the dates the way you do now."
+    }
+   ]
   },
   {
    "id": "prto",
-   "name": "PRTO Draft",
-   "status": "Stages 1 to 11 being built",
-   "intro": "The Puerto Rico filing work, in the order your team set. Most automations for stages 1 to 11 are built, and we are getting them ready for you to test.",
+   "name": "PRTO New Trademark",
+   "status": "Stages 1 to 11 are on for your team to test",
+   "intro": "Each card is one trademark, and its column shows what that trademark is waiting on. Your team moves most cards by hand. The system moves a card by itself only when the worksheet goes out and when it comes back.",
    "stages": [
     {
      "n": "PRTO New Trademark",
-     "how": "A paid Puerto Rico registration package opens the card here. About 30 minutes later the client gets the worksheet.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Add the trademark name to the card.",
+     "sys": "Opens the card when a Puerto Rico registration package is paid, and emails the paralegal. About 30 minutes later it emails the client the worksheet and moves the card to the next column."
     },
     {
      "n": "Trademark Registration Worksheet",
-     "how": "The worksheet is with the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Wait for the client to send the worksheet back.",
+     "sys": "When it comes back, moves the card to Worksheet Review, emails the paralegal and admin, and tells the client it was received."
     },
     {
      "n": "Worksheet Review",
-     "how": "The worksheet is back. Reminders at 24 and 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Sign-up and worksheet"
+     "g": "Sign-up and worksheet",
+     "you": "Review the answers and get anything that's missing. Then move the card to Attorney Assessment Call.",
+     "sys": "Reminds the paralegal at 24 hours, and the paralegal and admin at 72."
     },
     {
      "n": "Attorney Assessment Call",
-     "how": "Camila moves the card here after her review.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Get the call booked. After the call, move the card to Conflict Search Report Draft.",
+     "sys": "Emails Attorney Cabrera when the call is booked, and again an hour before."
     },
     {
      "n": "Conflict Search Report Draft",
-     "how": "The paralegal drafts the report and sets the filing basis. Reminder after 24 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Draft the report and set the Filing Basis. Paste its link into Conflict Search Report Link, then move the card on for approval.",
+     "sys": "Reminds the paralegal at 24 hours."
     },
     {
      "n": "Conflict Search Report Approval by Attorney",
-     "how": "Attorney Cabrera gets an email with the report. Reminder to the paralegal after 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Attorney Cabrera reviews the report. Once she approves it, move the card to approval by the client.",
+     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
     },
     {
      "n": "Conflict Search Report Approval by Client",
-     "how": "The paralegal gets an email to send the report to the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Send the report to the client. Fill in the date Attorney Cabrera approved it, and the client's date once they approve.",
+     "sys": "An hour later, emails the paralegal to send the report. It doesn't email the client."
     },
     {
      "n": "Additional Class Offered",
-     "how": "Reminders to the paralegal at 24 and 48 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Call and search report"
+     "g": "Call and search report",
+     "you": "Send the estimate for the extra class. When the client decides, update the class on the card and move it to Application Draft.",
+     "sys": "Reminds the paralegal at 24 and 48 hours."
     },
     {
      "n": "Application Draft",
-     "how": "The paralegal drafts the application. Reminder after 48 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Draft the application. Paste its link into Trademark Application Draft Link, then move the card on for approval.",
+     "sys": "Reminds the paralegal at 48 hours."
     },
     {
      "n": "Application Draft Approval by Attorney",
-     "how": "Attorney Cabrera gets an email with the application. Reminder to the paralegal after 72 hours.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Attorney Cabrera reviews the application. Once she approves it, move the card to approval by the client.",
+     "sys": "Emails Attorney Cabrera the link right away. Reminds the paralegal at 72 hours to follow up with her."
     },
     {
      "n": "Application Draft Approval by Client",
-     "how": "The paralegal gets an email to send the application to the client.",
+     "how": "",
      "props": [],
      "note": null,
-     "g": "Application"
+     "g": "Application",
+     "you": "Send the application to the client. Fill in both approval dates as they happen.",
+     "sys": "Emails the paralegal right away to send it. It doesn't email the client."
     },
     {
      "n": "Application Filed",
@@ -2396,7 +2484,38 @@
     }
    ],
    "col": 2,
-   "lvl": "agreed"
+   "lvl": "agreed",
+   "rules": [
+    "Move the card when the work is done. Moving it sends the next email and stops the reminders for the column it left.",
+    "Add the link before you ask for approval. The email to Attorney Cabrera uses the link saved on the card.",
+    "Keep tracking legal deadlines the way you do today. The reminders are a backup."
+   ],
+   "help": [
+    {
+     "q": "The client never got the worksheet.",
+     "a": "Check that the card opened from a paid package and that the contact has an email address. Cards you add by hand don't send it, so clients you bring over from Clio aren't asked to fill it out again."
+    },
+    {
+     "q": "A worksheet came back and there's no card.",
+     "a": "The paralegal and admin still get the email. Add the card by hand."
+    },
+    {
+     "q": "A client has two trademarks.",
+     "a": "Each one gets its own card."
+    },
+    {
+     "q": "A client is filing with the USPTO and in Puerto Rico.",
+     "a": "They fill out one worksheet, and it moves both cards to Worksheet Review."
+    },
+    {
+     "q": "Attorney Cabrera's email has no link.",
+     "a": "The link wasn't on the card when it moved. Add it to the card and send it to her yourself."
+    },
+    {
+     "q": "A card is in Application Filed or a later column.",
+     "a": "Nothing sends from them yet. Move those cards by hand and keep tracking the dates the way you do now."
+    }
+   ]
   },
   {
    "id": "rus",
