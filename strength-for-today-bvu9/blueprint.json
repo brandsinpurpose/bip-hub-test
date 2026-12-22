@@ -132,11 +132,17 @@
    {
     "name": "Prayer request page",
     "st": "live",
-    "note": "In your menu, under Contact."
+    "note": "In your menu, under Contact. Requests now go to your Strength for Today Gmail."
    },
    {
     "name": "Weekly study guide",
-    "st": "live"
+    "st": "live",
+    "note": "The sign-up page now shows what's inside every guide."
+   },
+   {
+    "name": "Your pages in Google",
+    "st": "live",
+    "note": "Your About page and every post now tell Google they're by Dr. Jeff Kaplan."
    },
    {
     "name": "Roadmap preview",
@@ -161,39 +167,39 @@
    "From your Lives"
   ],
   "week": {
-   "intro": "This is the week of Dec 6. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
+   "intro": "This is the week of Dec 13. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
    "steps": [
     {
      "n": 1,
      "name": "Your Sunday Live",
-     "title": "Why You Can't Fully Surrender to God (And How to Change It)!",
+     "title": "Why the Christmas Story is Not What You Think | Biblical Evidence",
      "who": "You",
      "st": "live",
      "detail": "You preach Sunday morning, then teach the same message Live on YouTube from home that afternoon.",
      "button": "Open your Lives",
      "href": "https://www.youtube.com/@StrengthForTodayWithDr.J/streams",
-     "img": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
+     "img": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
      "ic": "video",
      "address": "youtube.com/@StrengthForTodayWithDr.J",
-     "date": "Dec 6"
+     "date": "Dec 13"
     },
     {
      "n": 2,
      "name": "Blog post",
-     "title": "How to Fully Surrender to God: 3 Pointers From Psalm 119",
+     "title": "Why Was Jesus Born? The Christmas Story Is Bigger Than You Think",
      "who": "Trey",
      "st": "live",
      "detail": "Each Live becomes a full post on your website with the video in it, written so people can find it on Google.",
      "button": "Open the newest post",
-     "href": "https://strengthfortodaywithdrj.com/how-to-fully-surrender-to-god/",
-     "img": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
+     "href": "https://strengthfortodaywithdrj.com/why-was-jesus-born/",
+     "img": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
      "ic": "doc",
      "address": "strengthfortodaywithdrj.com"
     },
     {
      "n": 3,
      "name": "Weekly study guide",
-     "title": "Week of Dec 6",
+     "title": "Week of Dec 13",
      "who": "Trey",
      "st": "live",
      "detail": "The same message becomes this week's study guide: Watch, Read, Think, Talk, Pray. People can print it and forward it to a friend. Trey swaps in the new one each week.",
@@ -244,7 +250,7 @@
    ],
    "line": "Your Roadmap preview is ready too: Milestone 1 of The Warrior's Roadmap, free.",
    "lineLink": "See the Roadmap preview",
-   "stepLabel": "From your Dec 6 Live"
+   "stepLabel": "From your Dec 13 Live"
   },
   "ways": {
    "intro": "Every way someone joins your list, and the emails each one starts.",
@@ -261,7 +267,7 @@
       },
       {
        "t": "The weekly study guide email, to your whole list",
-       "st": "ask"
+       "st": "off"
       }
      ],
      "img": "assets/shot-home-anchored.jpg"
@@ -283,7 +289,7 @@
       },
       {
        "t": "The weekly study guide email, to your whole list",
-       "st": "ask"
+       "st": "off"
       }
      ],
      "img": "assets/shot-guide.jpg"
@@ -338,9 +344,18 @@
    "intro": "Each Live and the post it became, newest first.",
    "rows": [
     {
+     "date": "Live · Dec 13",
+     "title": "Why the Christmas Story is Not What You Think | Biblical Evidence",
+     "became": "Became the post and this week's study guide",
+     "post": "Why Was Jesus Born? The Christmas Story Is Bigger Than You Think",
+     "thumb": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=SMbQxxxXMzU",
+     "postHref": "https://strengthfortodaywithdrj.com/why-was-jesus-born/"
+    },
+    {
      "date": "Live · Dec 6",
      "title": "Why You Can't Fully Surrender to God (And How to Change It)!",
-     "became": "Became the post and this week's study guide",
+     "became": "Became the post and a study guide",
      "post": "How to Fully Surrender to God: 3 Pointers From Psalm 119",
      "thumb": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
      "watch": "https://www.youtube.com/watch?v=VYAAt2e3NNY",
@@ -466,24 +481,14 @@
   "h1": "Follow one reader from your video to the book",
   "intro": "This is the sneak peek we talked about: Milestone 1 of The Warrior's Roadmap, free. Here are the pages, the download and the four emails that follow, exactly as a reader gets them.",
   "ask": {
-   "title": "One question for you",
+   "title": "Your answer",
    "items": [
     {
-     "label": "Pick Milestone 2's name",
-     "text": "Milestone 2 goes by two names in the book. Which one do you want?",
-     "options": [
-      {
-       "name": "Formation",
-       "note": "On the contents page (page 2), the new last page of Milestone 1, and Email 3"
-      },
-      {
-       "name": "Formidable Faith",
-       "note": "On Milestone 2's own title page inside the full book"
-      }
-     ]
+     "label": "Milestone 2's name",
+     "text": "You picked Formidable Faith on December 21. Email 3 now says it, and so does Milestone 2's own title page. The contents page and the last page of Milestone 1 still say Formation."
     }
    ],
-   "reply": "Tell Trey the name you want.",
+   "reply": "Nothing is needed from you here.",
    "bottom": "See anything you want changed? Tell Trey the exact words, and he will update it."
   },
   "states": [
@@ -813,7 +818,7 @@
      {
       "t": "p",
       "lines": [
-       "That's what the second part of the Roadmap is about. It's called Formation, and it takes you through examining your current identity, dying to self, and embracing your new identity in Christ."
+       "That's what the second part of the Roadmap is about. It's called Formidable Faith, and it takes you through examining your current identity, dying to self, and embracing your new identity in Christ."
       ]
      },
      {
@@ -1026,7 +1031,7 @@
      "s": "Steps 1-3 · free as the Roadmap preview"
     },
     {
-     "name": "Formation",
+     "name": "Formidable Faith",
      "s": "Steps 4-6"
     },
     {
@@ -1400,7 +1405,7 @@
    },
    {
     "t": "Psalm 119 ebook",
-    "s": "From Dec 8: starts when your manuscripts are in",
+    "s": "From Dec 8: all eight of your messages are in",
     "st": "notbuilt"
    }
   ],
