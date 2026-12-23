@@ -653,7 +653,7 @@
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 and the new S1.3 are on. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet. The older USPTO-only version moved to the archive on Dec 15."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 v2 and S1.3 v2 are on, with your own wording for both client emails since December 22. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet. The older USPTO-only version moved to the archive on Dec 15."
   },
   {
    "id": "f3",
@@ -1171,7 +1171,7 @@
      "k": "email",
      "t": "Send email",
      "d": "Welcome email to the client",
-     "c": "Paused for now, so the worksheet email is the first one a client gets.",
+     "c": "Off for good. It is now part of the one email that carries the worksheet.",
      "m": {
       "subj": "Welcome to Solid Rep, {{contact.first_name}}",
       "body": "Hi {{contact.first_name}},\n\nThank you for choosing Solid Rep to protect {{contact.mark_to_register}}. Your payment went through, and our team is getting started.\n\nIn a moment you'll receive one more email: your Trademark Registration Worksheet. It gives our attorneys the details we need to prepare your application. Please complete it as soon as you can, since we begin as soon as it's back.\n\nIf you have any questions, just reply to this email.\n\nWarmly,\nThe Solid Rep Team"
@@ -1221,14 +1221,18 @@
   {
    "id": "S1.2",
    "f": "f1",
-   "name": "S1.2 Paid card opens → Send worksheet (USPTO + PRTO)",
-   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets the worksheet and the card moves to Trademark Registration Worksheet. Cards added by hand or imported are skipped.",
+   "name": "S1.2 v2 Paid card opens → Send worksheet (USPTO + PRTO)",
+   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets one email: payment confirmation, next steps and the worksheet link, in English and Spanish. Then the card moves to Trademark Registration Worksheet. A card added by hand sends it only when Send Sign-up Emails is set to Yes on the card. Your wording, on since December 22.",
    "stages": [
     "Trademark Registration Worksheet"
    ],
    "trigs": [
     {
      "t": "A paid card opens in USPTO New Trademark or PRTO New Trademark",
+     "d": ""
+    },
+    {
+     "t": "Send Sign-up Emails is changed to Yes on a card",
      "d": ""
     }
    ],
@@ -1241,12 +1245,11 @@
     {
      "k": "email",
      "t": "Send email",
-     "d": "Worksheet link to the client",
+     "d": "Payment confirmation, next steps and worksheet link to the client",
      "m": {
-      "subj": "Your Trademark Registration Worksheet",
-      "body": "Hi {{contact.first_name}},\n\nHere is your Trademark Registration Worksheet:\nhttps://link.smartfunnelspro.com/widget/survey/fykhllIQwTfaaCwUwNsP\n\nIt takes about 15 minutes. Have handy your business details, how and where you use your trademark, and any image showing it in use (a label, packaging, a website screenshot).\n\nOnce it's back, our team reviews it and starts the next steps.\n\nWarmly,\nThe Solid Rep Team"
-     },
-     "c": "Is 15 minutes about right?"
+      "subj": "Trademark Registration: Next steps & payment confirmation",
+      "body": "Hello {{contact.first_name}},\n\nThank you for trusting Solid Rep® to protect your trademark!\n\nWe confirm that we have received your payment. Below are the next steps in your trademark registration process.\n\nACTION REQUIRED: Complete your Trademark Registration Worksheet\n\nCompleting this worksheet should take approximately 15–20 minutes. Your responses will help us better understand your trademark and prepare for the registration process.\n\nComplete Trademark Registration Worksheet: https://link.smartfunnelspro.com/widget/survey/fykhllIQwTfaaCwUwNsP\n\nWhat happens next?\n\nWorksheet Review: Our team will review your responses within 72 hours.\n\nAttorney Assessment Call: We will coordinate a 45-minute call, included in your package, to discuss your trademark registration strategy.\n\nTrademark Conflict Search: We will prepare a comprehensive conflict search report and share it with you for review and approval.\n\nApplication Preparation: Once we receive your approval, we will prepare your trademark application and share it with you for final approval.\n\nApplication Filing: We will file your application with the corresponding Trademark Office and notify you of what to expect next.\n\nIf you have any questions, please reply to this email or contact us at 787-619-2529.\n\n————————————\n\nSaludos, {{contact.first_name}}:\n\n¡Gracias por confiar en Solid Rep® para proteger su marca!\n\nConfirmamos que hemos recibido su pago. A continuación, le compartimos los próximos pasos en su proceso de registro de marca.\n\nACCIÓN REQUERIDA: Complete su formulario de registro de marca\n\nCompletar este formulario le tomará aproximadamente 15 a 20 minutos. Sus respuestas nos permitirán conocer mejor su marca y preparar su proceso de registro.\n\nCompletar formulario de registro de marca: https://link.smartfunnelspro.com/widget/survey/fykhllIQwTfaaCwUwNsP\n\n¿Qué sucede después?\n\nEvaluación del formulario: Nuestro equipo evaluará sus respuestas en un plazo de hasta 72 horas.\n\nConsulta con la abogada: Coordinaremos una consulta de 45 minutos, incluida en su paquete, para discutir la estrategia legal de registro de su marca.\n\nBúsqueda de conflictos: Prepararemos un reporte detallado de posibles conflictos marcarios y se lo enviaremos para su revisión y aprobación.\n\nPreparación de la solicitud: Una vez recibamos su aprobación del reporte de búsqueda de conflictos, prepararemos la solicitud de registro y se la enviaremos para su aprobación final.\n\nPresentación de la solicitud: Presentaremos su solicitud ante la Oficina de Registro de Marcas correspondiente y le notificaremos los próximos pasos a esperar.\n\nSi tiene alguna pregunta, puede responder a este correo electrónico o comunicarse con nosotros al 787-619-2529.\n\nCordialmente,\n\nSolid Rep® Team\n787-619-2529"
+     }
     },
     {
      "k": "opp",
@@ -1340,8 +1343,8 @@
   {
    "id": "S1.3new",
    "f": "f1",
-   "name": "S1.3 NEW Worksheet returned → Alert team (USPTO + PRTO)",
-   "why": "When the worksheet comes back, the client's card moves to Worksheet Review in USPTO, PRTO or both, the paralegal and admin get an email, and the client gets a confirmation. If no card is found, your team still gets the alert. Tested on Dec 14.",
+   "name": "S1.3 v2 NEW Worksheet returned → Alert team (USPTO + PRTO)",
+   "why": "When the worksheet comes back, the client's card moves to Worksheet Review in USPTO, PRTO or both, the paralegal and admin get an email, and the client gets a confirmation in English and Spanish. If no card is found, your team still gets the alert. Your wording, on since December 22.",
    "stages": [
     "Worksheet Review"
    ],
@@ -1373,7 +1376,11 @@
         {
          "k": "email",
          "t": "Send email",
-         "d": "Confirmation to the client"
+         "d": "Confirmation to the client",
+         "m": {
+          "subj": "Solid Rep: Trademark Worksheet Received",
+          "body": "Hello {{contact.first_name}},\n\nThank you for completing your Trademark Registration Worksheet!\n\nOur team will review your responses to ensure we have the information necessary to conduct a comprehensive trademark conflict search. Please allow up to 72 hours for this review.\n\nDuring this time, we may contact you for additional information. Please stay attentive to your emails, calls, and messages.\n\nNext Step: Attorney Assessment Call\n\nOnce we complete the review, we will send you a link to schedule your 45-minute Attorney Assessment Call, included in your registration package, to discuss your legal strategy and gather any additional information needed for the conflict search.\n\nNo further action is required from you at this time unless our team contacts you.\n\n————————————\n\nSaludos, {{contact.first_name}}:\n\n¡Gracias por completar el cuestionario de registro de marca!\n\nNuestro equipo evaluará sus respuestas para asegurarnos de contar con la información necesaria para realizar una búsqueda exhaustiva de conflictos marcarios. Este proceso puede tomar hasta 72 horas.\n\nDurante este periodo, podríamos comunicarnos con usted para solicitar información adicional. Le solicitamos que esté pendiente a sus correos electrónicos, llamadas y mensajes.\n\nPróximo paso: Llamada de Evaluación Legal (Attorney Assessment Call)\n\nUna vez revisemos las respuestas al cuestionario de marca, le enviaremos un enlace para coordinar su llamada de 45 minutos con la licenciada, incluida en su paquete de registro, para discutir la estrategia legal y recopilar cualquier información adicional necesaria para la búsqueda de conflictos.\n\nPor el momento, no necesita realizar ninguna gestión adicional, salvo que nuestro equipo se comunique con usted.\n\nSolid Rep® Team\n787-619-2529"
+         }
         },
         {
          "k": "opp",
@@ -1398,7 +1405,11 @@
         {
          "k": "email",
          "t": "Send email",
-         "d": "Confirmation to the client"
+         "d": "Confirmation to the client",
+         "m": {
+          "subj": "Solid Rep: Trademark Worksheet Received",
+          "body": "Hello {{contact.first_name}},\n\nThank you for completing your Trademark Registration Worksheet!\n\nOur team will review your responses to ensure we have the information necessary to conduct a comprehensive trademark conflict search. Please allow up to 72 hours for this review.\n\nDuring this time, we may contact you for additional information. Please stay attentive to your emails, calls, and messages.\n\nNext Step: Attorney Assessment Call\n\nOnce we complete the review, we will send you a link to schedule your 45-minute Attorney Assessment Call, included in your registration package, to discuss your legal strategy and gather any additional information needed for the conflict search.\n\nNo further action is required from you at this time unless our team contacts you.\n\n————————————\n\nSaludos, {{contact.first_name}}:\n\n¡Gracias por completar el cuestionario de registro de marca!\n\nNuestro equipo evaluará sus respuestas para asegurarnos de contar con la información necesaria para realizar una búsqueda exhaustiva de conflictos marcarios. Este proceso puede tomar hasta 72 horas.\n\nDurante este periodo, podríamos comunicarnos con usted para solicitar información adicional. Le solicitamos que esté pendiente a sus correos electrónicos, llamadas y mensajes.\n\nPróximo paso: Llamada de Evaluación Legal (Attorney Assessment Call)\n\nUna vez revisemos las respuestas al cuestionario de marca, le enviaremos un enlace para coordinar su llamada de 45 minutos con la licenciada, incluida en su paquete de registro, para discutir la estrategia legal y recopilar cualquier información adicional necesaria para la búsqueda de conflictos.\n\nPor el momento, no necesita realizar ninguna gestión adicional, salvo que nuestro equipo se comunique con usted.\n\nSolid Rep® Team\n787-619-2529"
+         }
         }
        ]
       },
@@ -3081,7 +3092,7 @@
  },
  "automationLinks": {
   "S1.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c041a608-cceb-4bd9-bf21-f9183de9870b",
-  "S1.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/61ef88fa-819e-4b3c-b1e7-10322f3192e1",
+  "S1.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/111250ae-2ef2-45ba-957b-ea1d400d9f15",
   "S1.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/fc1c46f0-61a5-440f-b360-5e2baee5018d",
   "S1.1b": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3493c727-5a0d-4d4c-9f0e-cb801832c66d",
   "S3.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/dd81bb85-6892-423c-88f5-e87cf47dbf17",
@@ -3103,7 +3114,7 @@
   "PC10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b688af5a-3909-43d4-8378-4d7c6451f3e9",
   "PC11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22f60815-490e-45ff-b9d9-ed5cace713dc",
   "PC11a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/5244616e-558a-4a78-8e56-ee15fa9ae885",
-  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c49cda98-38ad-490e-a369-366e1bae3d38",
+  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/42ea5ae1-1852-40f7-aa82-5862da7bec7a",
   "S3.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/09f51bd0-6fb5-4414-848c-2ea2c3cb0806",
   "S3.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c8d1efb0-63f5-4ad5-a34e-346883c5907f",
   "S3.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/1d0a0c97-4564-4c0d-9f12-ef64642b142c",
@@ -3519,7 +3530,7 @@
    "help": [
     {
      "q": "The client never got the worksheet.",
-     "a": "Check that the card opened from a paid package and that the contact has an email address. Cards you add by hand don't send it, so clients you bring over from Clio aren't asked to fill it out again."
+     "a": "Check that the card opened from a paid package and that the contact has an email address. A card you add by hand sends it only when you set Send Sign-up Emails to Yes on the card, so clients you bring over from Clio aren't asked to fill it out again."
     },
     {
      "q": "A worksheet came back and there's no card.",
@@ -3758,7 +3769,7 @@
    "help": [
     {
      "q": "The client never got the worksheet.",
-     "a": "Check that the card opened from a paid package and that the contact has an email address. Cards you add by hand don't send it, so clients you bring over from Clio aren't asked to fill it out again."
+     "a": "Check that the card opened from a paid package and that the contact has an email address. A card you add by hand sends it only when you set Send Sign-up Emails to Yes on the card, so clients you bring over from Clio aren't asked to fill it out again."
     },
     {
      "q": "A worksheet came back and there's no card.",
