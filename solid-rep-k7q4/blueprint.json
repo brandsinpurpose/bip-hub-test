@@ -2818,7 +2818,7 @@
    "id": "S5.6",
    "f": "f5",
    "name": "S5.6 Notice of Allowance → Reminders at 1, 30, 60, 90, 100 and 180 days",
-   "why": "For Intent to Use (1(b)) trademarks: ask the client for proof of use, then follow up until the Statement of Use is filed or an extension starts. Admin joins at 90 days.",
+   "why": "For Intent to Use (1(b)) trademarks: remind the paralegal to ask the client for proof of use, then follow up until the Statement of Use is filed or an extension starts. Admin joins at 90 days.",
    "stages": [
     "Notice of Allowance Received"
    ],
@@ -2837,7 +2837,7 @@
     {
      "k": "if",
      "t": "If",
-     "d": "Is the card still open in this stage?",
+     "d": "Is the card still open in this stage, Intent to Use, and Specimen Received not marked Yes? The specimen check is on the day 30 reminder only",
      "branches": [
       {
        "l": "Yes",
