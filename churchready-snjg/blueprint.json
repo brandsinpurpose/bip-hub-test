@@ -4,8 +4,8 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-21",
- "status": "Prayerly is the focus, aiming to be ready for January 1. Pricing and terms are set for the first churches, Crisis Handoff is in as a call outcome, and your first three training lessons are in the app. Next: a test call, the crisis transfer during a call, and the caller notice before anyone calls.",
+ "updated": "2026-12-22",
+ "status": "Prayerly is the focus, aiming to be ready for January 1. Checkout is live at $297 a month, callers see the notice on the form and on the call screen, and the Training page has a Resources tab. Next: a test call, and the crisis transfer during a call.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-17",
@@ -30,7 +30,7 @@
  "waitingOnYou": [
   {
    "title": "Record the training lessons",
-   "why": "Three lessons are in. About 12 in all, and 7 scripts are ready. You're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
+   "why": "Four lessons are in. About 12 in all, and 7 scripts are ready. You're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
    "where": "In the app's Training page"
   },
   {
@@ -69,16 +69,16 @@
    "why": "Volunteers taking calls in the LeadConnector app can warm-transfer to 988 and stay on until a counselor picks up. We test it before anyone relies on it. If it can't work, the volunteer ends the call and the caller gets a text with the crisis number."
   },
   {
-   "title": "Add the caller notice in two places",
-   "why": "On the form before they submit, and on the screen before they tap to call: an evangelical prayer line that prays in Jesus' name, with no outcome promised."
-  },
-  {
    "title": "Finish the Training page",
-   "why": "The key points box and a picture for each video are in. Still to come: an easy next-lesson flow and a Resources tab for your example calls."
+   "why": "The Resources tab is in and ready for your example calls. Still to come: an easy way to go to the next lesson."
   },
   {
-   "title": "Update the sign-up to the new pricing",
-   "why": "$297 a month for the first 10 churches, no setup fee, first month and ad budget up front, 3-month minimum."
+   "title": "Finish the checkout page",
+   "why": "It charges $297 a month now, with no setup fee. Still to come: Prayerly's colors, a place for the church's name, and wording that matches the 3-month minimum."
+  },
+  {
+   "title": "Send Plan a Visit sign-ups to each church's contacts",
+   "why": "Sign-ups show on the church's Dashboard now. Once they reach the church's contacts too, the follow-ups can start from them."
   },
   {
    "title": "Turn on the follow-ups for Received Christ and Plan a visit",
@@ -161,7 +161,7 @@
     {
      "who": "Caller",
      "title": "A neighbor calls the prayer line",
-     "body": "They call from the church's ad or a text they were sent. Every church shares one Prayerly brand, and the ads are ours to make.",
+     "body": "They call from the church's ad or a text they were sent. Every church shares one Prayerly brand, and the ads are ours to make. The request form asks for English or Spanish, and callers agree to a notice first: volunteers pray in Jesus' name, and no one can promise the outcome of a prayer. The call screen says it again.",
      "where": [
       "Prayerly",
       "Phone numbers",
@@ -604,7 +604,8 @@
     "Four steps: welcome, who's coming, this Sunday, contact",
     "Built into the church app, with its setup in Settings (Nov 12)",
     "The church's logo and color restyle it",
-    "The pastor sees who's expected this Sunday on the Dashboard"
+    "The pastor sees who's expected this Sunday on the Dashboard",
+    "The Dashboard counts everyone in a party, not only the person who signed up"
    ],
    "imgs": [
     "shots/plan-a-visit-1.jpg",
@@ -690,9 +691,10 @@
     "Prayer Volunteers: men's and women's counts, a week view of open time slots, Active, Pending and Inactive filters, a details panel for each volunteer, and Copy sign-up link with Add Volunteer",
     "Deactivate takes a volunteer off the phones: every call asks the app who's next",
     "Settings: the church's logo and color restyle the whole app and its Plan a Visit page, and button text picks white or dark by itself",
-    "Training: your lessons in order, each with a video, a picture and key points. Volunteers mark lessons complete, and finishing turns them on",
+    "Training: your lessons in order, each with a video, a picture and key points. Volunteers mark lessons complete, and finishing turns them on. A Resources tab holds videos, audio, files and links, and each one can also sit under a lesson",
     "Volunteers sign in to their own Dashboard, Training and Settings, and see their own calls",
-    "Settings: the statement of faith editor, and the address with Google Maps on Plan a Visit"
+    "Settings: the statement of faith editor, and the address with Google Maps on Plan a Visit",
+    "Each login opens on its own page, and signing in no longer sticks on the loading screen"
    ]
   },
   {
@@ -1056,12 +1058,13 @@
   "Prayerly ads run on Meta, and ad results come straight from Meta for now.",
   "The first 10 churches pay $297 a month, locked in for good. Churches after them pay $497, also locked in. After about a year, new churches pay $997.",
   "Ad spend is a recommended $500 a month, not a minimum.",
-  "No setup fee for now. The first month and the ad budget are paid up front, with a 3-month minimum and an honest note that results can take 6 months.",
+  "No setup fee for now. The first month is paid at checkout. The ad budget is separate, and goes into the church's own ad account before its ads start. 3-month minimum, with an honest note that results can take 6 months.",
   "ChurchReady covers each church's phone, text and call costs for the first 10 churches, then reviews.",
   "Crisis Handoff replaces Wants to plan a visit as one of the four call outcomes.",
   "Spanish goes in at launch if it's easy, otherwise the next version.",
   "The live prayerly.ai wording and the five dashboard cards stay as they are.",
-  "No promise on callback speed. Ads run when each church's prayer volunteers are available."
+  "No promise on callback speed. Ads run when each church's prayer volunteers are available.",
+  "One Prayerly app with three logins: Trey, church leaders and prayer volunteers. Each opens on its own page."
  ],
  "brandBooks": [
   {
