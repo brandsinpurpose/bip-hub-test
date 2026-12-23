@@ -8,32 +8,35 @@
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
  "updated": "Wednesday, December 23, 2026",
- "status": "The automations for after filing are in your account, and the approvals now happen on the card.",
+ "status": "You've walked both boards. Next you see everything run from start to finish.",
  "pulse": [
   {
    "k": "last",
-   "label": "Last meeting · Dec 15",
-   "b": "Your answers and the plan to January",
-   "s": "USPTO and PRTO are on for your team to test"
+   "label": "Last meeting · Dec 23",
+   "b": "The boards with Attorney Cabrera, and your Clio sheet",
+   "s": "You'll see it all run before Clio comes over"
   },
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "4 things",
+   "b": "5 things",
    "list": [
-    "Your Clio contacts sheet, then the matters by stage",
+    "Your Clio sheet, cleaned up and shared with Trey: the description split into fields, class numbers, and filing dates and deadlines",
     "Your yes on the packages for START NOW. We picked the seven registration packages, and you can change them",
-    "Your yes on the client emails. All of them are written in English and Spanish, in Your system, marked switched off",
-    "Your business address in Settings, Business Profile, so invoices show it"
+    "Your street address in Settings, Business Profile, so invoices show it",
+    "One card for each class, or one card for each trademark. Today it is one for each trademark",
+    "Your yes on two client emails: extension payment pending, and the Spanish part of the orientation email"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
-    "Clio contacts sheet",
-    "Yes on START NOW packages",
-    "Yes on the client emails",
-    "Business address"
+    "Clio sheet",
+    "START NOW packages",
+    "Street address",
+    "Card per class or per trademark",
+    "Yes on two client emails"
    ],
    "act": [
+    null,
     null,
     null,
     null,
@@ -95,6 +98,34 @@
   }
  ],
  "sessions": [
+  {
+   "d": "Wed Dec 23, 2026",
+   "t": "The boards with Attorney Cabrera, and your Clio sheet",
+   "who": "Fiarah, Camila, Attorney Cabrera and Trey",
+   "cov": [
+    "The USPTO board, column by column, and how PRTO follows the same steps",
+    "The forms, the booking page and the preliminary sheet",
+    "How to see everything run from start to finish on short times",
+    "Your Clio sheet and how its columns match the cards"
+   ],
+   "dec": [
+    "You see a full run on short times before any Clio data comes over. The real times go back right after",
+    "Test emails go to your admin inbox, so your whole team sees them",
+    "The two choices for Attorney Cabrera are Approval and Revisions Required, and she chooses inside SmartFunnels Pro",
+    "Waiting for Customer Info is a new column on both boards",
+    "The preliminary sheet is a note your team edits, for people who call in too",
+    "One worksheet for each trademark, and a shorter one when a client adds another",
+    "Additional Class Offered becomes Additional Service Offered",
+    "Puerto Rico first use dates count from the filing date",
+    "Only active USPTO, PRTO and potential client matters come over from Clio"
+   ],
+   "next": [
+    "Trey sets up the full run and makes these changes",
+    "Fiarah and Camila split the Clio descriptions into fields and add class numbers",
+    "Fiarah checks whether the PRTO board needs more client emails",
+    "Attorney Cabrera joins the next meeting to see it all run"
+   ]
+  },
   {
    "d": "Tue Dec 15, 2026",
    "t": "Your answers and the plan to January",
@@ -285,6 +316,30 @@
   }
  ],
  "decisions": [
+  [
+   "See it all run before Clio comes over",
+   "A full run on short times, with every email going to your admin inbox. The real times go back after (Dec 23)"
+  ],
+  [
+   "Approval or Revisions Required",
+   "Attorney Cabrera's two choices, made inside SmartFunnels Pro. Revisions Required will alert your paralegal (Dec 23)"
+  ],
+  [
+   "A column for clients who still owe you something",
+   "Waiting for Customer Info is on both boards. Its reminders at 24 hours, 72 hours and 7 days are being built (Dec 23)"
+  ],
+  [
+   "The preliminary sheet is a note",
+   "Your team edits it on the contact. There is no form to open (Dec 23)"
+  ],
+  [
+   "One worksheet for each trademark",
+   "A paid package covers one trademark (Dec 23)"
+  ],
+  [
+   "Fewer client emails for now",
+   "Your team sends the publication email by hand and gets a reminder instead (Dec 23, from your email)"
+  ],
   [
    "Approvals happen on the card",
    "The PDF goes on the card. Attorney Cabrera chooses APPROVED or NO, and an approved card moves on by itself (Dec 22)"
@@ -3392,7 +3447,7 @@
    "id": "S5.19",
    "f": "f5",
    "name": "S5.19 First use, no three-year deadline on the card (PRTO)",
-   "why": "Catches a Puerto Rico card where nobody typed the three-year first use deadline. It counts three years from the filing date. Attorney Cabrera is confirming that.",
+   "why": "Catches a Puerto Rico card where nobody typed the three-year first use deadline. It counts three years from the filing date. You confirmed that on the December 23 call.",
    "stages": [
     "PRTO New Trademark"
    ],
@@ -3800,7 +3855,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Your team can test both boards from sign-up to registration. After that, we walk Attorney Cabrera through it and bring your Clio clients over."
+  "line": "Next is a full run of both boards on short times, so Attorney Cabrera can see everything. Then your active Clio matters come over."
  },
  "meetingLinks": [
   {
@@ -4019,6 +4074,15 @@
      "g": "Application",
      "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
      "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date, tells the paralegal to file, and checks 72 hours later that it was filed. It doesn't email the client."
+    },
+    {
+     "n": "Waiting for Customer Info",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Application",
+     "you": "Move the card here when the client approved the application but still owes you a detail, like the owner's name. Move it to Application Filed once you file.",
+     "sys": "Reminders to your paralegal and admin at 24 hours, 72 hours and 7 days are being built. They aren't on yet."
     },
     {
      "n": "Application Filed",
@@ -4276,6 +4340,15 @@
      "g": "Application",
      "you": "Send the PDF to the client. When they answer, paste their reply on the card and choose APPROVED.",
      "sys": "Emails the paralegal to send it. When APPROVED is chosen, saves the date, tells the paralegal to file, and checks 72 hours later that it was filed. It doesn't email the client."
+    },
+    {
+     "n": "Waiting for Customer Info",
+     "how": "",
+     "props": [],
+     "note": null,
+     "g": "Application",
+     "you": "Move the card here when the client approved the application but still owes you a detail, like the owner's name. Move it to Application Filed once you file.",
+     "sys": "Reminders to your paralegal and admin at 24 hours, 72 hours and 7 days are being built. They aren't on yet."
     },
     {
      "n": "Application Filed",
