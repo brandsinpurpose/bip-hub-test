@@ -1962,7 +1962,7 @@
    "id": "S3.10",
    "f": "f3",
    "name": "S3.10 Attorney decision on the search report",
-   "why": "When Attorney Cabrera chooses APPROVED, the date is saved and the card moves to client approval by itself. When she chooses NO, the paralegal gets an email with her notes, updates the report and moves the card back.",
+   "why": "When Attorney Cabrera chooses APPROVED, the date is saved and the card moves to client approval by itself. When she chooses NO, the paralegal gets an email with her notes and the card goes back to the draft column by itself. The paralegal updates the report and moves it to her approval again.",
    "stages": [
     "Conflict Search Report Approval by Attorney"
    ],
@@ -2017,7 +2017,7 @@
    "id": "S3.11",
    "f": "f3",
    "name": "S3.11 Attorney decision on the application",
-   "why": "The same approval for the application draft.",
+   "why": "The same approval for the application draft. NO sends the card back to Application Draft by itself.",
    "stages": [
     "Application Draft Approval by Attorney"
    ],
