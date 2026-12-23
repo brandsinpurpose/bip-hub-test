@@ -22,15 +22,15 @@
    "b": "4 things",
    "list": [
     "Your Clio contacts sheet, then the matters by stage",
-    "The product groups for START NOW",
-    "The wording for the other client emails: English and Spanish for the approval confirmations, the one after USPTO publication and the extension ones; Spanish only for the orientation and Puerto Rico publication ones",
+    "Your yes on the packages for START NOW. We picked the seven registration packages, and you can change them",
+    "Your yes on the client emails. All of them are written in English and Spanish, in Your system, marked switched off",
     "Your business address in Settings, Business Profile, so invoices show it"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
     "Clio contacts sheet",
-    "Product groups",
-    "Client email wording",
+    "Yes on START NOW packages",
+    "Yes on the client emails",
     "Business address"
    ],
    "act": [
@@ -652,7 +652,7 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "Thirteen Potential Client automations live here, and all are on. Each reminder also shows up as an alert inside SmartFunnels Pro."
+   "sub": "The Potential Client automations live here. The team alerts are on, and each one also shows up inside SmartFunnels Pro. Switched off for now: the orientation email with Spanish, until you approve the wording, and the four that show the estimate and payment status on the card, until one test estimate is run."
   },
   {
    "id": "f1",
@@ -664,7 +664,7 @@
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on, except the receipt a client gets after approving, which waits for your yes on the wording. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "f4",
@@ -676,7 +676,7 @@
    "id": "f5",
    "code": "S5",
    "name": "USPTO and PRTO · After filing, by date",
-   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date."
+   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date. The team reminders are on. The emails to the client are built and off until you approve the wording."
   },
   {
    "id": "zz",
@@ -751,6 +751,39 @@
     }
    ],
    "live": "on"
+  },
+  {
+   "id": "PC1bv2",
+   "f": "pc",
+   "name": "PC1b v2 Orientation link in English and Spanish",
+   "why": "The same orientation email, with the Spanish added. When you approve it, this one goes on and the English-only one goes off, so nobody gets two. It is switched off until you approve the wording.",
+   "stages": [
+    "Potential Client (PC)"
+   ],
+   "trigs": [
+    {
+     "t": "A card opens in Potential Client (PC)",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "2 minutes, then check the card is still in this stage"
+    },
+    {
+     "k": "email",
+     "t": "Send email",
+     "d": "Orientation link to the person",
+     "m": {
+      "to": "",
+      "subj": "Next step: book your orientation | Próximo paso: reserve su orientación",
+      "body": "Hi {{contact.first_name}},\n\nThank you for reaching out to Solid Rep. The next step is a short orientation, where we learn about your brand and explain how registration works.\n\nPick a time here (link)\n\nSaludos, {{contact.first_name}}:\n\nGracias por comunicarse con Solid Rep. El próximo paso es una orientación breve, en la que conoceremos su marca y le explicaremos cómo funciona el registro.\n\nEscoja una hora aquí (link)\n\nThe Solid Rep Team"
+     }
+    }
+   ],
+   "live": "off"
   },
   {
    "id": "PC2",
@@ -1136,6 +1169,138 @@
     }
    ],
    "live": "on"
+  },
+  {
+   "id": "PC13a",
+   "f": "pc",
+   "name": "PC13a Estimate sent → Mark the card",
+   "why": "Shows on the card that an estimate is out and waiting for the client. It is switched off until one test estimate is run.",
+   "stages": [
+    "Estimate / Engagement Sent",
+    "Pending Acceptance / Payment"
+   ],
+   "trigs": [
+    {
+     "t": "An estimate is sent",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Estimate and Payment Status: Estimate pending approval"
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "PC13b",
+   "f": "pc",
+   "name": "PC13b Estimate approved → Mark the card, check for the invoice",
+   "why": "Marks the estimate as approved. If no invoice has gone out 24 hours later, Camila gets a task and the paralegal gets an email. It is switched off until one test estimate is run.",
+   "stages": [
+    "Estimate / Engagement Sent",
+    "Pending Acceptance / Payment"
+   ],
+   "trigs": [
+    {
+     "t": "An estimate is accepted",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Estimate and Payment Status: Estimate approved"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "24 hours"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Does the card still say Estimate approved?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "task",
+         "t": "Create a task",
+         "d": "Send the invoice",
+         "m": {
+          "title": "Estimate approved: send the invoice",
+          "desc": "",
+          "assign": "Camila"
+         }
+        },
+        {
+         "k": "notify",
+         "t": "Send internal notification",
+         "d": "Email to paralegal@solidreptm.com"
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "PC13c",
+   "f": "pc",
+   "name": "PC13c Invoice sent → Mark the card",
+   "why": "Shows on the card that the invoice is out and waiting for payment. It is switched off until one test estimate is run.",
+   "stages": [
+    "Estimate / Engagement Sent",
+    "Pending Acceptance / Payment"
+   ],
+   "trigs": [
+    {
+     "t": "An invoice is sent, or an estimate becomes an invoice",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Estimate and Payment Status: Invoice pending payment"
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "PC13d",
+   "f": "pc",
+   "name": "PC13d Invoice paid → Mark the card",
+   "why": "Shows on the card that the money came in. It is switched off until one test estimate is run.",
+   "stages": [
+    "Estimate / Engagement Sent",
+    "Pending Acceptance / Payment"
+   ],
+   "trigs": [
+    {
+     "t": "An invoice is paid",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Estimate and Payment Status: Payment received"
+    }
+   ],
+   "live": "off"
   },
   {
    "id": "S1.1",
@@ -1963,6 +2128,62 @@
     }
    ],
    "live": "on"
+  },
+  {
+   "id": "S3.13",
+   "f": "f3",
+   "name": "S3.13 Client approval recorded → Send the client a receipt",
+   "why": "When your team marks APPROVED for the client, the client gets a short email that says what they approved and what comes next. It is switched off until you approve the wording.",
+   "stages": [
+    "Conflict Search Report Approval by Client",
+    "Application Draft Approval by Client"
+   ],
+   "trigs": [
+    {
+     "t": "The client's decision is set to APPROVED on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "What was approved?",
+     "branches": [
+      {
+       "l": "Search report",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Receipt to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: We received your approval of the search report",
+          "body": "Hello {{contact.first_name}},\n\nWe confirm that we received your approval of the Trademark Conflict Search Report for {{opportunity.trademark_name}}.\n\nNext Step: Application Preparation\n\nWe will prepare your trademark application and send it to you for final approval before anything is filed.\n\nIf you have any questions, please reply to this email.\n\nSaludos, {{contact.first_name}}:\n\nConfirmamos que recibimos su aprobación del reporte de búsqueda de conflictos de la marca {{opportunity.trademark_name}}.\n\nPróximo paso: Preparación de la solicitud\n\nPrepararemos su solicitud de registro y se la enviaremos para su aprobación final antes de presentarla.\n\nSi tiene alguna pregunta, puede responder a este correo electrónico.\n\nSolid Rep® Team\n787-619-2529"
+         }
+        }
+       ]
+      },
+      {
+       "l": "Application",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Receipt to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: We received your approval of the application",
+          "body": "Hello {{contact.first_name}},\n\nWe confirm that we received your approval of the trademark application for {{opportunity.trademark_name}}.\n\nNext Step: Application Filing\n\nWe will file your application with the corresponding Trademark Office and email you once it has been filed.\n\nIf you have any questions, please reply to this email.\n\nSaludos, {{contact.first_name}}:\n\nConfirmamos que recibimos su aprobación de la solicitud de registro de la marca {{opportunity.trademark_name}}.\n\nPróximo paso: Presentación de la solicitud\n\nPresentaremos su solicitud ante la Oficina de Registro de Marcas correspondiente y le escribiremos una vez haya sido presentada.\n\nSi tiene alguna pregunta, puede responder a este correo electrónico.\n\nSolid Rep® Team\n787-619-2529"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "off"
   },
   {
    "id": "S4.1",
@@ -2990,6 +3211,241 @@
    "live": "on"
   },
   {
+   "id": "S5.16",
+   "f": "f5",
+   "name": "S5.16 Extension payment, 72 hours unpaid → Email the client",
+   "why": "Counts from the day your team sent the payment request. It needs the payment link saved on the card; with no link, nothing is sent. It is switched off until you approve the wording.",
+   "stages": [
+    "Extension of Time Needed"
+   ],
+   "trigs": [
+    {
+     "t": "Extension Payment Request Sent Date is saved on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "72 hours"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is it still unpaid, with a payment link on the card?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Payment reminder to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: Payment pending for your trademark extension",
+          "body": "Hello {{contact.first_name}},\n\nThe payment for the extension of time for your trademark, {{opportunity.trademark_name}}, is still pending.\n\nService: USPTO Filing of Extension to File Statement of Use\n\n(payment button)\n\nWe need the payment to proceed with the extension filing. If you have already paid, or you have any questions, please reply to this email.\n\nSaludos, {{contact.first_name}}:\n\nEl pago de la extensión de tiempo de su marca, {{opportunity.trademark_name}}, sigue pendiente.\n\nServicio: USPTO Filing of Extension to File Statement of Use\n\n(payment button)\n\nNecesitamos el pago para proceder con la presentación de la extensión. Si ya realizó el pago o tiene alguna pregunta, puede responder a este correo electrónico.\n\nSolid Rep® Team\n787-619-2529"
+         }
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S5.17",
+   "f": "f5",
+   "name": "S5.17 Extension filed → Email the client at 30, 60 and 90 days",
+   "why": "Asks the client for proof of use while it has not arrived. It stops when your team marks the specimen as received or the card moves on. It is switched off until you approve the wording.",
+   "stages": [
+    "Extension of Time Filed"
+   ],
+   "trigs": [
+    {
+     "t": "Extension Filing Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30, 60 and 90 days after the extension was filed, at 9 in the morning, checking the card each time"
+    },
+    {
+     "k": "email",
+     "t": "Send email",
+     "d": "Day 30, and again on day 60",
+     "m": {
+      "to": "",
+      "subj": "Solid Rep: Proof of use for your trademark {{opportunity.trademark_name}}",
+      "body": "Hello {{contact.first_name}},\n\nWe filed an extension of time for your trademark, {{opportunity.trademark_name}}. To move forward, we need proof that the trademark is being used in commerce, called a specimen.\n\nIf you are already using it, please send your materials to paralegal@solidreptm.com. Photos of the trademark on your product or packaging, or a screenshot of your website offering the service, are good places to start.\n\nIf you are not using it yet, please reply and let us know.\n\nSaludos, {{contact.first_name}}:\n\nPresentamos una extensión de tiempo para su marca, {{opportunity.trademark_name}}. Para continuar, necesitamos evidencia de que la marca se está usando en el comercio, conocida como \"specimen\".\n\nSi ya la está usando, envíe sus materiales a paralegal@solidreptm.com. Fotos de la marca en su producto o empaque, o una captura de pantalla de su página web ofreciendo el servicio, son un buen comienzo.\n\nSi todavía no la está usando, responda a este correo y déjenos saber.\n\nSolid Rep® Team\n787-619-2529"
+     }
+    },
+    {
+     "k": "email",
+     "t": "Send email",
+     "d": "Day 90",
+     "m": {
+      "to": "",
+      "subj": "Solid Rep: Your options for {{opportunity.trademark_name}}",
+      "body": "Hello {{contact.first_name}},\n\nWe have not received proof of use for your trademark, {{opportunity.trademark_name}}.\n\nIf you are already using it in commerce, please send your materials to paralegal@solidreptm.com.\n\nIf you need more time, another extension may be available if the law allows it in your case. Please reply to this email so we can review your options with you.\n\nSaludos, {{contact.first_name}}:\n\nNo hemos recibido la evidencia de uso de su marca, {{opportunity.trademark_name}}.\n\nSi ya la está usando en el comercio, envíe sus materiales a paralegal@solidreptm.com.\n\nSi necesita más tiempo, podría haber otra extensión disponible si la ley lo permite en su caso. Responda a este correo para repasar sus opciones con usted.\n\nSolid Rep® Team\n787-619-2529"
+     }
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S5.18",
+   "f": "f5",
+   "name": "S5.18 30 days after publication → Email the client (USPTO + PRTO)",
+   "why": "Goes out 30 days after the publication date, and only after your team marks on the card that no opposition or extension was found. For USPTO it goes to Intent to Use trademarks only and explains proof of use. It is switched off until you approve the wording.",
+   "stages": [
+    "Published for Opposition Notice",
+    "PRTO Published for Opposition"
+   ],
+   "trigs": [
+    {
+     "t": "Opposition Check is saved on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "30 days after the publication date, at 9 in the morning, then the card is checked again"
+    },
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Which board?",
+     "branches": [
+      {
+       "l": "USPTO, Intent to Use",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Update and proof of use to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: Update on your trademark {{opportunity.trademark_name}}",
+          "body": "Hello {{contact.first_name}},\n\nYour trademark, {{opportunity.trademark_name}}, has completed the initial 30-day publication period with the USPTO, subject to confirmation that no opposition or extension of time to oppose has been filed.\n\nIf you are already using your trademark in commerce\n\nYou may start preparing your proof of use, called a specimen, and send it to us. If no opposition prevents progress and the USPTO issues a Notice of Allowance, we can then evaluate filing your Statement of Use.\n\nIf you are not using it yet\n\nYou do not need to send a specimen now. We will contact you after the Notice of Allowance to go over your deadlines and options.\n\nIf an opposition is received, we will notify you and discuss the next steps.\n\nWhat counts as a specimen\n\nA specimen shows how your trademark is actually used in commerce with the goods or services in your application.\n\nFor products:\n- Photos of the trademark on the goods, labels, packaging, tags or containers.\n- Screenshots of a web page where the product can be bought, showing the trademark, the product, the ordering information, the full URL and the date you opened or printed the page.\n\nFor services:\n- Website screenshots that show the trademark with the services you offer, including the URL and the date you opened or printed the page.\n- Marketing materials, brochures, signs or menus that show the trademark used with the services.\n\nMockups, digitally generated packaging, drafts and \"coming soon\" pages are not accepted. The specimen should show the trademark exactly as it appears in your application.\n\nWhen your materials are ready, please send them to paralegal@solidreptm.com.\n\nSaludos, {{contact.first_name}}:\n\nSu marca, {{opportunity.trademark_name}}, completó el periodo inicial de publicación de 30 días ante la USPTO, sujeto a la confirmación de que no se haya presentado una oposición o una extensión de tiempo para oponerse.\n\nSi ya está usando su marca en el comercio\n\nPuede comenzar a preparar su evidencia de uso, conocida como \"specimen\", y enviárnosla. Si ninguna oposición impide el proceso y la USPTO emite la Notificación de Concesión (Notice of Allowance), podremos evaluar la presentación de su Declaración de Uso (Statement of Use).\n\nSi todavía no la está usando\n\nNo tiene que enviar evidencia de uso en este momento. Nos comunicaremos con usted después de la Notificación de Concesión para repasar sus fechas límite y opciones.\n\nSi se recibe una oposición, le notificaremos y discutiremos los próximos pasos.\n\nQué cuenta como evidencia de uso\n\nLa evidencia de uso muestra cómo su marca se usa realmente en el comercio con los productos o servicios de su solicitud.\n\nPara productos:\n- Fotos de la marca en los productos, etiquetas, empaques o envases.\n- Capturas de pantalla de una página donde se pueda comprar el producto, que muestren la marca, el producto, la información para ordenar, el URL completo y la fecha en que abrió o imprimió la página.\n\nPara servicios:\n- Capturas de pantalla de su página web que muestren la marca junto a los servicios que ofrece, con el URL y la fecha en que abrió o imprimió la página.\n- Materiales de mercadeo, folletos, letreros o menús que muestren la marca usada con los servicios.\n\nNo se aceptan maquetas, empaques generados digitalmente, borradores ni páginas de \"próximamente\". La evidencia debe mostrar la marca tal como aparece en su solicitud.\n\nCuando tenga sus materiales listos, envíelos a paralegal@solidreptm.com.\n\nSolid Rep® Team\n787-619-2529"
+         }
+        }
+       ]
+      },
+      {
+       "l": "Puerto Rico",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Your publication update to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: Update on your trademark {{opportunity.trademark_name}}",
+          "body": "Dear {{contact.first_name}},\n\nWe are pleased to inform you that the initial 30-day publication period for your trademark, {{opportunity.trademark_name}}, has elapsed, subject to confirmation of any opposition or extension requests.\n\nWe will keep you informed once we receive confirmation from the Puerto Rico Trademark Office regarding the next steps in the registration process.\n\nRegards,\n\nSolid Rep Team\n\nEstimado(a) {{contact.first_name}}:\n\nNos complace informarle que el periodo inicial de publicación de 30 días de su marca, {{opportunity.trademark_name}}, ha transcurrido, sujeto a la confirmación de cualquier oposición o solicitud de extensión.\n\nLe mantendremos informado(a) una vez recibamos confirmación del Registro de Marcas de Puerto Rico sobre los próximos pasos en el proceso de registro.\n\nCordialmente,\n\nEquipo de Solid Rep"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
+   "id": "S5.19",
+   "f": "f5",
+   "name": "S5.19 First use, no three-year deadline on the card (PRTO)",
+   "why": "Catches a Puerto Rico card where nobody typed the three-year first use deadline. It counts three years from the filing date. Attorney Cabrera is confirming that.",
+   "stages": [
+    "PRTO New Trademark"
+   ],
+   "trigs": [
+    {
+     "t": "Application Filing Date is saved or changed",
+     "d": "PRTO New Trademark board"
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "915 days after filing, about 180 days before three years"
+    },
+    {
+     "k": "if",
+     "t": "Check the card",
+     "d": "Intent to Use, still open, deadline blank, declaration not filed. If not, nothing is sent"
+    },
+    {
+     "k": "notify",
+     "t": "Send internal notification",
+     "d": "Email to paralegal@solidreptm.com and admin@solidreptm.com"
+    },
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "1005 days after filing, about 90 days before three years, then the same check and emails"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S5.21",
+   "f": "f5",
+   "name": "S5.21 Trademark published → Tell the client (USPTO)",
+   "why": "When your team saves the publication date, the client is told their trademark was published. It goes on after your Clio cases are in, so older publication dates do not send it. It is switched off until you approve the wording.",
+   "stages": [
+    "Published for Opposition Notice"
+   ],
+   "trigs": [
+    {
+     "t": "Publication Date is saved or changed on the card",
+     "d": ""
+    }
+   ],
+   "steps": [
+    {
+     "k": "if",
+     "t": "If",
+     "d": "Is the card open in this stage?",
+     "branches": [
+      {
+       "l": "Yes",
+       "s": [
+        {
+         "k": "email",
+         "t": "Send email",
+         "d": "Notice to the client",
+         "m": {
+          "to": "",
+          "subj": "Solid Rep: Your trademark {{opportunity.trademark_name}} was published",
+          "body": "Hello {{contact.first_name}},\n\nThe USPTO has published your trademark, {{opportunity.trademark_name}}, for opposition. This is a normal step before registration. For an initial period of 30 days, others may file an opposition or ask for more time to do so.\n\nYou do not need to do anything right now. We will review the status with the USPTO and write to you about the next step.\n\nIf you have any questions, please reply to this email.\n\nSaludos, {{contact.first_name}}:\n\nLa USPTO publicó su marca, {{opportunity.trademark_name}}, para oposición. Este es un paso normal antes del registro. Durante un periodo inicial de 30 días, otras personas pueden presentar una oposición o pedir más tiempo para hacerlo.\n\nNo tiene que hacer nada en este momento. Revisaremos el estatus con la USPTO y le escribiremos sobre el próximo paso.\n\nSi tiene alguna pregunta, puede responder a este correo electrónico.\n\nSolid Rep® Team\n787-619-2529"
+         }
+        }
+       ]
+      },
+      {
+       "l": "No",
+       "s": []
+      }
+     ]
+    }
+   ],
+   "live": "off"
+  },
+  {
    "id": "Z1",
    "f": "zz",
    "live": "unused",
@@ -3187,7 +3643,18 @@
   "S4.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a759710c-a790-487f-b5e5-0f235a1aaed7",
   "S4.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9d323f83-acc5-41ca-8e37-3e8531157763",
   "S4.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e8b1bb15-a898-47b7-8c42-b18faf379e6b",
-  "S1.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/8b84c9ec-95ab-4a71-adb6-6265bbd18299"
+  "S1.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/8b84c9ec-95ab-4a71-adb6-6265bbd18299",
+  "S5.19": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/4a72f33d-e77e-4f54-bd6e-0e18d7173069",
+  "PC1bv2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/65bd368f-7fad-4b1d-b8e6-6f32f28f28ca",
+  "S3.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/68fc91d9-3951-4f22-a985-dba428aaec63",
+  "S5.16": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/761a7240-b95d-40c0-9096-bdfffea3e658",
+  "S5.17": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9f8ebb3f-9051-4966-af20-e840ba2fd29a",
+  "S5.18": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/ef770a32-dee7-4bf2-b774-ef94088895af",
+  "S5.21": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22787fcb-77da-4441-9ad1-11632d7500e4",
+  "PC13a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b0adbe62-52ce-4832-a240-614ff9c38b1f",
+  "PC13b": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/53d8c67d-5c62-4d8f-9dfc-b79067abac7b",
+  "PC13c": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/4e333d77-2c3c-477c-a25d-ed4bcb91c094",
+  "PC13d": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9bcc764d-297e-4e7c-951e-4bbc32fe3685"
  },
  "together": [
   {
@@ -3257,6 +3724,16 @@
    "ic": "form",
    "h": "Booking and payment on a card",
    "p": "Open the card. The appointment section shows the booking, and Payments shows what was paid. They are inside the card, not on the front."
+  },
+  {
+   "ic": "form",
+   "h": "Estimate, invoice, payment: what is automatic",
+   "p": "By hand: your team prepares the estimate and sends it. By the client: they open it and accept or decline. By itself: when they accept online, the platform says it makes the invoice and takes them straight to the page where they pay. We have not run a real estimate in your account yet, so we will prove that part with one test first. By hand: if they accept by phone or email, your team marks the estimate accepted and turns it into an invoice with a button. By itself: the payment is recorded, and unpaid invoices get reminders at 24 hours, 15 days and 30 days that check for payment first."
+  },
+  {
+   "ic": "form",
+   "h": "The four payment steps on the card",
+   "p": "The card has a line called Estimate and Payment Status with four choices: Estimate pending approval, Estimate approved, Invoice pending payment and Payment received. Your team can set it by hand today. The automations that fill it in, and that give Camila a task if an approved estimate has no invoice after 24 hours, are built and switched off until the test estimate."
   },
   {
    "ic": "list",
