@@ -1222,7 +1222,7 @@
    "id": "S1.2",
    "f": "f1",
    "name": "S1.2 v2 Paid card opens → Send worksheet (USPTO + PRTO)",
-   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets one email: payment confirmation, next steps and the worksheet link, in English and Spanish. Then the card moves to Trademark Registration Worksheet. A card added by hand sends it only when Send Sign-up Emails is set to Yes on the card. Your wording, on since December 22.",
+   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets one email: payment confirmation, next steps and the worksheet link, in English and Spanish. Then the card moves to Trademark Registration Worksheet. A card your team adds by hand in the first column sends it too. To skip it, set Send Sign-up Emails to No before saving the card. Your wording, on since December 22.",
    "stages": [
     "Trademark Registration Worksheet"
    ],
@@ -3530,7 +3530,7 @@
    "help": [
     {
      "q": "The client never got the worksheet.",
-     "a": "Check that the card opened from a paid package and that the contact has an email address. A card you add by hand sends it only when you set Send Sign-up Emails to Yes on the card, so clients you bring over from Clio aren't asked to fill it out again."
+     "a": "Check that the contact has an email address. A card you add by hand in the first column sends it too, unless Send Sign-up Emails is set to No. Cards added in a later column don't send it."
     },
     {
      "q": "A worksheet came back and there's no card.",
@@ -3769,7 +3769,7 @@
    "help": [
     {
      "q": "The client never got the worksheet.",
-     "a": "Check that the card opened from a paid package and that the contact has an email address. A card you add by hand sends it only when you set Send Sign-up Emails to Yes on the card, so clients you bring over from Clio aren't asked to fill it out again."
+     "a": "Check that the contact has an email address. A card you add by hand in the first column sends it too, unless Send Sign-up Emails is set to No. Cards added in a later column don't send it."
     },
     {
      "q": "A worksheet came back and there's no card.",
