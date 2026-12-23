@@ -2103,8 +2103,8 @@
   {
    "id": "S4.6",
    "f": "f4",
-   "name": "S4.6 Opposition received → Attorney at once, team follow-ups",
-   "why": "Attorney Cabrera is told right away. The paralegal is reminded to contact the client after 24 hours, then at 60 and 90 days; admin joins at 90.",
+   "name": "S4.6 Opposition received → Attorney and paralegal at once, then follow-ups",
+   "why": "Attorney Cabrera and the paralegal are told right away. The paralegal is reminded to contact the client after 24 hours, then at 60 and 90 days; admin joins at 90.",
    "stages": [
     "Opposition Received"
    ],
@@ -2118,7 +2118,7 @@
     {
      "k": "notify",
      "t": "Send internal notification",
-     "d": "Email to acabrera@solidreptm.com"
+     "d": "Emails to acabrera@solidreptm.com and paralegal@solidreptm.com"
     },
     {
      "k": "wait",
@@ -3141,7 +3141,17 @@
   "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3b5becfb-b861-4caf-8e31-c77182940ebd",
   "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/77cbeb81-883d-4982-ae89-8870b8ad5f3c",
   "S5.14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/7e646079-750f-4353-af6b-4c675d3c5d87",
-  "S5.15": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1336b4a-a54e-4913-8267-958c6404888e"
+  "S5.15": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1336b4a-a54e-4913-8267-958c6404888e",
+  "S4.1": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a89e3848-1c45-44f0-9422-2003efcb2272",
+  "S4.2": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/393ddf5c-18f0-4881-8325-acea409afb7f",
+  "S4.3": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/80680128-62d0-4bc4-a43c-cd9dc0d863d6",
+  "S4.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/934275ff-1f4a-4ba6-8233-2855539982fb",
+  "S4.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/ee132990-8ee0-4fc1-9a9a-6f64a43ffcc2",
+  "S4.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/ed53ed0c-2e5f-426b-90f3-03badf076d48",
+  "S4.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9267b48e-1729-472c-af3f-374a8b784231",
+  "S4.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a759710c-a790-487f-b5e5-0f235a1aaed7",
+  "S4.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9d323f83-acc5-41ca-8e37-3e8531157763",
+  "S4.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e8b1bb15-a898-47b7-8c42-b18faf379e6b"
  },
  "together": [
   {
@@ -3211,6 +3221,11 @@
    "ic": "form",
    "h": "Booking and payment on a card",
    "p": "Open the card. The appointment section shows the booking, and Payments shows what was paid. They are inside the card, not on the front."
+  },
+  {
+   "ic": "list",
+   "h": "Colored notes inside every automation",
+   "p": "Open any automation and you'll see colored notes behind the steps. Each one says in plain words what that part does, who gets the email, and what your team does by hand. They don't change how anything works."
   },
   {
    "ic": "cal",
