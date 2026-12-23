@@ -68,7 +68,7 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your Psalm 119 ebook is underway, and your first Chosen video is next.",
+ "status": "Your Psalm 119 book is ready for you to read, and your first Chosen video is next.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-21",
@@ -148,10 +148,10 @@
    {
     "name": "Psalm 119 ebook",
     "st": "notbuilt",
-    "note": "Free, as a gift for people who sign up."
+    "note": "It's in your email to read. Free, as a gift for people who sign up."
    }
   ],
-  "line": "Your Psalm 119 ebook is underway, and your first Chosen video is next."
+  "line": "Your Psalm 119 book is ready for you to read, and your first Chosen video is next."
  },
  "system": {
   "kick": "Your system",
@@ -1412,7 +1412,7 @@
    },
    {
     "t": "Psalm 119 ebook",
-    "s": "From Dec 8: all eight of your messages are in",
+    "s": "All eight chapters are in your email to read",
     "st": "notbuilt"
    }
   ],
