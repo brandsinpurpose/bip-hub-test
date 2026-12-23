@@ -147,7 +147,7 @@
    },
    {
     "name": "Psalm 119 ebook",
-    "st": "notbuilt",
+    "st": "ask",
     "note": "It's in your email to read. Free, as a gift for people who sign up."
    }
   ],
@@ -1413,7 +1413,7 @@
    {
     "t": "Psalm 119 ebook",
     "s": "All eight chapters are in your email to read",
-    "st": "notbuilt"
+    "st": "ask"
    }
   ],
   "covered": "What we covered",
