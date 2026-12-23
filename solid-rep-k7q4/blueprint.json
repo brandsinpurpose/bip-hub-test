@@ -660,7 +660,7 @@
    "id": "f1",
    "code": "S1",
    "name": "Services · 1 Sign-up & Worksheet (USPTO + PRTO)",
-   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 v2 and S1.3 v2 are on, with your own wording for both client emails since December 22. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet. The older USPTO-only version moved to the archive on Dec 15."
+   "sub": "What happens when someone pays for a registration package and sends back their worksheet. S1.1, S1.1b, S1.2 v2 and S1.3 v3 are on, with your own wording for both client emails since December 22. The new S1.3 handles USPTO and Puerto Rico cards from one worksheet. The older USPTO-only version moved to the archive on Dec 15."
   },
   {
    "id": "f3",
@@ -1572,8 +1572,8 @@
   {
    "id": "S1.3new",
    "f": "f1",
-   "name": "S1.3 v2 NEW Worksheet returned → Alert team (USPTO + PRTO)",
-   "why": "When the worksheet comes back, the client's card moves to Worksheet Review in USPTO, PRTO or both, the paralegal and admin get an email, and the client gets a confirmation in English and Spanish. If no card is found, your team still gets the alert. Your wording, on since December 22.",
+   "name": "S1.3 v3 Worksheet returned → Move the card that is waiting (USPTO + PRTO)",
+   "why": "When the worksheet comes back, the card that is waiting for it moves to Worksheet Review, in USPTO, Puerto Rico or both. A card that is already further along is never moved back. If one client has two trademarks waiting on the same board, the older one moves first and the next worksheet moves the second. The paralegal and admin get an email, and the client gets a confirmation in English and Spanish, in your wording. If no card is waiting, for example when a worksheet is sent twice, only your team is told and the client gets no second email. This version is on since December 23.",
    "stages": [
     "Worksheet Review"
    ],
@@ -3638,7 +3638,7 @@
   "PC11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22f60815-490e-45ff-b9d9-ed5cace713dc",
   "PC14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e9a54c1b-e781-426f-989b-9612fb70422b",
   "PC11a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/5244616e-558a-4a78-8e56-ee15fa9ae885",
-  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/42ea5ae1-1852-40f7-aa82-5862da7bec7a",
+  "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/4e52babf-f09f-41be-93dc-17dc3438a068",
   "S3.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/09f51bd0-6fb5-4414-848c-2ea2c3cb0806",
   "S3.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c8d1efb0-63f5-4ad5-a34e-346883c5907f",
   "S3.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/1d0a0c97-4564-4c0d-9f12-ef64642b142c",
