@@ -788,7 +788,7 @@
    "id": "PC3",
    "f": "pc",
    "name": "PC3 Orientation Scheduled → Move card",
-   "why": "Booking a Service Orientation Call moves the card. If there is no card yet, it opens one.",
+   "why": "Booking a Service Orientation Call moves the card. If there is no card yet, it opens one. The calendar itself also alerts Camila inside SmartFunnels Pro when the call is booked and 3 hours before it starts.",
    "stages": [
     "Orientation Scheduled"
    ],
