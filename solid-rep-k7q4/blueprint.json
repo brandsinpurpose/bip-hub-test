@@ -3213,6 +3213,11 @@
    "p": "Open the card. The appointment section shows the booking, and Payments shows what was paid. They are inside the card, not on the front."
   },
   {
+   "ic": "cal",
+   "h": "Booking in Google Calendar for now",
+   "p": "A meeting you add in Google Calendar blocks that time here, so nobody can double-book it. It doesn't open or move a card, and none of the booking emails go out. Until you switch over, move those cards by hand."
+  },
+  {
    "ic": "form",
    "h": "Your Puerto Rico list, answered",
    "p": "Yes, and on: the worksheet after payment, attorney approval, documents on the card, reminders from saved dates, reminders that stop when the card moves on, and first use reminders after registration. The card moves by itself when the worksheet goes out, when it comes back, and when Attorney Cabrera approves. Your team moves the rest. By your team: saving the client's approval, marking whether a call happened, and opening related service cards. Filing basis can show on the front of the card, and each person sets that view. Forms go by the client, not the trademark. Business hours aren't counted, only straight days and hours."
