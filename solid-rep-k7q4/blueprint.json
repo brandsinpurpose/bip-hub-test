@@ -529,7 +529,8 @@
    "autos": [
     "PC8",
     "S1.1",
-    "S1.1b"
+    "S1.1b",
+    "S1.4"
    ]
   },
   {
@@ -1218,6 +1219,40 @@
       "subj": "New PRTO trademark: {{contact.name}}",
       "body": "A new PRTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in PRTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card.\n\nTrademark: {{opportunity.trademark_name}}\nBoard and stage: {{opportunity.pipeline_name}} / {{opportunity.stage_name}}\nOpen the card: link to the card"
      }
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "S1.4",
+   "f": "f1",
+   "name": "S1.4 Service card opened, note the client record (USPTO + PRTO)",
+   "why": "When a sale becomes a service card, a note on the client says so. The Potential Client card stays in Closed Won, so your sales stay counted.",
+   "stages": [
+    "USPTO New Trademark",
+    "PRTO New Trademark"
+   ],
+   "trigs": [
+    {
+     "t": "A card opens",
+     "d": "USPTO New Trademark or PRTO New Trademark"
+    }
+   ],
+   "steps": [
+    {
+     "k": "wait",
+     "t": "Wait",
+     "d": "10 minutes"
+    },
+    {
+     "k": "if",
+     "t": "Find opportunity",
+     "d": "Does the client have a Closed Won card in Potential Client? If not, nothing happens"
+    },
+    {
+     "k": "note",
+     "t": "Add note",
+     "d": "A service card was opened from this sale. The Potential Client card stays in Closed Won."
     }
    ],
    "live": "on"
@@ -3151,7 +3186,8 @@
   "S4.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9267b48e-1729-472c-af3f-374a8b784231",
   "S4.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a759710c-a790-487f-b5e5-0f235a1aaed7",
   "S4.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9d323f83-acc5-41ca-8e37-3e8531157763",
-  "S4.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e8b1bb15-a898-47b7-8c42-b18faf379e6b"
+  "S4.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e8b1bb15-a898-47b7-8c42-b18faf379e6b",
+  "S1.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/8b84c9ec-95ab-4a71-adb6-6265bbd18299"
  },
  "together": [
   {
