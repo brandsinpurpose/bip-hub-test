@@ -641,8 +641,10 @@
   {
    "p": "d",
    "n": "Closed Lost / Not Hired",
-   "how": "Marked with the reason your team picks.",
-   "auto": [],
+   "how": "Your team moves it here and picks a reason. The card won’t save without one.",
+   "auto": [
+    "PC14"
+   ],
    "st": "",
    "note": ""
   }
@@ -1166,6 +1168,29 @@
      "k": "tag",
      "t": "Add contact tag",
      "d": "consultation-paid"
+    }
+   ],
+   "live": "on"
+  },
+  {
+   "id": "PC14",
+   "f": "pc",
+   "name": "PC14 Not Hired → Close the card",
+   "why": "When a card lands in Closed Lost / Not Hired, its status changes to Lost by itself, so it leaves the open cards and the reminders stop. The reason your team picks stays on the card.",
+   "stages": [
+    "Closed Lost / Not Hired"
+   ],
+   "trigs": [
+    {
+     "t": "Card moved to",
+     "d": "Closed Lost / Not Hired"
+    }
+   ],
+   "steps": [
+    {
+     "k": "opp",
+     "t": "Update the card",
+     "d": "Status: Lost"
     }
    ],
    "live": "on"
@@ -3611,6 +3636,7 @@
   "PC9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0cf10430-ccba-41ee-aece-675492ee938b",
   "PC10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/b688af5a-3909-43d4-8378-4d7c6451f3e9",
   "PC11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/22f60815-490e-45ff-b9d9-ed5cace713dc",
+  "PC14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/e9a54c1b-e781-426f-989b-9612fb70422b",
   "PC11a": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/5244616e-558a-4a78-8e56-ee15fa9ae885",
   "S1.3new": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/42ea5ae1-1852-40f7-aa82-5862da7bec7a",
   "S3.4": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/09f51bd0-6fb5-4414-848c-2ea2c3cb0806",
