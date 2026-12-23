@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 21",
-  "iso": "2026-12-21"
+  "date": "Dec 22",
+  "iso": "2026-12-22"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -113,16 +113,12 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "Two things are waiting on you",
+  "title": "One thing is waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
    {
-    "ask": "Send your sermon notes after your lean-in statement is done. Trey sends back a few angles before your Live.",
+    "ask": "Send your sermon notes each week, once your lean-in statement is done. Trey sends back a few angles before your Live.",
     "where": "Email them to Trey."
-   },
-   {
-    "ask": "Swap the thumbnails on your last three Lives for ones with a real frame of you and a little more context in the text.",
-    "where": "In YouTube Studio."
    }
   ]
  },
@@ -137,12 +133,12 @@
    {
     "name": "Weekly study guide",
     "st": "live",
-    "note": "The sign-up page now shows what's inside every guide."
+    "note": "The new one is up, from your Dec 20 Live. The weekly email to your readers is set up too."
    },
    {
     "name": "Your pages in Google",
     "st": "live",
-    "note": "Your About page and every post now tell Google they're by Dr. Jeff Kaplan."
+    "note": "Your About page and every post now tell Google they're by Dr. Jeff Kaplan, D. Min."
    },
    {
     "name": "Roadmap preview",
@@ -167,39 +163,39 @@
    "From your Lives"
   ],
   "week": {
-   "intro": "This is the week of Dec 13. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
+   "intro": "This is the week of Dec 20. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
    "steps": [
     {
      "n": 1,
      "name": "Your Sunday Live",
-     "title": "Why the Christmas Story is Not What You Think | Biblical Evidence",
+     "title": "Feeling Lost? This Is Why Your Hardest Season Isn't the End!",
      "who": "You",
      "st": "live",
      "detail": "You preach Sunday morning, then teach the same message Live on YouTube from home that afternoon.",
      "button": "Open your Lives",
      "href": "https://www.youtube.com/@StrengthForTodayWithDr.J/streams",
-     "img": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
+     "img": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
      "ic": "video",
      "address": "youtube.com/@StrengthForTodayWithDr.J",
-     "date": "Dec 13"
+     "date": "Dec 20"
     },
     {
      "n": 2,
      "name": "Blog post",
-     "title": "Why Was Jesus Born? The Christmas Story Is Bigger Than You Think",
+     "title": "Why Did God Become Man? 5 Reasons Jesus Showed Up for You",
      "who": "Trey",
      "st": "live",
      "detail": "Each Live becomes a full post on your website with the video in it, written so people can find it on Google.",
      "button": "Open the newest post",
-     "href": "https://strengthfortodaywithdrj.com/why-was-jesus-born/",
-     "img": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
+     "href": "https://strengthfortodaywithdrj.com/why-did-god-become-man/",
+     "img": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
      "ic": "doc",
      "address": "strengthfortodaywithdrj.com"
     },
     {
      "n": 3,
      "name": "Weekly study guide",
-     "title": "Week of Dec 13",
+     "title": "Week of Dec 20",
      "who": "Trey",
      "st": "live",
      "detail": "The same message becomes this week's study guide: Watch, Read, Think, Talk, Pray. People can print it and forward it to a friend. Trey swaps in the new one each week.",
@@ -250,7 +246,7 @@
    ],
    "line": "Your Roadmap preview is ready too: Milestone 1 of The Warrior's Roadmap, free.",
    "lineLink": "See the Roadmap preview",
-   "stepLabel": "From your Dec 13 Live"
+   "stepLabel": "From your Dec 20 Live"
   },
   "ways": {
    "intro": "Every way someone joins your list, and the emails each one starts.",
@@ -266,8 +262,9 @@
        "who": "Runs on its own"
       },
       {
-       "t": "The weekly study guide email, to your whole list",
-       "st": "off"
+       "t": "The weekly study guide email",
+       "st": "quiet",
+       "who": "Runs on its own"
       }
      ],
      "img": "assets/shot-home-anchored.jpg"
@@ -288,8 +285,9 @@
        "who": "Runs on its own"
       },
       {
-       "t": "The weekly study guide email, to your whole list",
-       "st": "off"
+       "t": "The weekly study guide email",
+       "st": "quiet",
+       "who": "Runs on its own"
       }
      ],
      "img": "assets/shot-guide.jpg"
@@ -344,9 +342,18 @@
    "intro": "Each Live and the post it became, newest first.",
    "rows": [
     {
+     "date": "Live · Dec 20",
+     "title": "Feeling Lost? This Is Why Your Hardest Season Isn't the End!",
+     "became": "Became the post and this week's study guide",
+     "post": "Why Did God Become Man? 5 Reasons Jesus Showed Up for You",
+     "thumb": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=9QAuJjDQDcI",
+     "postHref": "https://strengthfortodaywithdrj.com/why-did-god-become-man/"
+    },
+    {
      "date": "Live · Dec 13",
      "title": "Why the Christmas Story is Not What You Think | Biblical Evidence",
-     "became": "Became the post and this week's study guide",
+     "became": "Became the post and a study guide",
      "post": "Why Was Jesus Born? The Christmas Story Is Bigger Than You Think",
      "thumb": "https://i.ytimg.com/vi/SMbQxxxXMzU/hq720.jpg",
      "watch": "https://www.youtube.com/watch?v=SMbQxxxXMzU",
@@ -354,7 +361,7 @@
     },
     {
      "date": "Live · Dec 6",
-     "title": "Why You Can't Fully Surrender to God (And How to Change It)!",
+     "title": "Why You're Reading the Bible But Not Changing - And How to Fix It",
      "became": "Became the post and a study guide",
      "post": "How to Fully Surrender to God: 3 Pointers From Psalm 119",
      "thumb": "https://i.ytimg.com/vi/VYAAt2e3NNY/hq720.jpg",
