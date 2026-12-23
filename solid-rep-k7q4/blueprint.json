@@ -3134,12 +3134,12 @@
   "S5.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/bdd495eb-5783-4e26-a9b4-6990a1ce9b4a",
   "S5.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0dab0656-81c8-4ffe-b3cb-cf18da69d52d",
   "S5.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/da868e3d-93c6-409b-969f-0fd6e1ccf96d",
-  "S5.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
-  "S5.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
-  "S5.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
+  "S5.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0c02c338-440d-444f-a2ea-ffa9ecfedfbe",
+  "S5.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/cc0049a8-9653-4ccf-81fd-18c365ce88c4",
+  "S5.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/94db6ee4-bcfc-455d-8a2f-0182a964b1d6",
   "S5.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a4a3a146-9ace-463f-afb2-72b02e5ca611",
-  "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
-  "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
+  "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3b5becfb-b861-4caf-8e31-c77182940ebd",
+  "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/77cbeb81-883d-4982-ae89-8870b8ad5f3c",
   "S5.14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/7e646079-750f-4353-af6b-4c675d3c5d87",
   "S5.15": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1336b4a-a54e-4913-8267-958c6404888e"
  },
@@ -3211,6 +3211,11 @@
    "ic": "form",
    "h": "Booking and payment on a card",
    "p": "Open the card. The appointment section shows the booking, and Payments shows what was paid. They are inside the card, not on the front."
+  },
+  {
+   "ic": "form",
+   "h": "Your Puerto Rico list, answered",
+   "p": "Yes, and on: the worksheet after payment, attorney approval, documents on the card, reminders from saved dates, reminders that stop when the card moves on, and first use reminders after registration. The card moves by itself when the worksheet goes out, when it comes back, and when Attorney Cabrera approves. Your team moves the rest. By your team: saving the client's approval, marking whether a call happened, and opening related service cards. Filing basis can show on the front of the card, and each person sets that view. Forms go by the client, not the trademark. Business hours aren't counted, only straight days and hours."
   },
   {
    "ic": "form",
