@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 22",
-  "iso": "2026-12-22"
+  "date": "Dec 23",
+  "iso": "2026-12-23"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -224,7 +224,7 @@
      "title": "Anchored in Strength, by email",
      "who": "Runs on its own",
      "st": "live",
-     "detail": "Seven devotional emails, one a day. They start when someone joins Anchored in Strength. Prayer requests start them a day later, and study guide readers get an invitation after two days.",
+     "detail": "Seven devotional emails, one a day. They start when someone joins Anchored in Strength. Prayer requests and study guide sign-ups start them a day later.",
      "button": "Open your homepage",
      "href": "https://strengthfortodaywithdrj.com/",
      "img": "assets/shot-home-anchored.jpg",
@@ -280,7 +280,7 @@
        "who": "Runs on its own"
       },
       {
-       "t": "An invitation to your devotionals, two days later",
+       "t": "Your devotionals, a day later",
        "st": "live",
        "who": "Runs on its own"
       },
