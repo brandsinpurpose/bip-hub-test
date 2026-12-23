@@ -671,7 +671,7 @@
    "id": "f5",
    "code": "S5",
    "name": "USPTO and PRTO · After filing, by date",
-   "sub": "Reminders that count from a date your team saves on the card. If you change a date, the reminder already waiting keeps its old day and the ones after it use the new date."
+   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date."
   },
   {
    "id": "zz",
@@ -708,7 +708,7 @@
      "m": {
       "to": "paralegal@solidreptm.com and admin@solidreptm.com",
       "subj": "New potential client: {{contact.name}}",
-      "body": "{{contact.name}} just reached out through the website. A card is open in Potential Client. Phone: {{contact.phone}} Email: {{contact.email}}\nEverything they wrote is on their contact record."
+      "body": "{{contact.name}} just reached out through the website. A card is open in Potential Client.\n\nName, business name, email, phone, service, preferred language, preferred contact method, how they heard about us, and comments, one per line.\nOpen the card: link to the card"
      }
     }
    ],
@@ -2621,7 +2621,7 @@
    "id": "S5.8",
    "f": "f5",
    "name": "S5.8 Office action deadline → Reminders before the deadline",
-   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "why": "Counts back from the deadline your team verified and saved on the card. If the deadline is extended, change the date and the reminders follow the new one.",
    "stages": [
     "Office Action Notice Received"
    ],
@@ -2665,7 +2665,7 @@
    "id": "S5.9",
    "f": "f5",
    "name": "S5.9 Opposition deadline → Reminders before the deadline",
-   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "why": "Counts back from the deadline your team verified and saved on the card. If the deadline is extended, change the date and the reminders follow the new one.",
    "stages": [
     "Opposition Received"
    ],
@@ -2709,7 +2709,7 @@
    "id": "S5.10",
    "f": "f5",
    "name": "S5.10 Statement of Use deadline → Reminders before the deadline",
-   "why": "Counts back from the deadline your team verified and saved on the card.",
+   "why": "Counts back from the deadline your team verified and saved on the card. If the deadline is extended, change the date and the reminders follow the new one.",
    "stages": [
     "Notice of Allowance Received",
     "Extension of Time Needed",
@@ -2799,7 +2799,7 @@
    "id": "S5.12",
    "f": "f5",
    "name": "S5.12 First use deadline → Reminders before the deadline (PRTO)",
-   "why": "Counts back from the three-year deadline saved on the card. If the deadline is extended, change the date on the card.",
+   "why": "Counts back from the three-year deadline saved on the card. If the deadline is extended, change the date and the reminders follow the new one.",
    "stages": [
     "Application Filed"
    ],
@@ -2843,7 +2843,7 @@
    "id": "S5.13",
    "f": "f5",
    "name": "S5.13 Extension filed → Call the client at 60, 90 and 180 days",
-   "why": "The paralegal calls the client about proof of use, and at 180 days checks the next deadline.",
+   "why": "The paralegal calls the client about proof of use, and at 180 days checks the next deadline. If another extension is filed, save the new filing date and the calls count from that one.",
    "stages": [
     "Extension of Time Filed"
    ],
@@ -3130,12 +3130,12 @@
   "S5.5": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/bdd495eb-5783-4e26-a9b4-6990a1ce9b4a",
   "S5.6": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/0dab0656-81c8-4ffe-b3cb-cf18da69d52d",
   "S5.7": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/da868e3d-93c6-409b-969f-0fd6e1ccf96d",
-  "S5.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/3541b331-e800-4a1b-85c7-a39037126128",
-  "S5.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/14eba586-26f5-4b97-92b8-20bee3999548",
-  "S5.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/9bb70e71-dcc8-41e7-ad9a-8d6add5fe337",
+  "S5.8": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
+  "S5.9": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
+  "S5.10": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
   "S5.11": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/a4a3a146-9ace-463f-afb2-72b02e5ca611",
-  "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/6e1103cc-763e-451b-bd3c-b588f64b2682",
-  "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/2240bf40-237e-4f5f-9659-32631a2a6a17",
+  "S5.12": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
+  "S5.13": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflows?listTab=all",
   "S5.14": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/7e646079-750f-4353-af6b-4c675d3c5d87",
   "S5.15": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/automation/workflow/c1336b4a-a54e-4913-8267-958c6404888e"
  },
@@ -3186,7 +3186,7 @@
   {
    "ic": "cal",
    "h": "When you change a date",
-   "p": "If you change a date after a reminder is already waiting, that one reminder keeps the old day. The ones after it use the new date. So when a legal deadline moves, check it on your own calendar too."
+   "p": "If a legal deadline is extended, change it on the card. The reminders follow the new date, early ones included. If a date moves earlier, the one reminder already waiting keeps its old day, so check that one on your own calendar."
   },
   {
    "ic": "list",
