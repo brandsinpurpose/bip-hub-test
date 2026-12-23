@@ -3169,6 +3169,51 @@
    "ic": "form",
    "h": "Your Welcome Guide",
    "p": "Trey sent your Welcome Guide by email on October 27. It covers how we work, what the platform costs to run, and how to get help."
+  },
+  {
+   "ic": "form",
+   "h": "Moving a card by hand",
+   "p": "Yes, it stops the reminder. Every reminder looks at the card first, and if the card has left that column nothing goes out. Move it back and a column reminder starts over. Reminders that count from a date keep counting from the date."
+  },
+  {
+   "ic": "cal",
+   "h": "How reminders count time",
+   "p": "Straight days and hours, weekends and holidays included. Reminders after a saved date go out at 9 in the morning, Puerto Rico time. Countdowns to a legal deadline go out at midnight, as that day starts."
+  },
+  {
+   "ic": "cal",
+   "h": "When you change a date",
+   "p": "If you change a date after a reminder is already waiting, that one reminder keeps the old day. The ones after it use the new date. So when a legal deadline moves, check it on your own calendar too."
+  },
+  {
+   "ic": "list",
+   "h": "What shows on a card, and when",
+   "p": "The front of the card looks the same in every column, and empty lines stay hidden. Inside the card, some fields only show up, or become required, in the column that needs them."
+  },
+  {
+   "ic": "form",
+   "h": "How a worksheet finds its card",
+   "p": "When the client presses Submit, the system finds their card on the USPTO board and the PRTO board and moves each one to Worksheet Review. It goes by the client, not the trademark. If one client has two trademarks on the same board, check that the right card moved."
+  },
+  {
+   "ic": "list",
+   "h": "Where the history of a card is",
+   "p": "Open the client's activity to see card moves and emails. The account's audit log shows who changed what for the last 60 days. The dates, approvals and documents saved on the card stay there."
+  },
+  {
+   "ic": "form",
+   "h": "Booking and payment on a card",
+   "p": "Open the card. The appointment section shows the booking, and Payments shows what was paid. They are inside the card, not on the front."
+  },
+  {
+   "ic": "form",
+   "h": "The Puerto Rico first use deadline",
+   "p": "The 18-month email counts from the filing date by itself. The three-year deadline is a date your team types on the card. If it is blank, that countdown does not run. Before opening a new service card for it, check that one is not already open."
+  },
+  {
+   "ic": "list",
+   "h": "What it can't do, and what to do instead",
+   "p": "It can't tell whether someone joined a call, so your team marks it. Clients can't approve from a link yet, so they reply by email and your team saves the reply on the card. It doesn't know holidays."
   }
  ],
  "pipeline": {
