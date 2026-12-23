@@ -1451,7 +1451,7 @@
    "id": "S1.2",
    "f": "f1",
    "name": "S1.2 v2 Paid card opens → Send worksheet (USPTO + PRTO)",
-   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets one email: payment confirmation, next steps and the worksheet link, in English and Spanish. Then the card moves to Trademark Registration Worksheet. A card your team adds by hand in the first column sends it too. To skip it, set Send Sign-up Emails to No before saving the card. Your wording, on since December 22.",
+   "why": "Thirty minutes after a paid card opens in either pipeline, the client gets one email: payment confirmation, next steps and the worksheet link, in English and Spanish. Then the card moves to Trademark Registration Worksheet. If the same client opens a second card within a day, for example a USPTO and a Puerto Rico package together, that card moves too but the client gets no second email. If the second card is a different trademark, ask the client to fill in the worksheet once more. A card your team adds by hand in the first column sends it too. To skip it, set Send Sign-up Emails to No before saving the card. Your wording, on since December 22.",
    "stages": [
     "Trademark Registration Worksheet"
    ],
