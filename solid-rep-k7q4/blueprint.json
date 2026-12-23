@@ -23,14 +23,14 @@
    "list": [
     "Your Clio contacts sheet, then the matters by stage",
     "The product groups for START NOW",
-    "The Spanish wording for the orientation email",
+    "The wording for the other client emails: English and Spanish for the approval confirmations, the one after USPTO publication and the extension ones; Spanish only for the orientation and Puerto Rico publication ones",
     "Your business address in Settings, Business Profile, so invoices show it"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
     "Clio contacts sheet",
     "Product groups",
-    "Orientation Spanish",
+    "Client email wording",
     "Business address"
    ],
    "act": [
@@ -306,6 +306,10 @@
    "Set in your invoice settings (Dec 22)"
   ],
   [
+   "Orientation bookings confirm on their own",
+   "A client who books an orientation is confirmed right away (Dec 22, from your email)"
+  ],
+  [
    "One email in both languages, for now",
    "Each client email goes out once with English and Spanish together. Your team writes the Spanish. Choosing the language per client can come later (Dec 15)"
   ],
@@ -359,7 +363,7 @@
   ],
   [
    "A notes page for the attorney's call",
-   "Added on its own when a card reaches Legal Consultation Scheduled, filled in with the client's answers (Dec 14, from your feedback)"
+   "Added on its own when a card reaches Orientation Scheduled, or Legal Consultation Scheduled if it isn't there yet, with the client's answers filled in (Dec 14, from your feedback; the earlier step added Dec 22)"
   ],
   [
    "A 14-day check on potential clients",
@@ -492,7 +496,7 @@
   {
    "n": "Legal consultation",
    "ic": "scale",
-   "d": "They complete the preliminary questions and book the paid legal consultation with Alice.",
+   "d": "Your team fills in the preliminary sheet, and they book the paid legal consultation with Alice.",
    "stages": [
     "Preliminary Factual Info Completed",
     "Legal Consultation Pending Booking",
@@ -588,7 +592,7 @@
   {
    "p": "b",
    "n": "Preliminary Factual Info Completed",
-   "how": "The person has filled in the preliminary questions.",
+   "how": "Your team has filled in the preliminary sheet, during or after the orientation.",
    "auto": [],
    "st": "",
    "note": ""
@@ -3268,7 +3272,9 @@
     {
      "n": "Orientation Scheduled",
      "how": "The person books on the Service Orientation Call calendar.",
-     "props": [],
+     "props": [
+      "The Preliminary Factual Information sheet is added to the client's Notes, with the answers they gave you filled in"
+     ],
      "note": null,
      "g": "Getting to know them"
     },
@@ -3283,7 +3289,7 @@
     },
     {
      "n": "Preliminary Factual Info Completed",
-     "how": "The person has filled in the preliminary questions.",
+     "how": "Your team has filled in the preliminary sheet, during or after the orientation.",
      "props": [],
      "note": null,
      "g": "Legal consultation"
@@ -3302,7 +3308,7 @@
      "how": "Booked on the Legal Consultation calendar.",
      "props": [
       "Alice is notified by email",
-      "A note with their Preliminary Factual Information answers and blank lines for the attorney is added to their record"
+      "If the preliminary sheet isn't in the client's Notes yet, it is added here"
      ],
      "note": null,
      "g": "Legal consultation"
@@ -3598,7 +3604,7 @@
     },
     {
      "q": "A reminder after filing never came.",
-     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a date changes while a reminder is already waiting, that one keeps its old day."
+     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a deadline is extended, change it on the card and the reminders follow the new date. If a date moves earlier, the reminder already waiting keeps its old day."
     }
    ]
   },
@@ -3837,7 +3843,7 @@
     },
     {
      "q": "A reminder after filing never came.",
-     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a date changes while a reminder is already waiting, that one keeps its old day."
+     "a": "Check that the date is saved on the card and that the card is in the right column. Most of these reminders count from a date on the card. If a deadline is extended, change it on the card and the reminders follow the new date. If a date moves earlier, the reminder already waiting keeps its old day."
     }
    ]
   },
