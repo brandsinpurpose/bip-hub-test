@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Tuesday, December 22, 2026",
+ "updated": "Wednesday, December 23, 2026",
  "status": "The automations for after filing are in your account, and the approvals now happen on the card.",
  "pulse": [
   {
@@ -791,7 +791,7 @@
    "id": "PC2",
    "f": "pc",
    "name": "PC2 No orientation booked in 48 hours → Alert paralegal",
-   "why": "If someone has not booked an orientation within two days, Camila gets an alert to reach out personally.",
+   "why": "If someone has not booked an orientation within two days, Camila gets an alert to reach out personally. It repeats every two days while the card stays there with nothing new.",
    "stages": [
     "Potential Client (PC)"
    ],
@@ -3739,7 +3739,7 @@
   {
    "ic": "form",
    "h": "How a worksheet finds its card",
-   "p": "When the client presses Submit, the system finds their card on the USPTO board and the PRTO board and moves each one to Worksheet Review. It goes by the client, not the trademark. If one client has two trademarks on the same board, check that the right card moved."
+   "p": "When the client presses Submit, the system finds their card on the USPTO board and the PRTO board and moves each one to Worksheet Review. It goes by the client, not the trademark. If one client has two trademarks on the same board, check that the right card moved. For a client with more than one trademark, we are building a separate worksheet for each one. It is not on yet."
   },
   {
    "ic": "list",
@@ -3754,7 +3754,7 @@
   {
    "ic": "form",
    "h": "Estimate, invoice, payment: what is automatic",
-   "p": "By hand: your team prepares the estimate and sends it. By the client: they open it and accept or decline. By itself: when they accept online, the platform says it makes the invoice and takes them straight to the page where they pay. We have not run a real estimate in your account yet, so we will prove that part with one test first. By hand: if they accept by phone or email, your team marks the estimate accepted and turns it into an invoice with a button. By itself: the payment is recorded, and unpaid invoices get reminders at 24 hours, 15 days and 30 days that check for payment first."
+   "p": "By hand: your team prepares the estimate and sends it. By the client: they open it and accept or decline. By itself: when they accept online, the platform says it makes the invoice and takes them straight to the page where they pay. A sample estimate with your logo is saved as a draft under Payments, so you can see how it looks. We have not sent a real one from your account yet, so we will prove that part with one test first. By hand: if they accept by phone or email, your team marks the estimate accepted and turns it into an invoice with a button. By itself: the payment is recorded, and unpaid invoices get reminders at 24 hours, 15 days and 30 days that check for payment first."
   },
   {
    "ic": "form",
@@ -3763,8 +3763,8 @@
   },
   {
    "ic": "list",
-   "h": "Colored notes inside every automation",
-   "p": "Open any automation and you'll see colored notes behind the steps. Each one says in plain words what that part does, who gets the email, and what your team does by hand. They don't change how anything works."
+   "h": "Colored notes inside the automations",
+   "p": "Open almost any automation and you'll see colored notes behind the steps. A few of the newest ones don't have them yet, and we are adding those. Each one says in plain words what that part does, who gets the email, and what your team does by hand. They don't change how anything works."
   },
   {
    "ic": "cal",
@@ -3899,12 +3899,12 @@
      "n": "Closed Won / Hired",
      "how": "Payment received.",
      "props": [],
-     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO New Trademark, and the card here moves to Hired on its own. On for both USPTO and Puerto Rico while your team tests.",
+     "note": "Paying for a registration package opens a card in USPTO New Trademark or PRTO New Trademark, and the card here moves to Closed Won / Hired on its own, from whatever column it is in. On for both USPTO and Puerto Rico while your team tests.",
      "g": "Outcome"
     },
     {
      "n": "Closed Lost / Not Hired",
-     "how": "Marked with the reason your team picks.",
+     "how": "Your team drags the card here, and a window asks for the reason.",
      "props": [
       "Reasons your team picks from: Rejected Client (DM), Hired Other Attorney, Cost Concerns, Conflict Issue, Other, Unresponsive"
      ],
@@ -3982,7 +3982,7 @@
      "note": null,
      "g": "Call and search report",
      "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
-     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes and moves the card back to Conflict Search Report Draft. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Conflict Search Report Approval by Client",
@@ -4009,7 +4009,7 @@
      "note": null,
      "g": "Application",
      "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
-     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes and moves the card back to Application Draft. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Application Draft Approval by Client",
@@ -4239,7 +4239,7 @@
      "note": null,
      "g": "Call and search report",
      "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
-     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes and moves the card back to Conflict Search Report Draft. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Conflict Search Report Approval by Client",
@@ -4266,7 +4266,7 @@
      "note": null,
      "g": "Application",
      "you": "Attorney Cabrera opens the PDF on the card and chooses APPROVED or NO.",
-     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes. Reminds the paralegal at 72 hours."
+     "sys": "Emails Attorney Cabrera a link to the card. APPROVED saves the date and moves the card to the client. NO emails the paralegal her notes and moves the card back to Application Draft. Reminds the paralegal at 72 hours."
     },
     {
      "n": "Application Draft Approval by Client",
