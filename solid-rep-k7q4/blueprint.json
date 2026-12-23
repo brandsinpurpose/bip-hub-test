@@ -1164,7 +1164,7 @@
      "m": {
       "to": "paralegal@solidreptm.com",
       "subj": "New USPTO trademark: {{contact.name}}",
-      "body": "A new USPTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in USPTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card."
+      "body": "A new USPTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in USPTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card.\n\nTrademark: {{opportunity.trademark_name}}\nBoard and stage: {{opportunity.pipeline_name}} / {{opportunity.stage_name}}\nOpen the card: link to the card"
      }
     },
     {
@@ -1212,7 +1212,7 @@
      "m": {
       "to": "paralegal@solidreptm.com",
       "subj": "New PRTO trademark: {{contact.name}}",
-      "body": "A new PRTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in PRTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card."
+      "body": "A new PRTO trademark service has been paid for by {{contact.name}} ({{contact.email}}). The card is in PRTO New Trademark. The client gets the Trademark Registration Worksheet by email about 30 minutes after payment. Please add the trademark name to the card.\n\nTrademark: {{opportunity.trademark_name}}\nBoard and stage: {{opportunity.pipeline_name}} / {{opportunity.stage_name}}\nOpen the card: link to the card"
      }
     }
    ],
@@ -1371,7 +1371,8 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@, copy to admin@"
+         "d": "Email to paralegal@, copy to admin@",
+         "c": "Shows the client, trademark, board and stage, and a link to the card."
         },
         {
          "k": "email",
@@ -1400,7 +1401,8 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Emails to paralegal@ and admin@"
+         "d": "Emails to paralegal@ and admin@",
+         "c": "Shows the client, trademark, board and stage, and a link to the card."
         },
         {
          "k": "email",
@@ -1419,7 +1421,8 @@
         {
          "k": "notify",
          "t": "Send internal notification",
-         "d": "Email to paralegal@, copy to admin@"
+         "d": "Email to paralegal@, copy to admin@",
+         "c": "Shows the client, trademark, board and stage, and a link to the card."
         }
        ]
       }
@@ -1455,7 +1458,7 @@
      "m": {
       "to": "paralegal@solidreptm.com",
       "subj": "Worksheet review waiting: {{contact.name}}",
-      "body": "The Trademark Registration Worksheet for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for review for 24 hours. When the review is done, please move the card to Attorney Assessment Call."
+      "body": "The Trademark Registration Worksheet for {{contact.name}}, trademark {{opportunity.trademark_name}}, has been waiting for review for 24 hours. When the review is done, please move the card to Attorney Assessment Call.\n\nBoard and stage: {{opportunity.pipeline_name}} / {{opportunity.stage_name}}\nOpen the card: link to the card"
      }
     },
     {
@@ -1470,7 +1473,7 @@
      "m": {
       "to": "paralegal@solidreptm.com and admin@solidreptm.com",
       "subj": "Still waiting, 72 hours: worksheet review for {{contact.name}}",
-      "body": "The worksheet review for {{contact.name}}, trademark {{opportunity.trademark_name}}, has now been waiting 72 hours. Please review it and move the card."
+      "body": "The worksheet review for {{contact.name}}, trademark {{opportunity.trademark_name}}, has now been waiting 72 hours. Please review it and move the card.\n\nBoard and stage: {{opportunity.pipeline_name}} / {{opportunity.stage_name}}\nOpen the card: link to the card"
      }
     }
    ],
@@ -3253,7 +3256,7 @@
    "intro": "Everyone who reaches out, from first contact until they hire you or decide not to. The stages and their automations are built in your account and on for your team to test. Your team moves most cards by hand.",
    "stages": [
     {
-     "n": "Potential Client (PC)",
+     "n": "Potential Client (PC)/ Opportunities",
      "how": "Someone fills in the contact form, or your team adds them by hand after a call. They get an email with the orientation booking link, and for the contact form, admin and paralegal get an alert.",
      "props": [
       "Alert to the paralegal if no orientation is booked within 48 hours of the invitation, to reach out the way the person prefers",
