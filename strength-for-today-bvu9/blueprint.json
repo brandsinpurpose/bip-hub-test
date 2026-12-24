@@ -113,9 +113,17 @@
  },
  "waitingOnYou": {
   "label": "Waiting on you",
-  "title": "One thing is waiting on you",
+  "title": "Three things are waiting on you",
   "empty": "Nothing is waiting on you right now.",
   "items": [
+   {
+    "ask": "Read your Psalm 119 book. Then tell Trey which cover you like, and if the four changes in his email are okay with you.",
+    "where": "Reply to Trey's December 23 email."
+   },
+   {
+    "ask": "Tell Trey if the church address can go at the bottom of the emails to your list. Those emails need a mailing address.",
+    "where": "Reply to the same email."
+   },
    {
     "ask": "Send your sermon notes each week, once your lean-in statement is done. Trey sends back a few angles before your Live.",
     "where": "Email them to Trey."
@@ -151,9 +159,14 @@
     "note": "Linked at the bottom of your website and by your study guide and prayer request forms. Give it a read, and tell Trey if you'd change anything."
    },
    {
+    "name": "Your giving page",
+    "st": "live",
+    "note": "Give Online on your website opens your own giving page now."
+   },
+   {
     "name": "Psalm 119 ebook",
     "st": "ask",
-    "note": "It's in your email to read. Free, as a gift for people who sign up."
+    "note": "It's in your email to read. Free, as a gift for people who sign up. The sign-up page and the email that delivers it are built and turned off until you answer."
    }
   ],
   "line": "Your Psalm 119 book is ready for you to read, and your first Chosen video is next."
@@ -1131,7 +1144,7 @@
     },
     {
      "t": "Psalm 119 ebook",
-     "st": "notbuilt"
+     "st": "ask"
     }
    ]
   },
@@ -1160,7 +1173,7 @@
     },
     {
      "t": "Psalm 119 ebook",
-     "st": "notbuilt"
+     "st": "ask"
     }
    ]
   },
