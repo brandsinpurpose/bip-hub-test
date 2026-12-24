@@ -4,13 +4,13 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-22",
- "status": "Prayerly is the focus, aiming to be ready for January 1. Checkout is live at $297 a month, callers see the notice on the form and on the call screen, and the Training page has a Resources tab. Next: a test call, and the crisis transfer during a call.",
+ "updated": "2026-12-23",
+ "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: a test with a brand-new volunteer, including the crisis transfer during a call.",
  "pulse": {
   "lastMeeting": {
-   "date": "2026-12-17",
-   "title": "Team meeting at Trey's house",
-   "line": "Pricing and terms set for the first 10 churches, Crisis Handoff replaces Plan a visit as an outcome, and you walked through lessons 1-7"
+   "date": "2026-12-23",
+   "title": "Live test call on Zoom",
+   "line": "Calls rang the volunteer's phone app and connected, volunteer settings locked down, and the next test is a brand-new volunteer"
   }
  },
  "now": [
@@ -28,6 +28,11 @@
   }
  ],
  "waitingOnYou": [
+  {
+   "title": "Pick a time for the new-volunteer test",
+   "why": "A family member signs up through the app as a new volunteer, does the training, and takes test calls, so we can try the crisis transfer during a call and Crisis Handoff. She needs her phone free for a few hours.",
+   "where": "Reply to Trey"
+  },
   {
    "title": "Record the training lessons",
    "why": "Four lessons are in. About 12 in all, and 7 scripts are ready. You're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
@@ -61,8 +66,20 @@
  ],
  "waitingOnMe": [
   {
+   "title": "Send you the volunteer settings",
+   "why": "The phone app permissions we set on the December 23 call, in writing, like you asked."
+  },
+  {
+   "title": "Smooth out the caller and volunteer texts",
+   "why": "Softer wording when nobody is free, no 'something else' in the volunteer's heads-up text, and a little more time between that text and the ring."
+  },
+  {
+   "title": "Add a Log in link to prayerly.ai",
+   "why": "So churches and volunteers can find their sign-in from the public page."
+  },
+  {
    "title": "Test Crisis Handoff on a real call",
-   "why": "It's on now: the caller gets a text with the crisis number. Wants to plan a visit comes out once the test call passes."
+   "why": "It's on now: the caller gets a text with the crisis number. We test it on the new-volunteer test call."
   },
   {
    "title": "Set up the crisis transfer during a call",
@@ -81,8 +98,8 @@
    "why": "Sign-ups show on the church's Dashboard now. Once they reach the church's contacts too, the follow-ups can start from them."
   },
   {
-   "title": "Turn on the follow-ups for Received Christ and Plan a visit",
-   "why": "They're built and switched off. They go on once each church's pastor video links are in."
+   "title": "Turn on the follow-ups for Received Christ and Plan a Visit sign-ups",
+   "why": "They're built and switched off. They go on once each church's pastor video links are in. Plan a Visit follow-ups now start from the visit form, since it's no longer a call outcome."
   },
   {
    "title": "Add the training emails",
@@ -149,8 +166,8 @@
      "t": "lines: women, men, either"
     },
     {
-     "n": 5,
-     "t": "call outcomes, going to four"
+     "n": 4,
+     "t": "call outcomes"
     },
     {
      "n": 1,
@@ -275,7 +292,7 @@
      },
      "who": "Volunteer",
      "title": "Taps how it went: {outcome}",
-     "body": "One tap after hanging up. Crisis Handoff is the newest choice. Wants to plan a visit comes out once a test call passes.",
+     "body": "One tap after hanging up. There are four choices. Wants to plan a visit came out on December 23.",
      "where": [
       "Prayerly",
       "Calls",
@@ -308,8 +325,7 @@
      "when": {
       "caller": "prayer",
       "outcome": [
-       "completed",
-       "visit"
+       "completed"
       ]
      },
      "who": "Prayerly",
@@ -369,7 +385,7 @@
      },
      "who": "Prayerly",
      "title": "A video from the pastor",
-     "body": "Someone who received Christ gets one text with a short video from the pastor. First-time callers also get a one-time welcome video. Both are built and waiting on the real videos.",
+     "body": "Someone who received Christ gets one text with a short video from the pastor. First-time callers also get a one-time welcome video. Both texts are on. The welcome text has a first version of its film, and the Received Christ video still has to be made.",
      "where": [
       "Prayerly",
       "Automation",
@@ -377,7 +393,7 @@
       "Prayerly - Received Christ pastor video"
      ],
      "status": "wait",
-     "statusText": "Built, waiting on the videos",
+     "statusText": "On, waiting on the Received Christ video",
      "decided": "Two pastor videos: a one-time welcome, and one for people who received Christ (Nov 12)"
     },
     {
@@ -436,10 +452,6 @@
      [
       "incomplete",
       "Prayer incomplete"
-     ],
-     [
-      "visit",
-      "Wants to plan a visit"
      ]
     ]
    },
@@ -747,6 +759,33 @@
  ],
  "sessions": [
   {
+   "date": "2026-12-23",
+   "title": "Live test call on Zoom",
+   "tag": "First live test call",
+   "headline": "Prayer calls now ring the volunteer's phone app and connect",
+   "covered": [
+    "A live test of the prayer line",
+    "What a volunteer can see in the phone app",
+    "The call outcomes",
+    "The new Training page",
+    "prayerly.com as a public site (an idea for later)"
+   ],
+   "decided": [
+    "Volunteers use the phone app only to take calls and pick the outcome",
+    "Volunteers see only the people assigned to them, and no messages",
+    "Four call outcomes: Received Christ, Crisis Handoff, Prayer Completed, Prayer Incomplete",
+    "Next test: a brand-new volunteer signed up through the app",
+    "Resources stay inside Training, no separate menu tab"
+   ],
+   "built": [
+    "Training page with drag-and-drop lessons, key points and per-lesson resources"
+   ],
+   "products": [
+    "prayerly",
+    "volunteer"
+   ]
+  },
+  {
    "date": "2026-12-17",
    "title": "Team meeting at Trey's house",
    "tag": "Pricing and terms set",
@@ -1041,13 +1080,13 @@
   "The Workbook is $47, sold to our list with no ads, and it's the main button on ChurchReady.org.",
   "Growth to Generosity is shelved. Later it's offered only to Prayerly churches that qualify.",
   "ChurchReady is a software company for churches. The public term is Ministry First Church Growth.",
-  "Call outcomes, in this order: Prayer completed, Received Christ, Wants to plan a visit, Prayer incomplete. A dropped call is a reason under Prayer incomplete.",
+  "Four call outcomes: Received Christ, Crisis Handoff, Prayer Completed, Prayer Incomplete. A dropped call is a reason under Prayer Incomplete.",
   "Church leaders see Dashboard, Prayer Volunteers, Training and Settings. Volunteers see their own Dashboard, Training and Settings.",
   "Volunteer training lives inside the Prayerly app. It's Prayerly's training, the same for every church, with a real voice over slides. Finishing it turns the volunteer on automatically, and the volunteer and the church's leaders both get an email.",
   "The app picks the next volunteer, with today's rotation as the safety net.",
   "Volunteers get a Prayerly welcome email, because the account's own invite email carries ChurchReady branding.",
-  "Founder's price: $497 a month, paid into ChurchReady's payment account.",
-  "Every church spends at least $500 a month on ads, paid on its own ad account.",
+  "Church payments go into ChurchReady's payment account.",
+  "Each church pays for its ads on its own ad account.",
   "The Dashboard opens with one sentence that sums up the period, then sections you can open; lists show first name and last initial.",
   "The church app lives at app.prayerly.ai.",
   "Sign-up runs through HighLevel's SaaS Mode in the ChurchReady account; paying sets up the church's own account from the Prayerly template.",
@@ -1064,7 +1103,8 @@
   "Spanish goes in at launch if it's easy, otherwise the next version.",
   "The live prayerly.ai wording and the five dashboard cards stay as they are.",
   "No promise on callback speed. Ads run when each church's prayer volunteers are available.",
-  "One Prayerly app with three logins: Trey, church leaders and prayer volunteers. Each opens on its own page."
+  "One Prayerly app with three logins: Trey, church leaders and prayer volunteers. Each opens on its own page.",
+  "Volunteers use the phone app only to take calls and pick the outcome. They see only the people assigned to them, and no messages. Their stats and training are in the Prayerly app."
  ],
  "brandBooks": [
   {
