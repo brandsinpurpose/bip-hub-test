@@ -721,7 +721,7 @@
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on, except the receipt a client gets after approving, which waits for your yes on the wording. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on, except the receipt a client gets after approving. Your wording for it came in on December 23, and it stays off until that wording is in. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "f4",
@@ -733,7 +733,7 @@
    "id": "f5",
    "code": "S5",
    "name": "USPTO and PRTO · After filing, by date",
-   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date. The team reminders are on. The emails to the client are built and off until you approve the wording."
+   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date. The team reminders are on. The emails to the client are built and switched off."
   },
   {
    "id": "zz",
@@ -2213,7 +2213,7 @@
    "id": "S3.13",
    "f": "f3",
    "name": "S3.13 Client approval recorded → Send the client a receipt",
-   "why": "When your team marks APPROVED for the client, the client gets a short email that says what they approved and what comes next. It is switched off until you approve the wording.",
+   "why": "When your team marks APPROVED for the client, the client gets a short email that says what they approved and what comes next. Your own wording came in on December 23 and replaces the text shown here. It is switched off until then.",
    "stages": [
     "Conflict Search Report Approval by Client",
     "Application Draft Approval by Client"
@@ -3343,7 +3343,7 @@
    "id": "S5.17",
    "f": "f5",
    "name": "S5.17 Extension filed → Email the client at 30, 60 and 90 days",
-   "why": "Asks the client for proof of use while it has not arrived. It stops when your team marks the specimen as received or the card moves on. It is switched off until you approve the wording.",
+   "why": "Asks the client for proof of use while it has not arrived. It stops when your team marks the specimen as received or the card moves on. Your own wording came in on December 23 and replaces the text shown here. It is switched off until then.",
    "stages": [
     "Extension of Time Filed"
    ],
@@ -3386,7 +3386,7 @@
    "id": "S5.18",
    "f": "f5",
    "name": "S5.18 30 days after publication → Email the client (USPTO + PRTO)",
-   "why": "Goes out 30 days after the publication date, and only after your team marks on the card that no opposition or extension was found. For USPTO it goes to Intent to Use trademarks only and explains proof of use. It is switched off until you approve the wording.",
+   "why": "Goes out 30 days after the publication date, and only after your team marks on the card that no opposition or extension was found. For USPTO it goes to Intent to Use trademarks only and explains proof of use. It is switched off. For now your team sends the publication email by hand.",
    "stages": [
     "Published for Opposition Notice",
     "PRTO Published for Opposition"
@@ -3485,7 +3485,7 @@
    "id": "S5.21",
    "f": "f5",
    "name": "S5.21 Trademark published → Tell the client (USPTO)",
-   "why": "When your team saves the publication date, the client is told their trademark was published. It goes on after your Clio cases are in, so older publication dates do not send it. It is switched off until you approve the wording.",
+   "why": "When your team saves the publication date, the client is told their trademark was published. If you want it on later, it goes on after your Clio cases are in, so older publication dates do not send it. It is switched off. For now your team sends the publication email by hand.",
    "stages": [
     "Published for Opposition Notice"
    ],
@@ -3855,7 +3855,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "Next is a full run of both boards on short times, so Attorney Cabrera can see everything. Then your active Clio matters come over."
+  "line": "On December 23, test copies of the reminders that run after filing reached your admin inbox. Next is a full run of both boards, start to finish, so Attorney Cabrera can see everything. Then your active Clio matters come over."
  },
  "meetingLinks": [
   {
