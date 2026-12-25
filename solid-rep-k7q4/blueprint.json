@@ -7,8 +7,8 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Wednesday, December 23, 2026",
- "status": "You've walked both boards. Next you see everything run from start to finish.",
+ "updated": "Thursday, December 24, 2026",
+ "status": "Your boards are ready to test. Tell Trey when your team is done.",
  "pulse": [
   {
    "k": "last",
@@ -19,8 +19,9 @@
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "5 things",
+   "b": "6 things",
    "list": [
+    "Your test of the boards, using the TEST cards. The steps are in Trey's December 24 email. Reply \"We're done\" when you finish",
     "Your Clio sheet, cleaned up and shared with Trey: the description split into fields, class numbers, and filing dates and deadlines",
     "Your yes on the packages for START NOW. We picked the seven registration packages, and you can change them",
     "Your street address in Settings, Business Profile, so invoices show it",
@@ -29,6 +30,7 @@
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
+    "Test the boards",
     "Clio sheet",
     "START NOW packages",
     "Street address",
@@ -36,6 +38,7 @@
     "Yes on two client emails"
    ],
    "act": [
+    null,
     null,
     null,
     null,
@@ -709,7 +712,7 @@
    "id": "pc",
    "code": "PC",
    "name": "Potential Client · 1 Team alerts",
-   "sub": "The Potential Client automations live here. The team alerts are on, and each one also shows up inside SmartFunnels Pro. Switched off for now: the orientation email with Spanish, until you approve the wording, and the four that show the estimate and payment status on the card, until one test estimate is run."
+   "sub": "The Potential Client automations live here. The team alerts are on, and each one also shows up inside SmartFunnels Pro. PC2, PC4, PC5, PC7 and PC9 are paused while your team tests. Switched off for now: the orientation email with Spanish, until you approve the wording, and the four that show the estimate and payment status on the card, until one test estimate is run."
   },
   {
    "id": "f1",
@@ -721,19 +724,19 @@
    "id": "f3",
    "code": "S3",
    "name": "USPTO and PRTO · Stages 3 to 11",
-   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. All are on, except the receipt a client gets after approving. Your wording for it came in on December 23, and it stays off until that wording is in. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
+   "sub": "Team reminders and the approvals for both pipelines, from the attorney call to the application. While your team tests, all of them except S3.3 are paused, and they go back on after. The receipt a client gets after approving is switched off. Your wording for the receipt came in on December 23, and it stays off until that wording is in. In your account they sit in the Services · 3 Team Work (USPTO + PRTO) folder."
   },
   {
    "id": "f4",
    "code": "S4",
    "name": "USPTO and PRTO · After filing, by stage",
-   "sub": "Reminders that start when a card enters a stage after filing."
+   "sub": "Reminders that start when a card enters a stage after filing. They are paused while your team tests, and go back on after."
   },
   {
    "id": "f5",
    "code": "S5",
    "name": "USPTO and PRTO · After filing, by date",
-   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date. The team reminders are on. The emails to the client are built and switched off."
+   "sub": "Reminders that count from a date your team saves on the card. If a deadline is extended, change it on the card and the reminders follow the new date. The team reminders are paused while your team tests, and go back on after. The emails to the client are built and switched off."
   },
   {
    "id": "zz",
@@ -3855,7 +3858,7 @@
    "Website"
   ],
   "current": 0,
-  "line": "On December 23, test copies of the reminders that run after filing reached your admin inbox. Next is a full run of both boards, start to finish, so Attorney Cabrera can see everything. Then your active Clio matters come over."
+  "line": "On December 23, test copies of the reminders that run after filing reached your admin inbox. On December 24, the boards were set up so your team can move the TEST cards and see each reminder reach your admin inbox in a minute or two. The regular stage and date reminders are paused during the test, and Trey turns them back on when you say you're done. Your active Clio matters come over after that."
  },
  "meetingLinks": [
   {
