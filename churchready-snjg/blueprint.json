@@ -4,7 +4,7 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: a test with a brand-new volunteer, including the crisis transfer during a call.",
  "pulse": {
   "lastMeeting": {
@@ -30,12 +30,12 @@
  "waitingOnYou": [
   {
    "title": "Pick a time for the new-volunteer test",
-   "why": "A family member signs up through the app as a new volunteer, does the training, and takes test calls, so we can try the crisis transfer during a call and Crisis Handoff. She needs her phone free for a few hours.",
+   "why": "A family member signs up through the app as a new volunteer, does the training, and takes test calls, so we can try the crisis transfer during a call and Crisis Handoff. She needs her phone free for a few hours. You're checking when she can.",
    "where": "Reply to Trey"
   },
   {
-   "title": "Record the training lessons",
-   "why": "Four lessons are in. About 12 in all, and 7 scripts are ready. You're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
+   "title": "Finish the training lessons with Trey",
+   "why": "Four lessons are in. About 12 in all, and 7 scripts are ready. You and Trey are making the videos together, and you're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
    "where": "In the app's Training page"
   },
   {
@@ -66,16 +66,8 @@
  ],
  "waitingOnMe": [
   {
-   "title": "Send you the volunteer settings",
-   "why": "The phone app permissions we set on the December 23 call, in writing, like you asked."
-  },
-  {
    "title": "Smooth out the caller and volunteer texts",
    "why": "Softer wording when nobody is free, no 'something else' in the volunteer's heads-up text, and a little more time between that text and the ring."
-  },
-  {
-   "title": "Add a Log in link to prayerly.ai",
-   "why": "So churches and volunteers can find their sign-in from the public page."
   },
   {
    "title": "Test Crisis Handoff on a real call",
@@ -706,7 +698,8 @@
     "Training: your lessons in order, each with a video, a picture and key points. Volunteers mark lessons complete, and finishing turns them on. A Resources tab holds videos, audio, files and links, and each one can also sit under a lesson",
     "Volunteers sign in to their own Dashboard, Training and Settings, and see their own calls",
     "Settings: the statement of faith editor, and the address with Google Maps on Plan a Visit",
-    "Each login opens on its own page, and signing in no longer sticks on the loading screen"
+    "Each login opens on its own page, and signing in no longer sticks on the loading screen",
+    "A Log in link at the top of prayerly.ai opens the church app (Dec 24)"
    ]
   },
   {
