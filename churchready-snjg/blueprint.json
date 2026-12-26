@@ -4,8 +4,8 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-24",
- "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: a test with a brand-new volunteer, including the crisis transfer during a call.",
+ "updated": "2026-12-25",
+ "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: settling how volunteers handle a crisis during a call, then a test with a brand-new volunteer.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-23",
@@ -34,8 +34,8 @@
    "where": "Reply to Trey"
   },
   {
-   "title": "Finish the training lessons with Trey",
-   "why": "Four lessons are in. About 12 in all, and 7 scripts are ready. You and Trey are making the videos together, and you're making the slides and the example calls. Two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
+   "title": "Check two small adds in your training lessons",
+   "why": "Your lessons are in the app except the crisis one, which is waiting on Trey. If they aren't in yet, two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
    "where": "In the app's Training page"
   },
   {
@@ -54,9 +54,9 @@
    "where": "On our next call"
   },
   {
-   "title": "Settle the multi-campus discount and the gender fallback",
-   "why": "Each campus is billed separately. And when no volunteer of the caller's gender is free, Trey suggests ringing the other line so no caller goes unanswered.",
-   "where": "Reply to Trey"
+   "title": "Settle the multi-campus discount",
+   "why": "Each campus gets its own setup and is billed separately. The discount is still open.",
+   "where": "On our next call"
   },
   {
    "title": "Pick the old LinkedIn and YouTube items to clean up",
@@ -66,16 +66,20 @@
  ],
  "waitingOnMe": [
   {
+   "title": "Settle how volunteers handle a crisis during a call",
+   "why": "Your crisis lesson waits on this, so it comes first. Volunteers taking calls in the LeadConnector app can warm-transfer to 988 and stay on until a counselor picks up. We test it before anyone relies on it. If it can't work, the volunteer ends the call and the caller gets a text with the crisis number."
+  },
+  {
+   "title": "Test the call-back fixes",
+   "why": "On December 25 we fixed two things. When nobody is free, the text to call back goes to the volunteer who was rung first. And once a caller gets through, the older search for a volunteer stops. Both need a test call. Still to come in the app: it never offers a volunteer of the other gender, even when nobody else is free."
+  },
+  {
    "title": "Smooth out the caller and volunteer texts",
    "why": "Softer wording when nobody is free, no 'something else' in the volunteer's heads-up text, and a little more time between that text and the ring."
   },
   {
    "title": "Test Crisis Handoff on a real call",
    "why": "It's on now: the caller gets a text with the crisis number. We test it on the new-volunteer test call."
-  },
-  {
-   "title": "Set up the crisis transfer during a call",
-   "why": "Volunteers taking calls in the LeadConnector app can warm-transfer to 988 and stay on until a counselor picks up. We test it before anyone relies on it. If it can't work, the volunteer ends the call and the caller gets a text with the crisis number."
   },
   {
    "title": "Finish the Training page",
@@ -197,17 +201,18 @@
       "caller": "crisis"
      },
      "who": "AI + pastor",
-     "title": "Connects them to the crisis line",
-     "body": "A crisis caller never reaches a volunteer. The AI connects them to the crisis line. The pastor's text alert is off, since the crisis line already has them.",
+     "title": "Connects them to the 988 Lifeline",
+     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If it can't connect them, it tells them to call or text 988 right away, or call 911 if they're in danger. The pastor's text alert is off, since the crisis line already has them.",
      "where": [
       "Prayerly",
       "Automation",
       "Workflows",
       "Prayerly - Crisis alert to the pastor"
      ],
-     "status": "live",
+     "status": "wait",
      "end": true,
-     "decided": "Pause the pastor's crisis alert and keep crisis calls with the crisis line (Nov 12)"
+     "decided": "The AI's crisis transfer goes to the 988 Lifeline (Dec 25)",
+     "statusText": "On, waiting on a test call"
     },
     {
      "when": {
@@ -1097,7 +1102,10 @@
   "The live prayerly.ai wording and the five dashboard cards stay as they are.",
   "No promise on callback speed. Ads run when each church's prayer volunteers are available.",
   "One Prayerly app with three logins: Trey, church leaders and prayer volunteers. Each opens on its own page.",
-  "Volunteers use the phone app only to take calls and pick the outcome. They see only the people assigned to them, and no messages. Their stats and training are in the Prayerly app."
+  "Volunteers use the phone app only to take calls and pick the outcome. They see only the people assigned to them, and no messages. Their stats and training are in the Prayerly app.",
+  "Callers are matched with a volunteer of the same gender every time, call-backs included.",
+  "Trey and Erin are on the prayer line only for testing. Once Prayerly is live, it never calls either of them.",
+  "Until a church's account can set itself up, we set up each paying church by hand."
  ],
  "brandBooks": [
   {
