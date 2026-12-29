@@ -4,8 +4,8 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-27",
- "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: settling how volunteers handle a crisis during a call, then a test with a brand-new volunteer.",
+ "updated": "2026-12-28",
+ "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: your approval of the crisis plan, then the crisis transfer test and a brand-new volunteer.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-23",
@@ -29,13 +29,23 @@
  ],
  "waitingOnYou": [
   {
+   "title": "Read and approve the crisis plan",
+   "why": "It's your plan from December 26 with the exact words for each call. What Trey added is marked, and the two lines he reworded on the Before We Pray screen are next to yours. The screen goes live after you approve it.",
+   "where": "Reply to Trey's December 28 email"
+  },
+  {
+   "title": "Say who gets the crisis alert at each church",
+   "why": "When a volunteer taps Crisis Handoff, one person gets a text to follow up with the caller. We also need to know what to do if a church doesn't have anyone for that.",
+   "where": "Reply to the same email"
+  },
+  {
    "title": "Pick a time for the new-volunteer test",
    "why": "A family member signs up through the app as a new volunteer, does the training, and takes test calls, so we can try the crisis transfer during a call and Crisis Handoff. She needs her phone free for a few hours. You're checking when she can.",
    "where": "Reply to Trey"
   },
   {
    "title": "Check two small adds in your training lessons",
-   "why": "Your lessons are in the app except the crisis one, which is waiting on Trey. If they aren't in yet, two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
+   "why": "Your lessons are in the app except the crisis one. You record that after you approve the crisis plan and the transfer test passes. If they aren't in yet, two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
    "where": "In the app's Training page"
   },
   {
@@ -66,8 +76,8 @@
  ],
  "waitingOnMe": [
   {
-   "title": "Settle how volunteers handle a crisis during a call",
-   "why": "Your crisis lesson waits on this, so it comes first. Volunteers taking calls in the LeadConnector app can warm-transfer to 988 and stay on until a counselor picks up. We test it before anyone relies on it. If it can't work, the volunteer ends the call and the caller gets a text with the crisis number."
+   "title": "Test the crisis transfer on real phones",
+   "why": "Your crisis lesson waits on this, so it comes first. The volunteer stays on the line and transfers the caller to 988. We test it before anyone relies on it. If it doesn't connect, the volunteer asks the caller to hang up and dial 988, and to say back what they're going to do."
   },
   {
    "title": "Test the call-back fixes",
@@ -186,23 +196,24 @@
     {
      "who": "AI",
      "title": "Asks the safety question first",
-     "say": "I'm here with you. Before we talk, are you in danger right now, or worried you might hurt yourself or someone else?",
-     "body": "Every call starts here. The AI never decides on its own whether a call is a crisis. The caller's answer decides.",
+     "say": "Hi [first name], thanks for calling Prayerly. I'm glad you called. Before we talk, are you having any thoughts of harming yourself or someone else?",
+     "body": "Every call starts here, with the question from your December 26 plan. A yes, an answer that stays unclear, or a hint later in the call counts as a crisis. Crying, grief and stress stay in the normal prayer call.",
      "where": [
       "Prayerly",
       "AI Agents",
       "Voice AI",
       "Intercessor Engine"
      ],
-     "status": "live"
+     "status": "wait",
+     "statusText": "On, waiting on a test call"
     },
     {
      "when": {
       "caller": "crisis"
      },
      "who": "AI + pastor",
-     "title": "Connects them to the 988 Lifeline",
-     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If it can't connect them, it tells them to call or text 988 right away, or call 911 if they're in danger. The pastor's text alert is off, since the crisis line already has them.",
+     "title": "Connects them to 988, or sends them to 911",
+     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If that doesn't connect, it asks them to hang up and call or text 988, and to say back what they're going to do. For a medical or physical emergency, it tells them to hang up and call 911, and asks them to say that back too. The pastor's text alert is off, since the crisis line already has them.",
      "where": [
       "Prayerly",
       "Automation",
@@ -700,12 +711,12 @@
     "Prayer Volunteers: men's and women's counts, a week view of open time slots, Active, Pending and Inactive filters, a details panel for each volunteer, and Copy sign-up link with Add Volunteer",
     "Deactivate takes a volunteer off the phones: every call asks the app who's next",
     "Settings: the church's logo and color restyle the whole app and its Plan a Visit page, and button text picks white or dark by itself",
-    "Training: your lessons in order, each with a video, a picture and key points. Volunteers mark lessons complete, and finishing turns them on. A Resources tab holds videos, audio, files and links, and each one can also sit under a lesson",
+    "Training: your lessons in order, each with a video, a picture and key points. Volunteers mark lessons complete, and finishing turns them on. A Resources tab holds videos, audio, files and links, and each one can also sit under a lesson. Lesson 3's key points now have the safety question and the four call outcomes (Dec 28)",
     "Volunteers sign in to their own Dashboard, Training and Settings, and see their own calls",
     "Settings: the statement of faith editor, and the address with Google Maps on Plan a Visit",
     "Each login opens on its own page, and signing in no longer sticks on the loading screen",
     "A Log in link at the top of prayerly.ai opens the church app (Dec 24)",
-    "Prayerly has its own sending domain for email, mail.prayerly.ai. It's set up and verified, and no emails go out from it yet (Dec 27)"
+    "Prayerly has its own sending domain for email, mail.prayerly.ai. It's set up and verified, and a test email from it landed in the inbox (Dec 28). The app's own emails don't use it yet"
    ]
   },
   {
