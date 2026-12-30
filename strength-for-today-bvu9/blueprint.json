@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 23",
-  "iso": "2026-12-23"
+  "date": "Dec 29",
+  "iso": "2026-12-29"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -68,7 +68,7 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your Psalm 119 book is ready for you to read, and your first Chosen video is next.",
+ "status": "Your Psalm 119 book is ready for you to read, and your first Chosen video is up.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-21",
@@ -141,7 +141,7 @@
    {
     "name": "Weekly study guide",
     "st": "live",
-    "note": "The new one is up, from your Dec 20 Live. The weekly email to your readers is set up too."
+    "note": "The new one is up, from your Dec 27 Live. The weekly email to your readers is set up too."
    },
    {
     "name": "Your pages in Google",
@@ -169,7 +169,7 @@
     "note": "It's in your email to read. Free, as a gift for people who sign up. The sign-up page and the email that delivers it are built and turned off until you answer."
    }
   ],
-  "line": "Your Psalm 119 book is ready for you to read, and your first Chosen video is next."
+  "line": "Your Psalm 119 book is ready for you to read, and your first Chosen video is up."
  },
  "system": {
   "kick": "Your system",
@@ -181,39 +181,39 @@
    "From your Lives"
   ],
   "week": {
-   "intro": "This is the week of Dec 20. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
+   "intro": "This is the week of Dec 27. Every week works the same way: you preach and go Live, and the rest is made from that. Tap a step to see who does it and the real page.",
    "steps": [
     {
      "n": 1,
      "name": "Your Sunday Live",
-     "title": "Feeling Lost? This Is Why Your Hardest Season Isn't the End!",
+     "title": "Why Did God Have to Become a Man? Here's What Scripture Says!",
      "who": "You",
      "st": "live",
      "detail": "You preach Sunday morning, then teach the same message Live on YouTube from home that afternoon.",
      "button": "Open your Lives",
      "href": "https://www.youtube.com/@StrengthForTodayWithDr.J/streams",
-     "img": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
+     "img": "https://i.ytimg.com/vi/SHsJdmNykTk/hq720.jpg",
      "ic": "video",
      "address": "youtube.com/@StrengthForTodayWithDr.J",
-     "date": "Dec 20"
+     "date": "Dec 27"
     },
     {
      "n": 2,
      "name": "Blog post",
-     "title": "Why Did God Become Man? 5 Reasons Jesus Showed Up for You",
+     "title": "Born to Set You Free: How Jesus Breaks the Fear of Death (Hebrews 2)",
      "who": "Trey",
      "st": "live",
      "detail": "Each Live becomes a full post on your website with the video in it, written so people can find it on Google.",
      "button": "Open the newest post",
-     "href": "https://strengthfortodaywithdrj.com/why-did-god-become-man/",
-     "img": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
+     "href": "https://strengthfortodaywithdrj.com/freedom-from-fear-of-death/",
+     "img": "https://i.ytimg.com/vi/SHsJdmNykTk/hq720.jpg",
      "ic": "doc",
      "address": "strengthfortodaywithdrj.com"
     },
     {
      "n": 3,
      "name": "Weekly study guide",
-     "title": "Week of Dec 20",
+     "title": "Week of Dec 27",
      "who": "Trey",
      "st": "live",
      "detail": "The same message becomes this week's study guide: Watch, Read, Think, Talk, Pray. People can print it and forward it to a friend. Trey swaps in the new one each week.",
@@ -264,7 +264,7 @@
    ],
    "line": "Your Roadmap preview is ready too: Milestone 1 of The Warrior's Roadmap, free.",
    "lineLink": "See the Roadmap preview",
-   "stepLabel": "From your Dec 20 Live"
+   "stepLabel": "From your Dec 27 Live"
   },
   "ways": {
    "intro": "Every way someone joins your list, and the emails each one starts.",
@@ -360,9 +360,18 @@
    "intro": "Each Live and the post it became, newest first.",
    "rows": [
     {
+     "date": "Live · Dec 27",
+     "title": "Why Did God Have to Become a Man? Here's What Scripture Says!",
+     "became": "Became the post and this week's study guide",
+     "post": "Born to Set You Free: How Jesus Breaks the Fear of Death (Hebrews 2)",
+     "thumb": "https://i.ytimg.com/vi/SHsJdmNykTk/hq720.jpg",
+     "watch": "https://www.youtube.com/watch?v=SHsJdmNykTk",
+     "postHref": "https://strengthfortodaywithdrj.com/freedom-from-fear-of-death/"
+    },
+    {
      "date": "Live · Dec 20",
      "title": "Feeling Lost? This Is Why Your Hardest Season Isn't the End!",
-     "became": "Became the post and this week's study guide",
+     "became": "Became the post and a study guide",
      "post": "Why Did God Become Man? 5 Reasons Jesus Showed Up for You",
      "thumb": "https://i.ytimg.com/vi/9QAuJjDQDcI/hq720.jpg",
      "watch": "https://www.youtube.com/watch?v=9QAuJjDQDcI",
