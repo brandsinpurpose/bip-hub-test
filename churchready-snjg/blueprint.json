@@ -4,7 +4,7 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: your approval of the crisis plan, then the crisis transfer test and a brand-new volunteer.",
  "pulse": {
   "lastMeeting": {
@@ -85,7 +85,7 @@
   },
   {
    "title": "Smooth out the caller and volunteer texts",
-   "why": "The text callers get when nobody is free reads softer now, and a caller can reply no to stop the search (Dec 26). It still needs a test call. Still to come: no 'something else' in the volunteer's heads-up text, and a little more time between that text and the ring."
+   "why": "On a December 29 test call, the softer text callers get when nobody is free went out, and cancelling the search worked. 'Something else' is out of two of the volunteer texts now, and that still needs a test call. Still to come: a little more time between the heads-up text and the ring."
   },
   {
    "title": "Test Crisis Handoff on a real call",
@@ -197,15 +197,15 @@
      "who": "AI",
      "title": "Asks the safety question first",
      "say": "Hi [first name], thanks for calling Prayerly. I'm glad you called. Before we talk, are you having any thoughts of harming yourself or someone else?",
-     "body": "Every call starts here, with the question from your December 26 plan. A yes, an answer that stays unclear, or a hint later in the call counts as a crisis. Crying, grief and stress stay in the normal prayer call.",
+     "body": "Every call starts here, with the question from your December 26 plan. A yes, an answer that stays unclear, or a hint later in the call counts as a crisis. Crying, grief and stress stay in the normal prayer call. On the December 29 test calls, a yes and a hint were both treated as a crisis, and a caller who was grieving stayed in the normal prayer call.",
      "where": [
       "Prayerly",
       "AI Agents",
       "Voice AI",
       "Intercessor Engine"
      ],
-     "status": "wait",
-     "statusText": "On, waiting on a test call"
+     "status": "live",
+     "statusText": "Live, tested Dec 29"
     },
     {
      "when": {
@@ -213,7 +213,7 @@
      },
      "who": "AI + pastor",
      "title": "Connects them to 988, or sends them to 911",
-     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If that doesn't connect, it asks them to hang up and call or text 988, and to say back what they're going to do. For a medical or physical emergency, it tells them to hang up and call 911, and asks them to say that back too. The pastor's text alert is off, since the crisis line already has them.",
+     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If that doesn't connect, it asks them to hang up and call or text 988, and to say back what they're going to do. For a medical or physical emergency, it tells them to hang up and call 911, and asks them to say that back too. The pastor's text alert is off, since the crisis line already has them. On December 29, two crisis test calls reached 988, and a medical emergency got the 911 steps. The two 988 calls weren't marked as crisis calls in the records, so that part needs one more test call.",
      "where": [
       "Prayerly",
       "Automation",
@@ -223,7 +223,7 @@
      "status": "wait",
      "end": true,
      "decided": "The AI's crisis transfer goes to the 988 Lifeline (Dec 25)",
-     "statusText": "On, waiting on a test call"
+     "statusText": "On, one more test call to go"
     },
     {
      "when": {
