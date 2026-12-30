@@ -4,8 +4,8 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-29",
- "status": "Prayerly is the focus, aiming to be ready for January 1. The first live test call passed: calls ring the volunteer's phone app and connect. Next: your approval of the crisis plan, then the crisis transfer test and a brand-new volunteer.",
+ "updated": "2026-12-30",
+ "status": "Prayerly is the focus, and we're getting it ready to launch. The first live test call passed: calls ring the volunteer's phone app and connect. Next: your approval of the crisis plan, then the crisis transfer test and a brand-new volunteer.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-23",
@@ -75,6 +75,10 @@
   }
  ],
  "waitingOnMe": [
+  {
+   "title": "Send you thoughts on the pitch deck",
+   "why": "You sent the Prayerly pitch deck on December 29 and asked what Trey thinks."
+  },
   {
    "title": "Test the crisis transfer on real phones",
    "why": "Your crisis lesson waits on this, so it comes first. The volunteer stays on the line and transfers the caller to 988. We test it before anyone relies on it. If it doesn't connect, the volunteer asks the caller to hang up and dial 988, and to say back what they're going to do."
@@ -1102,7 +1106,7 @@
   "Sign-up runs through HighLevel's SaaS Mode in the ChurchReady account; paying sets up the church's own account from the Prayerly template.",
   "Churches use the Prayerly app only; they don't get a HighLevel login.",
   "Each campus gets its own setup and is billed separately.",
-  "Prayerly aims to be launch-ready for January 1.",
+  "The launch focus was set for January 1 at the November 19 meeting.",
   "Every prayer call is tracked on its own, so repeat callers and each volunteer's calls can be reported.",
   "Prayerly ads run on Meta, and ad results come straight from Meta for now.",
   "The first 10 churches pay $297 a month, locked in for good. Churches after them pay $497, also locked in. After about a year, new churches pay $997.",
