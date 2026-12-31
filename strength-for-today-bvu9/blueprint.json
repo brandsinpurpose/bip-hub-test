@@ -68,7 +68,7 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "Your Psalm 119 book is ready for you to read, and your first Chosen video is up.",
+ "status": "We have your notes on the Psalm 119 book, and your first Chosen video is up.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-21",
@@ -117,7 +117,7 @@
   "empty": "Nothing is waiting on you right now.",
   "items": [
    {
-    "ask": "Read your Psalm 119 book. Then tell Trey which cover you like, and if the four changes in his email are okay with you.",
+    "ask": "Tell Trey if the four changes to your Psalm 119 book are okay with you. They're listed in his December 23 email.",
     "where": "Reply to Trey's December 23 email."
    },
    {
@@ -166,10 +166,10 @@
    {
     "name": "Psalm 119 ebook",
     "st": "ask",
-    "note": "It's in your email to read. Free, as a gift for people who sign up. The sign-up page and the email that delivers it are built and turned off until you answer."
+    "note": "You picked the cover and sent your edits on Dec 31. Free, as a gift for people who sign up. The sign-up page and the email that delivers it stay off until the book is final."
    }
   ],
-  "line": "Your Psalm 119 book is ready for you to read, and your first Chosen video is up."
+  "line": "We have your notes on the Psalm 119 book, and your first Chosen video is up."
  },
  "system": {
   "kick": "Your system",
