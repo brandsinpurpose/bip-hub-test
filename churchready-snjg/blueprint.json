@@ -272,7 +272,7 @@
       "Prayer Summary field"
      ],
      "status": "live",
-     "decided": "Callers are matched by gender only (Nov 4)"
+     "decided": "Same-gender matches come first, then whoever is free (Dec 30)"
     },
     {
      "when": {
@@ -1018,7 +1018,7 @@
    ],
    "decided": [
     "Everything sits under the ChurchReady brand",
-    "Callers are matched by gender only",
+    "Same-gender matches come first; if nobody of that gender is free, the caller gets whoever is",
     "The AI never prays and never names the church",
     "The line keeps looking for a volunteer for 3 minutes"
    ],
