@@ -7,7 +7,7 @@
   "account": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos",
   "board": "https://app.smartfunnelspro.com/v2/location/RkLJFyuG3EEDa60fRDos/opportunities/list"
  },
- "updated": "Thursday, December 24, 2026",
+ "updated": "Wednesday, December 30, 2026",
  "status": "Your boards are ready to test. Tell Trey when your team is done.",
  "pulse": [
   {
@@ -19,14 +19,15 @@
   {
    "k": "you",
    "label": "Waiting on your team",
-   "b": "6 things",
+   "b": "7 things",
    "list": [
     "Your test of the boards, using the TEST cards. The steps are in Trey's December 24 email. Reply \"We're done\" when you finish",
     "Your Clio sheet, cleaned up and shared with Trey: the description split into fields, class numbers, and filing dates and deadlines",
     "Your yes on the packages for START NOW. We picked the seven registration packages, and you can change them",
     "Your street address in Settings, Business Profile, so invoices show it",
     "One card for each class, or one card for each trademark. Today it is one for each trademark",
-    "Your yes on two client emails: extension payment pending, and the Spanish part of the orientation email"
+    "Your yes on two client emails: extension payment pending, and the Spanish part of the orientation email",
+    "Your OK on when the two approval confirmations go to clients: when your team marks the client's approval on the card. Trey asked in his December 30 email"
    ],
    "s": "Email Trey when each one is ready, or bring it to your next meeting.",
    "short": [
@@ -35,9 +36,11 @@
     "START NOW packages",
     "Street address",
     "Card per class or per trademark",
-    "Yes on two client emails"
+    "Yes on two client emails",
+    "When approval confirmations go out"
    ],
    "act": [
+    null,
     null,
     null,
     null,
@@ -3773,6 +3776,15 @@
    "ic": "form",
    "h": "Your Welcome Guide",
    "p": "Trey sent your Welcome Guide by email on October 27. It covers how we work, what the platform costs to run, and how to get help."
+  },
+  {
+   "ic": "video",
+   "h": "Learning SmartFunnels Pro",
+   "p": "Trey emailed Fiarah short videos and guides on December 29. They cover workflows, billing, calendars and boards. They all say HighLevel, the platform SmartFunnels Pro runs on, so some screens may look a little different from yours.",
+   "cta": {
+    "b": "Watch the 10-minute tour",
+    "href": "https://www.youtube.com/watch?v=HUOU6Z5HUAI"
+   }
   },
   {
    "ic": "form",
