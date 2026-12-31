@@ -1161,7 +1161,7 @@
   "No promise on callback speed. Ads run when each church's prayer volunteers are available.",
   "One Prayerly app with three logins: Trey, church leaders and prayer volunteers. Each opens on its own page.",
   "Volunteers use the phone app only to take calls and pick the outcome. They see only the people assigned to them, and no messages. Their stats and training are in the Prayerly app.",
-  "Callers are matched with a volunteer of the same gender every time, call-backs included.",
+  "Callers are matched with a volunteer of the same gender first. If nobody of that gender is free, they're connected with whoever is, so nobody misses prayer.",
   "Trey and Erin are on the prayer line only for testing. Once Prayerly is live, it never calls either of them.",
   "Until a church's account can set itself up, we set up each paying church by hand.",
   "The sample Plan a Visit video only shows how it works. Each church replaces it with its own, and what it says is up to them.",
