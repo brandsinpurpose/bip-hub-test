@@ -4,7 +4,7 @@
   "name": "ChurchReady",
   "people": "Erin & Trey"
  },
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "status": "Prayerly's new version is live. The volunteer sign-up and the transfer to the crisis line both worked on December 30. Next: test calls on the new phone routing, the changes from our call, and your approval of the crisis plan.",
  "pulse": {
   "lastMeeting": {
@@ -34,6 +34,11 @@
    "where": "Reply to Trey's December 28 email"
   },
   {
+   "title": "Update the pitch deck",
+   "why": "Trey sent his notes on December 31. The main one is moving the sample call up, right after the opening.",
+   "where": "In your deck"
+  },
+  {
    "title": "Fix the picture with the blue background",
    "why": "You said you'd take the blue background off the picture on prayerly.ai and put it back up.",
    "where": "In the page editor"
@@ -45,7 +50,7 @@
   },
   {
    "title": "Check two small adds in your training lessons",
-   "why": "Your lessons are in the app except the crisis one. You record that after you approve the crisis plan and the transfer test passes. If they aren't in yet, two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
+   "why": "Your lessons are in the app except the crisis one. The transfer worked on December 30, so you can record that one once you approve the crisis plan. If they aren't in yet, two small adds: speaking in tongues in the do's and don'ts, and Crisis Handoff in lesson 3.",
    "where": "In the app's Training page"
   },
   {
@@ -75,10 +80,6 @@
   }
  ],
  "waitingOnMe": [
-  {
-   "title": "Send you thoughts on the pitch deck",
-   "why": "You sent the Prayerly pitch deck on December 29 and asked what Trey thinks."
-  },
   {
    "title": "Fix three things in the volunteer sign-up",
    "why": "Empty checkboxes instead of pencils, the form that sent itself, and the phone app page that should show after sign-up."
