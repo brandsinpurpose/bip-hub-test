@@ -85,7 +85,7 @@
   },
   {
    "title": "Update prayerly.ai",
-   "why": "The founding churches banner, a button that goes straight to booking, and a line on matching callers with men or women."
+   "why": "The new founding churches bar is live, and the page now says same-gender matches are prioritized. Still to come: a main button that goes straight to booking, with wording that matches the bar."
   },
   {
    "title": "Add search and church filters for admins",
@@ -109,7 +109,15 @@
   },
   {
    "title": "Finish the Training page",
-   "why": "Your example calls are in Resources. Still to come: a page for each lesson, a preview for admins, simpler resource cards, and the Onboarding tab."
+   "why": "Your example calls are in Resources. Still to come: a page for each lesson, a preview for admins, simpler resource cards, the Onboarding tab, and videos that show volunteers how to sign up and use their own pages."
+  },
+  {
+   "title": "Add a tour button to the app",
+   "why": "A button on every page that walks people through it, starting with how to change their hours."
+  },
+  {
+   "title": "Write up how Prayerly is set up",
+   "why": "For the two of us, here in the Blueprint."
   },
   {
    "title": "Finish the checkout page",
@@ -732,7 +740,8 @@
     "Settings: the statement of faith editor, and the address with Google Maps on Plan a Visit",
     "Each login opens on its own page, and signing in no longer sticks on the loading screen",
     "A Log in link at the top of prayerly.ai opens the church app (Dec 24)",
-    "Prayerly has its own sending domain for email, mail.prayerly.ai. It's set up and verified, and a test email from it landed in the inbox (Dec 28). The app's own emails don't use it yet"
+    "Prayerly has its own sending domain for email, mail.prayerly.ai. It's set up and verified, and a test email from it landed in the inbox (Dec 28). The app's own emails don't use it yet",
+    "When a volunteer changes their hours in the app, the phone system gets the new hours too (Dec 30). A test call still has to show that calls follow them"
    ]
   },
   {
