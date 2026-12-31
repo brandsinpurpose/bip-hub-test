@@ -238,7 +238,7 @@
      },
      "who": "AI + pastor",
      "title": "Connects them to 988, or sends them to 911",
-     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If that doesn't connect, it asks them to hang up and call or text 988, and to say back what they're going to do. For a medical or physical emergency, it tells them to hang up and call 911, and asks them to say that back too. The pastor's text alert is off, since the crisis line already has them. On December 29, two crisis test calls reached 988, and a medical emergency got the 911 steps. The two 988 calls weren't marked as crisis calls in the records, so that part needs one more test call.",
+     "body": "A crisis caller never reaches a volunteer. The AI connects them to the 988 Lifeline. If that doesn't connect, it asks them to hang up and call or text 988, and to say back what they're going to do. For a medical or physical emergency, it tells them to hang up and call 911, and asks them to say that back too. The pastor's text alert is off, since the crisis line already has them. On December 29, two crisis test calls reached 988, and a medical emergency got the 911 steps. Those two weren't marked as crisis calls in the records. We fixed that, and on December 30 it passed twice on a test copy. The live line has the same fix now.",
      "where": [
       "Prayerly",
       "Automation",
@@ -248,7 +248,7 @@
      "status": "wait",
      "end": true,
      "decided": "The AI's crisis transfer goes to the 988 Lifeline (Dec 25)",
-     "statusText": "On, one more test call to go"
+     "statusText": "On, crisis marking passed on a test copy"
     },
     {
      "when": {
