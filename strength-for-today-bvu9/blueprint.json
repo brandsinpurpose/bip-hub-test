@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 29",
-  "iso": "2026-12-29"
+  "date": "Dec 31",
+  "iso": "2026-12-31"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -141,7 +141,7 @@
    {
     "name": "Weekly study guide",
     "st": "live",
-    "note": "The new one is up, from your Dec 27 Live. The weekly email to your readers is set up too."
+    "note": "The new one is up, from your Dec 27 Live. The email about it went to your list on Dec 30."
    },
    {
     "name": "Your pages in Google",
@@ -281,7 +281,7 @@
       },
       {
        "t": "The weekly study guide email",
-       "st": "quiet",
+       "st": "live",
        "who": "Runs on its own"
       }
      ],
@@ -304,7 +304,7 @@
       },
       {
        "t": "The weekly study guide email",
-       "st": "quiet",
+       "st": "live",
        "who": "Runs on its own"
       }
      ],
@@ -406,7 +406,7 @@
     },
     {
      "date": "Live · Nov 22",
-     "title": "Noah's Flood: The Missing Evidence They Don't Want You to Find",
+     "title": "Noah's Flood: What They Don't Want You to Know About Ancient History",
      "became": "Became the post and a study guide",
      "post": "Was Noah's Flood Global? 3 Lines of Evidence for a Worldwide Flood",
      "thumb": "https://i.ytimg.com/vi/tjj3glmBNpM/hq720.jpg",
@@ -415,7 +415,7 @@
     },
     {
      "date": "Live · Nov 17",
-     "title": "When You Can't Find the Right Words: Praying Through Your Anger!",
+     "title": "Praying Through Your Anger and Desire for Revenge: When You Can't Find the Right Words!",
      "became": "Became the post and a study guide",
      "post": "How to Pray When You're Angry at Someone: 5 Guardrails From the Imprecatory Prayers",
      "thumb": "https://i.ytimg.com/vi/NmK0KTu-c00/hq720.jpg",
@@ -628,7 +628,7 @@
     "sub": "31 pages",
     "kind": "pdf",
     "img": "assets/free-cover.jpg",
-    "href": "https://strengthfortodaywithdrj.com/wp-content/uploads/2026/11/The-Warriors-Roadmap-Milestone-1-Free-Preview-v6.pdf",
+    "href": "https://strengthfortodaywithdrj.com/wp-content/uploads/2026/12/The-Warriors-Roadmap-Milestone-1-Free-Preview-v7.pdf",
     "ic": "books",
     "st": "live",
     "caption": "On the cover, the ribbon reads \"Milestone 1 of 3 · Foundation · Free edition\" and the long subline is gone. The last page is new.",
@@ -1149,6 +1149,18 @@
     },
     {
      "t": "Prayer requests go to your Strength for Today email",
+     "st": "live"
+    },
+    {
+     "t": "Formidable Faith is the name everywhere for Milestone 2",
+     "st": "live"
+    },
+    {
+     "t": "Your privacy policy",
+     "st": "live"
+    },
+    {
+     "t": "Your own giving page",
      "st": "live"
     },
     {
