@@ -10,8 +10,8 @@
   "logoName": "Strength for Today with Dr. Jeff Kaplan"
  },
  "updated": {
-  "date": "Dec 31",
-  "iso": "2026-12-31"
+  "date": "Jan 1",
+  "iso": "2027-01-01"
  },
  "shell": {
   "title": "Strength for Today Blueprint",
@@ -68,7 +68,7 @@
   "notbuilt": "Not built yet",
   "ask": "Waiting on your yes"
  },
- "status": "We have your notes on the Psalm 119 book, and your first Chosen video is up.",
+ "status": "Your December 31 edits to the Psalm 119 book are made, and your first Chosen video is up.",
  "pulse": {
   "lastMeeting": {
    "date": "2026-12-21",
@@ -166,10 +166,10 @@
    {
     "name": "Psalm 119 ebook",
     "st": "ask",
-    "note": "You picked the cover and sent your edits on Dec 31. Free, as a gift for people who sign up. The sign-up page and the email that delivers it stay off until the book is final."
+    "note": "You picked the cover, and all your Dec 31 edits are made. Trey looks over the new version before it comes to you. Free, as a gift for people who sign up. The sign-up page and the email that delivers it stay off until the book is final."
    }
   ],
-  "line": "We have your notes on the Psalm 119 book, and your first Chosen video is up."
+  "line": "Your December 31 edits to the Psalm 119 book are made, and your first Chosen video is up."
  },
  "system": {
   "kick": "Your system",
@@ -1451,7 +1451,7 @@
    },
    {
     "t": "Psalm 119 ebook",
-    "s": "All eight chapters are in your email to read",
+    "s": "From Dec 21: free, a gift for people who sign up. Your Dec 31 edits are made",
     "st": "ask"
    }
   ],
